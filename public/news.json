@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-27T18:41:23.258697+00:00",
-  "lastCheckedAt": "2026-11-28T04:31:56.141087+00:00",
+  "updatedAt": "2026-11-28T17:22:37.145241+00:00",
+  "lastCheckedAt": "2026-11-28T17:22:37.145241+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
@@ -25,7 +25,7 @@
     {
       "source": "AWS AI",
       "ok": true,
-      "candidates": 4
+      "candidates": 2
     },
     {
       "source": "MIT News",
@@ -65,7 +65,7 @@
     {
       "source": "TechCrunch AI",
       "ok": true,
-      "candidates": 6
+      "candidates": 7
     },
     {
       "source": "MIT Technology Review",
@@ -79,8 +79,8 @@
     },
     {
       "source": "量子位",
-      "ok": false,
-      "reason": "access-policy"
+      "ok": true,
+      "candidates": 2
     },
     {
       "source": "Simon Willison",
@@ -215,6 +215,39 @@
       "imageKind": "编辑示意图",
       "imageAlt": "llama.cpp推出AMD硬件跑分看板相关图片",
       "selectedOn": "2026-11-27"
+    },
+    {
+      "id": "e51b021662e92d",
+      "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats"
+        }
+      ],
+      "publishedAt": "2026-11-26",
+      "source": "The Verge AI",
+      "title": "42州总检察长阻Character.AI卖聊天记录",
+      "summary": "Character.AI在2026年10月申请破产后，计划拍卖超过2100万个美国账户的私人聊天记录，其中逾210万账户属于未成年人。42州总检察长联合反对，指出该交易未要求买家遵守现有隐私政策，用户无法删除数据，买家转售也不受限制；首个竞标者2026年11月13日才成立，无母公司或投资方信息。此前迪士尼已收购其部分资产并聘用CEO及技术团队，该交易同样遭多州反对。纽约、康涅狄格、加州和科罗拉多等州针对聊天机器人的法律将于2027年1月1日生效，Character.AI可能违规。",
+      "category": "行业动态",
+      "importance": 78,
+      "why": "破产拍卖用户聊天数据触及隐私底线，42州联合施压显示监管态度趋严，也暴露未成年人数据保护的漏洞。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "Character.AI于2026年10月申请破产，随后计划出售逾2100万个美国账户的聊天记录，其中超过210万账户注册者为未成年人。42州总检察长发表近乎一致的声明，要求阻止该拍卖，理由是交易未规定买家须遵守原有隐私政策，用户没有删除数据的渠道，买家转售数据也不受限制。首个竞标者2026年11月13日才成立，无母公司或投资方记录。此前迪士尼收购其部分资产并聘用CEO及技术团队，也遭多州反对。纽约、康涅狄格、加州和科罗拉多等州相关法律2027年1月1日生效，Character.AI可能面临违规风险。拍卖能否推进、法院是否介入，目前尚不确定。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "简单说，就是一家聊天机器人公司倒闭了，打算把两千多万人的聊天记录当资产卖掉，其中还包括两百多万未成年人的对话。这就像一家搬家公司破产，要把客户家里的私人物品打包拍卖，而且不保证新买家会守规矩。42个州的总检察长一起出面拦，意思是“卖可以，但不能把用户的隐私当白菜甩卖”。对普通人来说，这意味着你和AI聊过的内容可能被转手给陌生公司，甚至再卖一次；未成年人尤其危险。各州新法即将生效，未来这类公司想靠卖数据回血会越来越难，用户对自己数据的控制权也可能因此得到更多保障。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "42 state AGs are trying to stop Character.AI from selling users’ chats",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "42州总检察长阻Character.AI卖聊天记录相关图片",
+      "selectedOn": "2026-11-29"
     },
     {
       "id": "979e22972f743c",
@@ -517,6 +550,39 @@
       "selectedOn": "2026-11-26"
     },
     {
+      "id": "15de07f0ce6e60",
+      "url": "https://news.mit.edu/2026/tangimap-agentic-system-personalizes-physical-controls-help-users-dj-their-art-1124",
+      "sources": [
+        {
+          "name": "MIT News",
+          "url": "https://news.mit.edu/2026/tangimap-agentic-system-personalizes-physical-controls-help-users-dj-their-art-1124"
+        }
+      ],
+      "publishedAt": "2026-11-24",
+      "source": "MIT News",
+      "title": "MIT推TangiMap：AI让实体旋钮适配任意软件",
+      "summary": "MIT CSAIL团队发布TangiMap系统，利用AI智能体读取软件API、MCP服务器或截图，将数字功能映射到实体旋钮、推子和按键上。研究者演示了用调音台控制Lightroom调色、实时调音、操作Blender建模及在Character Animator中操控卡通角色。该工具已在ACM UIST会议展示，但尚未开展用户研究，界面仍需为每个应用单独定制。团队下一步希望实现拍照即生成界面，并探索根据手部姿势调整控件布局。",
+      "category": "产品动态",
+      "importance": 62,
+      "why": "把AI智能体与实体控制器结合，为创意软件提供免看屏、多参数同时调节的交互方式，是HCI领域值得关注的新方向，但尚处研究原型阶段。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "MIT CSAIL博士生Yunyi Zhu与波士顿大学助理教授Chang Xiao开发了TangiMap系统，并在本月ACM用户界面软件与技术研讨会上展示。该系统借助AI智能体获取上下文：可读取目标软件的API、连接应用的MCP服务器，或用视觉语言模型解析屏幕截图，再由大语言模型整理信息，把具体数字功能绑定到实体控件上。演示中，普通调音台被改造成Lightroom调色控制器，也可用于实时音乐调节、Blender建模和Character Animator角色操控。目前每个应用都需定制界面，团队尚未公布用户研究数据，也未说明系统精度和延迟表现。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "简单说，就是让你桌上那个只会调音量的旋钮，临时变成修图、做动画或捏3D模型的专用手柄。好比一个万能遥控器，AI先看懂你正在用什么软件、想干什么，再给每个旋钮和推子重新派活。好处是手不用离开控制器、眼睛不用盯着屏幕，还能同时拧亮度和对比度。对普通人来说，这类技术短期内还不会出现在消费产品里，但它指向一种可能：家里的旧设备不必换新，靠软件重新定义就能获得新用途。不过研究者也承认，离“拍照即配置”和真正好用的日常产品还有距离。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Agentic system personalizes physical controls to help users “DJ their art”",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "MIT推TangiMap：AI让实体旋钮适配任意软件相关图片",
+      "selectedOn": "2026-11-29"
+    },
+    {
       "id": "d9615c8c024ea5",
       "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
       "sources": [
@@ -651,6 +717,39 @@
       "selectedOn": "2026-11-25"
     },
     {
+      "id": "0d108e7b71c406",
+      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+      "sources": [
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/"
+        }
+      ],
+      "publishedAt": "2026-11-24",
+      "source": "Google AI",
+      "title": "谷歌Gemini成为勇士队官方AI助手合作伙伴",
+      "summary": "2026年11月24日，谷歌宣布扩大与金州勇士队的合作，使Gemini成为勇士队、2026年WNBA冠军瓦尔基里队及大通中心的官方AI助手合作伙伴，以及官方生成式AI与企业大语言模型合作伙伴。合作覆盖整个球队生态：球迷端可通过大通中心互动视频板和数字渠道获得更具互动性的观赛体验；球队运营端则部署Gemini for business构建定制AI代理，用于商业和篮球运营。谷歌自2019年起即为大通中心创始合作伙伴，此次为合作升级。",
+      "category": "行业动态",
+      "importance": 55,
+      "why": "体育与AI跨界合作是科技公司拓展应用场景的典型动作，反映生成式AI正从工具走向品牌与场馆运营，对关注AI商业化落地的读者有参考价值。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "谷歌于2026年11月24日宣布扩大与金州勇士队的合作，Gemini正式成为勇士队、2026年WNBA冠军瓦尔基里队以及大通中心的官方AI助手合作伙伴，同时担任官方生成式AI与企业大语言模型合作伙伴。合作将Gemini嵌入整个球队生态：球迷在大通中心可通过互动视频板获得新体验，居家观赛的球迷也能在数字渠道感受到变化；球队后台则使用Gemini for business搭建定制AI代理，辅助商业与篮球运营。谷歌自2019年起就是大通中心的创始合作伙伴，此前已用生成式AI工具帮助球队运营。目前尚不清楚具体上线时间、球迷端功能细节及合作金额。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "简单说，以后看勇士队比赛，场馆大屏幕和手机上的内容可能由Gemini参与生成或互动，球迷体验会更“聪明”；球队内部则用AI代理处理日常事务，比如整理信息、辅助决策。对普通人而言，这更像一个信号：AI不再只停留在聊天框里，而是开始进入体育场馆、品牌合作和日常运营。你未必直接用到Gemini，但未来在演唱会、球赛等场景中，互动屏幕和数字服务背后可能都有类似技术。至于效果如何、是否真能提升体验，还要看实际落地。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "How Gemini is changing the game for Golden State's organization and fans.",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "谷歌Gemini成为勇士队官方AI助手合作伙伴相关图片",
+      "selectedOn": "2026-11-29"
+    },
+    {
       "id": "78551721fa6493",
       "url": "https://openai.com/index/searching-for-distant-planets-with-astra/",
       "sources": [
@@ -748,6 +847,41 @@
       "imageKind": "编辑示意图",
       "imageAlt": "MIT推SLIC法：小模型本地设计模拟芯片相关图片",
       "selectedOn": "2026-11-24"
+    },
+    {
+      "id": "5d338c3b26f5cf",
+      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support/",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support/"
+        }
+      ],
+      "publishedAt": "2026-11-23",
+      "source": "OpenAI",
+      "title": "OpenAI案例：Richpanel称30天自动化50%客服",
+      "summary": "OpenAI官网发布创业公司Richpanel案例，称其用GPT-6 Astra、GPT-6.1 Sol搭建“Boss AI”管理代理，自动生成工具与流程，再用GPT-6 Luna等模型处理客服对话。CEO Amit RG称，截至2026年10月访谈前的六个月完成约300个AI客服部署，并承诺30天内自动化率达50%，否则退款，且称全部达标、满意度超过人工。上述数字均为企业单方说法，未见第三方验证，模型名称与效果细节仍不确定。",
+      "category": "产品动态",
+      "importance": 62,
+      "why": "这是OpenAI官方发布的客户案例，展示多模型分工落地客服场景，并给出可量化的自动化承诺；但数据来自企业自述，需谨慎看待其参考价值。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "OpenAI官网发布案例，介绍亚太创业公司Richpanel用其模型构建AI客服体系。按文中说法，Richpanel用GPT-6 Astra和GPT-6.1 Sol驱动一个名为“Boss AI”的管理代理，负责编写流程、定义前线客服代理、copilot和质检代理如何调用工具；实际对话则用GPT-6 Luna等成本更低的模型。CEO Amit RG称，截至2026年10月访谈前的六个月，公司完成约300个AI客服部署，并承诺客户30天内实现50%自动化率，否则退款，且称全部部署均达标、AI在客户满意度上超过人工。需要指出，这些数字和对比均为企业单方陈述，报道未提供第三方验证或具体客户名单，模型名称与发布时间也仅见于该文。",
+          "text2": ""
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把这套方案理解成给客服团队配了一个“AI包工头”：它先把老员工脑子里的操作步骤和工具用法写成说明书，再让便宜的“AI话务员”照着接电话。对企业来说，卖点不是AI多聪明，而是上手快、成本能算得过外包客服。对普通人而言，以后找客服可能更多先遇到机器人，处理退换货、查订单等标准问题会更快，但复杂纠纷仍可能需要转人工。至于“30天自动化一半、满意度更高”的说法，目前只是厂商自述，实际体验还要看具体公司和场景，不能当成普遍结论。",
+          "text2": ""
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Richpanel helps companies automate 50% of support in 30 days",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "OpenAI案例：Richpanel称30天自动化50%客服相关图片",
+      "selectedOn": "2026-11-29"
     },
     {
       "id": "dfa0b937d56702",
@@ -880,6 +1014,39 @@
       "imageKind": "编辑示意图",
       "imageAlt": "蚂蚁开源医疗大模型Sante 阿福升级相关图片",
       "selectedOn": "2026-11-24"
+    },
+    {
+      "id": "3ffa5c39e01e34",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
+        }
+      ],
+      "publishedAt": "2026-11-23",
+      "source": "Google DeepMind",
+      "title": "DeepMind用智能体与形式验证加速量子算法发现",
+      "summary": "Google DeepMind发布研究，介绍用AI智能体结合形式化验证来寻找更快的量子算法。公开正文为乱码，无法核实具体算法、验证流程、实验规模与性能数据，也未说明是否开源或落地。可确认的是方法方向：让智能体生成候选量子算法，再用形式验证检查正确性，试图减少人工试错。结果与局限仍不确定，需以官方可读版本为准。",
+      "category": "产品动态",
+      "importance": 62,
+      "why": "量子算法设计门槛高，智能体加形式验证若可行，能压缩试错周期；但正文不可读，关键数据缺失，需谨慎看待。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "Google DeepMind发布题为“Finding faster quantum algorithms with agents and formal verification”的研究内容，称用智能体配合形式验证寻找更快的量子算法。但提供的正文为乱码，无法确认具体算法名称、验证工具、实验规模、加速幅度及是否开源。可确认的只有方法框架：由智能体生成候选量子算法，再用形式化手段检查其正确性，以减少人工试错。是否经过同行评审、能否复现、与既有量子算法相比优势多大，均仍不确定。读者应以官方可读版本和后续论文为准，不宜依据标题推断已实现通用量子加速。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把它想成：让AI当“出题人”，不断写量子计算的操作步骤；再请一位只认严格证明的“阅卷老师”，检查步骤是否真的算对。过去这类工作多靠人反复推演，慢且容易错；现在希望机器批量试、机器严格查，把靠谱方案筛出来。对普通人来说，短期不会让手机或电脑变快，因为量子算法要跑在量子硬件上；长期若真能加速新药、材料等计算，才可能间接受益。眼下更值得关注的是它能否稳定产出可验证的新算法，而不是标题里的“更快”。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Finding faster quantum algorithms with agents and formal verification",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "DeepMind用智能体与形式验证加速量子算法发现相关图片",
+      "selectedOn": "2026-11-29"
     },
     {
       "id": "e59fe8be067f4a",
@@ -22781,13 +22948,13 @@
       "accessNote": "原始报告页面目前访问受限；此条作为历史档案保留，暂无可靠的替代公开入口。"
     }
   ],
-  "editionDate": "2026-11-28",
+  "editionDate": "2026-11-29",
   "dailyIds": [
     "bee434900b5ec6",
     "17929128d139e3",
+    "e51b021662e92d",
     "979e22972f743c",
-    "637318b7f1d1bd",
-    "3298713995b153"
+    "637318b7f1d1bd"
   ],
-  "editionUpdatedAt": "2026-11-27T18:41:23.258697+00:00"
+  "editionUpdatedAt": "2026-11-28T17:22:37.145241+00:00"
 }
