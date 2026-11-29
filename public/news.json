@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-11-28T17:22:37.145241+00:00",
-  "lastCheckedAt": "2026-11-28T17:22:37.145241+00:00",
+  "lastCheckedAt": "2026-11-29T03:30:25.685134+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
@@ -9,8 +9,7 @@
     },
     {
       "source": "Google DeepMind",
-      "ok": true,
-      "candidates": 2
+      "ok": false
     },
     {
       "source": "Google AI",
@@ -65,7 +64,7 @@
     {
       "source": "TechCrunch AI",
       "ok": true,
-      "candidates": 7
+      "candidates": 6
     },
     {
       "source": "MIT Technology Review",
@@ -79,8 +78,8 @@
     },
     {
       "source": "量子位",
-      "ok": true,
-      "candidates": 2
+      "ok": false,
+      "reason": "access-policy"
     },
     {
       "source": "Simon Willison",
@@ -117,8 +116,8 @@
       "source": "人民网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 1,
-      "readable": 1
+      "count": 3,
+      "readable": 3
     },
     {
       "source": "新华网",
