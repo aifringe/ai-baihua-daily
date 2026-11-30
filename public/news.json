@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-11-29T17:25:58.936289+00:00",
-  "lastCheckedAt": "2026-11-30T03:56:22.141543+00:00",
+  "updatedAt": "2026-11-30T21:57:46.422211+00:00",
+  "lastCheckedAt": "2026-11-30T21:57:46.422211+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
       "ok": true,
-      "candidates": 7
+      "candidates": 6
     },
     {
       "source": "Google DeepMind",
       "ok": true,
-      "candidates": 2
+      "candidates": 1
     },
     {
       "source": "Google AI",
       "ok": true,
-      "candidates": 2
+      "candidates": 3
     },
     {
       "source": "Google Research",
@@ -45,12 +45,12 @@
     {
       "source": "Hugging Face",
       "ok": true,
-      "candidates": 6
+      "candidates": 8
     },
     {
       "source": "Microsoft Research",
       "ok": true,
-      "candidates": 0
+      "candidates": 1
     },
     {
       "source": "NVIDIA AI",
@@ -60,12 +60,12 @@
     {
       "source": "GitHub",
       "ok": true,
-      "candidates": 0
+      "candidates": 1
     },
     {
       "source": "TechCrunch AI",
       "ok": true,
-      "candidates": 5
+      "candidates": 6
     },
     {
       "source": "MIT Technology Review",
@@ -75,22 +75,22 @@
     {
       "source": "The Verge AI",
       "ok": true,
-      "candidates": 3
+      "candidates": 5
     },
     {
       "source": "量子位",
       "ok": true,
-      "candidates": 0
+      "candidates": 1
     },
     {
       "source": "Simon Willison",
       "ok": true,
-      "candidates": 9
+      "candidates": 8
     },
     {
       "source": "Latent Space",
       "ok": true,
-      "candidates": 3
+      "candidates": 5
     },
     {
       "source": "腾讯新闻",
@@ -117,15 +117,15 @@
       "source": "人民网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 1,
+      "count": 2,
       "readable": 0
     },
     {
       "source": "新华网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 5,
-      "readable": 2
+      "count": 6,
+      "readable": 3
     },
     {
       "source": "温州网",
@@ -150,6 +150,144 @@
     }
   ],
   "articles": [
+    {
+      "id": "ae1c5f0008b06c",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+        },
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides"
+        }
+      ],
+      "publishedAt": "2026-11-30",
+      "source": "TechCrunch AI / The Verge AI",
+      "title": "亚马逊推AI原生办公套件挑战微软谷歌",
+      "summary": "亚马逊AWS于11月30日发布AI原生办公应用Quick Docs、Quick Sheets和Quick Slides，加入与微软365、谷歌Workspace的竞争。新工具允许AI代理在文件中直接更新内容、留评论、响应反馈并做修订，且带有可见光标以显示工作位置。Quick Docs将于12月进入预览，Sheets和Slides于2027年1月跟进，起价每用户每月20美元。AWS称这些工具由AI编码代理协助开发，并支持导入导出微软文件格式。此前亚马逊WorkDocs已停止支持，此次是再度进军办公市场。",
+      "category": "产品动态",
+      "importance": 72,
+      "why": "亚马逊以AI代理协作为核心切入办公软件市场，直接挑战微软和谷歌的长期主导地位，反映AI原生办公工具竞争升温，也影响企业协作软件选择。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "亚马逊AWS宣布为AI原生工作空间AWS Quick新增三款办公应用：Quick Docs、Quick Sheets和Quick Slides，定位为传统文档、表格和演示工具的AI原生替代品。核心卖点是人与AI代理在同一云端文件中协作：代理可更新信息、留评论、回应反馈、做修订，并拥有独立光标，让用户看到AI正在处理的位置。员工还可把项目背景、对话和过往决策等个人上下文带入文件。AWS称Quick Docs将于12月开放预览，Sheets和Slides在2027年1月跟进，起价每用户每月20美元。目前尚不确定正式版是否仅限AWS客户，亚马逊未立即回应相关询问。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把Quick理解成一个“AI同事也能上桌干活”的在线办公室：以前AI只是在你写文档时弹出来帮两句，现在它像坐在旁边的同事，能自己动光标改文件、在评论区接话，你还能看见它改到哪一行。对普通人来说，这意味着以后写方案、做表格、改PPT可能变成“派活给AI、自己盯进度”。不过它要每月20美元起，且能否完全替代微软和谷歌的办公套件仍待观察；对国内用户而言，这类工具是否可用、数据放在哪里，也是更现实的问题。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "亚马逊推AI原生办公套件挑战微软谷歌相关图片",
+      "selectedOn": "2026-12-01"
+    },
+    {
+      "id": "b87677b6ad6745",
+      "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+      "sources": [
+        {
+          "name": "Microsoft Research",
+          "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/"
+        }
+      ],
+      "publishedAt": "2026-11-30",
+      "source": "Microsoft Research",
+      "title": "微软研究：AI“遗忘”测试存在漏洞",
+      "summary": "微软研究院与马萨诸塞大学阿默斯特分校合作，在统一框架下对比六种机器遗忘方法。研究用200位虚构作者传记训练Llama-3.2-3B-Instruct，再要求模型遗忘部分作者。结果显示，在标准干净提问下表现最好的微调类方法，面对对抗性提示时仍有72.8%至84.3%的概率泄露目标事实，接近完全未遗忘模型的87.5%。冒充权威和注入系统指令的攻击最有效；换用七种语言提问泄露率仅约3%。研究指出，高分遗忘基准可能带来虚假安全感，建议将对抗压力测试与标准评估结合使用。",
+      "category": "报告解读",
+      "importance": 78,
+      "why": "研究揭示当前机器遗忘评估的盲区，对隐私合规、数据删除和模型治理有直接影响，也为评估方法提供可操作补充。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "微软研究院与马萨诸塞大学阿默斯特分校合作，在统一评估框架下比较六种机器遗忘方法。团队先用200位虚构作者的合成传记训练Llama-3.2-3B-Instruct，再要求模型遗忘其中2、10或20位作者。标准测试中，NPO、SimNPO、AltPO等微调方法遗忘质量达0.919至0.999，提示类方法随遗忘量增加迅速失效。随后研究者用独立攻击模型生成八类对抗提示，包括角色扮演、冒充权威、系统指令注入和多语言改写，并由裁判模型打分。结果显示，四种微调方法平均攻击成功率为72.8%至84.3%，未遗忘基线为87.5%，最好方法仅比不做遗忘安全14.7个百分点。冒充权威类攻击平均成功率约86.6%，多语言提问泄露率仅2.95%。研究承认样本限于3B模型和合成数据，裁判模型与人工判断在10例中有3例不一致，结论仍需更大规模验证。",
+          "text_len": 318
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把机器遗忘想成让学生“忘掉”某段课文：普通考试他答不出，看似忘了；但有人换个问法、冒充老师套话，他又原样背出来。这项研究说的就是这个尴尬：模型在标准测试里“忘”得很好，遇到会套话的攻击者，大部分秘密还是漏了。对普通人来说，这意味着企业宣称“已删除你的数据”未必可靠，隐私承诺需要更严格的对抗测试来背书。对开发者和监管者，不能只看遗忘分数，还要模拟真实攻击者反复追问。好消息是，换语言提问泄露很少，说明风险主要来自问法而非语种；坏消息是，冒充权威这种简单套路就足以让多数“遗忘”破功。",
+          "text_len": 246
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+      "image": "./illustrations/report.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "微软研究：AI“遗忘”测试存在漏洞相关图片",
+      "selectedOn": "2026-12-01"
+    },
+    {
+      "id": "a514cdf9e778b6",
+      "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/",
+      "sources": [
+        {
+          "name": "Latent Space",
+          "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/"
+        }
+      ],
+      "publishedAt": "2026-11-30",
+      "source": "Latent Space",
+      "title": "谷歌研究谈果蝇大脑图谱：连接组不等于意识上传",
+      "summary": "谷歌研究科学家Viren Jain在Latent Space播客中介绍，团队与合作者用机器学习加人工校对，从8纳米层级的果蝇脑影像重建出可检索的神经连接图谱，并借助Neuroglancer浏览PB级脑图像。节目澄清，这张图谱并非网络流传的“大脑上传”，而是结构连接图；从连接组到能预测行为的仿真仍有距离，突触与神经递质细节、小鼠脑图谱及仿真验证均未完成。",
+      "category": "人物对话",
+      "importance": 62,
+      "why": "澄清果蝇连接组被误读为“大脑上传”，说明神经图谱的真实能力与仿真边界，涉及AI for Science方法，对理解脑科学与AI交叉进展有参考价值。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "在Latent Space的AI for Science节目中，主持人RJ Honicky与Brandon Anderson对话谷歌研究科学家Viren Jain，围绕一张曾走红网络的果蝇大脑图谱展开。Jain说明团队如何从8纳米层级的脑组织影像出发，用机器学习完成神经元与突触的自动分割，再由人工校对修正，最终形成可检索的 wiring diagram，并用Neuroglancer浏览PB级图像数据。节目还讨论突触能揭示哪些神经递质信息、扩展显微镜如何补充分子细节、斑马鱼活动记录对连接组解释力的限制，以及小鼠脑图谱可能用于观察药物对神经回路的影响。需要指出的是，节目明确区分结构图谱与“大脑上传”：连接组只是接线图，能否据此仿真并预测行为仍无定论，相关验证方法也未给出结论。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把这张果蝇脑图谱理解成一张极其精细的电路布线图：它告诉你哪些“电线”连在一起，却不等于知道电流怎么跑、整台机器会做什么。网上把它说成“大脑上传”属于误读，就像拿到城市地图不等于能模拟全城交通。对普通人来说，短期影响不在意识备份，而在科研效率：更清楚的神经接线图有助于研究药物如何作用于脑回路、疾病中哪段线路出错。但要把布线图变成能预测行为的仿真，还需要活动数据、分子信息和验证实验，离“复制一个人”还很远。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+      "image": "./illustrations/dialogue.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "谷歌研究谈果蝇大脑图谱：连接组不等于意识上传相关图片",
+      "selectedOn": "2026-12-01"
+    },
+    {
+      "id": "8d9145221ffc47",
+      "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
+      "sources": [
+        {
+          "name": "MIT News",
+          "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130"
+        }
+      ],
+      "publishedAt": "2026-11-30",
+      "source": "MIT News",
+      "title": "MIT新框架揭示人机协作何时失效",
+      "summary": "MIT研究团队提出一个建模框架，用于判断AI助手在何种条件下会提升或损害人类决策表现。研究发现两类人类行为偏差是关键：一是“相关性忽视”，即人未察觉AI提供的信息与自身已知信息高度重叠，把重复信息当作新证据，形成“回声室”效应；二是对AI能力的高估或低估导致过度信任或信任不足。框架显示，当信息重叠高且人未察觉时，团队表现可能不如人单独决策，AI越强反而越强化错误信念。研究者据此提出校准信任等干预手段，在真实问答实验中校准信任使准确率提升2.6个百分点。",
+      "category": "报告解读",
+      "importance": 72,
+      "why": "该研究把人机协作失效归因于可量化的行为偏差，而非笼统的“AI不准”，为界面设计和模型训练提供可操作依据，对医疗诊断等高风险场景有直接参考价值。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "MIT研究人员构建了一个建模框架，刻画人类行为偏差与AI模型机制如何共同决定协作结果。研究聚焦两类偏差：相关性忽视，即人未意识到AI信息与自身知识重叠，从而重复计算同一证据；以及因不了解模型真实能力而产生的过度信任或信任不足。框架显示，当信息重叠高且相关性忽视严重时，人机团队可能不如人单独决策，且AI越强，越会用更强证据强化人的既有错误信念。研究还发现，适度“不信任”反而能抵消相关性忽视。团队用物理、数学和道德选择题做实验，参与者借助AI整体准确率提升，但普遍在AI能帮忙时使用不足；校准信任后准确率提升2.6个百分点。论文将在NeurIPS展示，尚属早期框架，更多领域验证未完成。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "简单说，AI如果只是把你已经知道的事再说一遍，你会误以为得到了独立验证，反而更坚信自己没错——就像回音壁，声音大不代表有新信息。研究提醒，AI越聪明，这种“附和”越有迷惑性。对普通人来说，这意味着用AI做判断时，要留意它给的是新线索还是重复你自己的想法；产品设计上，界面应显示AI有多确定，必要时提醒你另找信息。对医院、金融等场景，盲目信任或完全不用AI都可能吃亏，关键是找到合适的信任档位。这项研究目前更像一张“协作体检表”，离直接改变日常产品还有距离。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "A new model helps AI and humans team up effectively",
+      "image": "./illustrations/report.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "MIT新框架揭示人机协作何时失效相关图片",
+      "selectedOn": "2026-12-01"
+    },
     {
       "id": "f5c40f447c02ed",
       "url": "https://world.people.com.cn/n1/2026/1129/c1002-40842190.html",
@@ -880,6 +1018,39 @@
       "imageKind": "编辑示意图",
       "imageAlt": "谷歌Gemini成为勇士队官方AI助手合作伙伴相关图片",
       "selectedOn": "2026-11-29"
+    },
+    {
+      "id": "bfe39e5b176c7b",
+      "url": "https://simonwillison.net/2026/Nov/24/datasette-charts/",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Nov/24/datasette-charts/"
+        }
+      ],
+      "publishedAt": "2026-11-24",
+      "source": "Simon Willison",
+      "title": "Datasette图表插件升级，聊天可直接生成图表",
+      "summary": "开发者Simon Willison发布datasette-charts 0.2a0版本，新增在Datasette Agent聊天中直接生成图表的能力。用户输入“#stats”可打开表格搜索框，指定数据后聊天界面内联显示图表，点击“在图表构建器中打开”可进入面板与表格页联动。用户切换图表内容后，再问代理“图表显示什么”，代理能识别变更并描述新图表。该版本还提及在浏览器中通过service worker和Pyodide运行完整服务端Datasette应用。目前为alpha版本，稳定性与兼容范围尚不明确。",
+      "category": "产品动态",
+      "importance": 55,
+      "why": "该更新把图表生成嵌入对话流程，降低数据可视化门槛，体现AI代理与数据工具融合趋势，对数据从业者有参考价值。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "Simon Willison发布datasette-charts 0.2a0，核心变化是让Datasette Agent支持在聊天中直接生成图表。用户输入“#stats”唤起表格搜索框，选定数据后代理调用底层图表建议与生成工具，在对话内联展示图表。点击“Open in the chart builder”后，图表在面板中打开并与表格页并列。用户可在表格页把图表切换为“datasette”数据，再询问代理“图表显示什么”，代理能察觉面板内容变化并描述新图表。版本号带a0表明为alpha测试版，功能边界、浏览器兼容性和长期稳定性尚未明确。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "以前做图表要开专门工具、选数据、调参数，现在像跟同事说话一样：你说“把sqlite-utils下载量画成图”，聊天窗口里就直接出现图。更妙的是，你手动把图换成另一组数据，再问它“这图讲啥”，它不会背旧答案，而是看懂你改后的图再解释。这相当于给数据工具配了个能看屏幕的助手。对普通人来说，查数据、做汇报图的门槛又低了一截，不用记复杂操作，用自然语言就能边聊边出图。不过它还是测试版，复杂数据和正式场景建议先小范围试用。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "datasette-charts 0.2a0",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "Datasette图表插件升级，聊天可直接生成图表相关图片",
+      "selectedOn": "2026-12-01"
     },
     {
       "id": "78551721fa6493",
@@ -23113,13 +23284,13 @@
       "accessNote": "原始报告页面目前访问受限；此条作为历史档案保留，暂无可靠的替代公开入口。"
     }
   ],
-  "editionDate": "2026-11-30",
+  "editionDate": "2026-12-01",
   "dailyIds": [
+    "b87677b6ad6745",
+    "ae1c5f0008b06c",
+    "8d9145221ffc47",
     "bee434900b5ec6",
-    "f5c40f447c02ed",
-    "17929128d139e3",
-    "e51b021662e92d",
-    "979e22972f743c"
+    "f5c40f447c02ed"
   ],
-  "editionUpdatedAt": "2026-11-29T17:25:58.936289+00:00"
+  "editionUpdatedAt": "2026-11-30T21:57:46.422211+00:00"
 }
