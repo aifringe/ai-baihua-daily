@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-30T21:57:46.422211+00:00",
-  "lastCheckedAt": "2026-12-01T11:29:27.667418+00:00",
+  "updatedAt": "2026-12-02T11:35:02.297185+00:00",
+  "lastCheckedAt": "2026-12-02T11:35:02.297185+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
       "ok": true,
-      "candidates": 6
+      "candidates": 3
     },
     {
       "source": "Google DeepMind",
@@ -14,7 +14,7 @@
     {
       "source": "Google AI",
       "ok": true,
-      "candidates": 3
+      "candidates": 2
     },
     {
       "source": "Google Research",
@@ -24,7 +24,7 @@
     {
       "source": "AWS AI",
       "ok": true,
-      "candidates": 1
+      "candidates": 0
     },
     {
       "source": "MIT News",
@@ -59,7 +59,7 @@
     {
       "source": "GitHub",
       "ok": true,
-      "candidates": 1
+      "candidates": 2
     },
     {
       "source": "TechCrunch AI",
@@ -79,17 +79,17 @@
     {
       "source": "量子位",
       "ok": true,
-      "candidates": 2
+      "candidates": 3
     },
     {
       "source": "Simon Willison",
       "ok": true,
-      "candidates": 9
+      "candidates": 7
     },
     {
       "source": "Latent Space",
       "ok": true,
-      "candidates": 5
+      "candidates": 6
     },
     {
       "source": "腾讯新闻",
@@ -116,7 +116,7 @@
       "source": "人民网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 3,
+      "count": 2,
       "readable": 1
     },
     {
@@ -149,6 +149,72 @@
     }
   ],
   "articles": [
+    {
+      "id": "4bcb50a4fcf739",
+      "url": "https://www.qbitai.com/2026/12/514404.html",
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2026/12/514404.html"
+        }
+      ],
+      "publishedAt": "2026-12-02",
+      "source": "量子位",
+      "title": "亚马逊云科技发布首个开源大模型Ergo",
+      "summary": "在2026年re:Invent大会上，亚马逊云科技发布首个开源大模型Ergo，权重已在Hugging Face开放下载，支持SGLang、vLLM本地运行与微调。官方称其在DeepSWE、AutomationBench-AA两项测试中位列参评模型第二，仅次于Kimi K3.1 Pro，并超过Claude Opus 5.5和GPT-6 Astra；内部软件工程任务平均14.3分钟完成、花费1.41美元。大会同期还发布Smart Routing、上下文图谱、Greenlight规则约束等Agent相关能力，但部分测试成绩与对比数据均为官方口径，尚缺第三方验证。",
+      "category": "产品动态",
+      "importance": 82,
+      "why": "云计算巨头首次下场开源大模型，且主打低成本、快推理和Agent任务，直接搅动开源模型竞争格局，也影响开发者选型与企业AI落地成本。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "亚马逊云科技在re:Invent大会发布首个开源大模型Ergo，模型权重已上线Hugging Face，开发者可用SGLang、vLLM在自有硬件运行并微调。官方公布的成绩显示，Ergo在DeepSWE、AutomationBench-AA两项测试中排名第二，仅次于Kimi K3.1 Pro，超过Claude Opus 5.5和GPT-6 Astra；内部软件工程任务测试中平均14.3分钟完成一个任务、花费1.41美元，比Kimi K3.1 Pro快约50%、成本低约10%。大会同期还推出Smart Routing动态选模、上下文图谱、Greenlight规则约束、Strands Harness新增Rust支持等。需注意，上述对比成绩与效率数据均来自官方现场公布，尚无第三方独立复现，实际表现仍待验证。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把Ergo理解成云厂商自己下场做的一款“平价跑车”：不追求参数最大，而是强调跑得快、油费低，还能自己动手改装。对普通人来说，这类模型开源意味着更多AI应用可能变便宜、变快，比如自动处理表格、写代码、跑业务流程的Agent，企业不必每次都调用最贵的闭源模型。Smart Routing像给任务配“档位”，简单活用小模型、难活换大模型，省下的是真金白银。上下文图谱则像给Agent配一本公司内部“词典”，避免它把市场部和产品部两套“活跃用户”口径搞混。Greenlight更像给Agent装上不能绕过的“刹车规则”，比如大额转账必须先审批。整体看，这是云厂商在争夺企业AI入口，普通人短期感受到的会是工具更便宜、更自动，但效果仍需真实场景检验。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "亚马逊云科技发布首个开源大模型Ergo相关图片",
+      "selectedOn": "2026-12-02"
+    },
+    {
+      "id": "3048bf3e024d45",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+        }
+      ],
+      "publishedAt": "2026-12-01",
+      "source": "OpenAI",
+      "title": "OpenAI与AWS扩大合作，Cyber模型上Bedrock",
+      "summary": "2026年12月1日，OpenAI在AWS re:Invent上宣布扩大与AWS的合作：将GPT-6 Cyber、Sol、Luna等模型接入Amazon Bedrock，其中GPT-6.2 Cyber即将上线；向符合条件的AWS客户提供最高2500万美元的OpenAI出资AWS额度，单个客户可获5万美元，2027年3月31日到期；AWS Continuum的漏洞证据可与Daybreak联动，帮助判断漏洞是否可被利用并测试补丁。双方还推出联合前置部署工程师项目，AWS、OpenAI及OpenAI Deployment Company的工程师进入客户自有AWS环境协助落地。摩根大通、Robinhood、Notion等客户给出使用反馈。",
+      "category": "产品动态",
+      "importance": 78,
+      "why": "这是OpenAI与头部云厂商在安全模型和企业落地上的深度绑定，涉及模型上架、补贴和联合工程支持，直接影响企业采购与安全团队的工作方式。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "OpenAI在AWS re:Invent上宣布扩大与AWS的合作。核心包括：GPT-6 Cyber、GPT-6 Sol和GPT-6 Luna通过Daybreak Red与Daybreak Blue向符合条件的AWS客户开放，用于查找应用漏洞和测试防御；GPT-6.2 Cyber即将登陆Bedrock，官方称其在网络安全任务上更强、token使用更高效。Amazon Bedrock Managed Agents for OpenAI进入公开预览，帮助团队构建能跨较长任务保持上下文的智能体。OpenAI还向符合条件的AWS客户提供最高2500万美元的AWS额度，单个客户5万美元，2027年3月31日到期。AWS Continuum的漏洞证据可接入Daybreak，开发者可在Codex中调整补丁并测试。双方推出联合前置部署工程师项目，工程师进入客户自有AWS环境。摩根大通、Robinhood、Notion等客户给出使用反馈。仍不确定的是：GPT-6.2 Cyber的具体上线日期、额度发放的完整资格标准，以及联合工程项目的定价与规模均未披露。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把这件事理解成：OpenAI把自家最擅长找漏洞的“安全专家”请进了AWS的机房，企业不用把数据搬来搬去，在熟悉的云环境里就能用。过去安全团队发现一个漏洞，要先判断它到底能不能被利用，再决定要不要打断正在进行的开发计划；现在Continuum提供网络路径和权限等证据，Daybreak帮忙判断和测试补丁，相当于给漏洞排了个“急诊分诊”。5万美元额度和最高2500万美元的总盘子，是降低企业试用的门槛，尤其面向关键服务行业。对普通人来说，这意味着银行、办公软件等服务的漏洞可能被更快发现和修复，但前提是企业真的用起来、且人工仍对是否合并补丁做最终判断。联合工程师进客户现场，则像厂商派技术顾问驻场，帮企业把AI从演示推进到生产。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "OpenAI and AWS expand partnership at re:Invent",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "OpenAI与AWS扩大合作，Cyber模型上Bedrock相关图片",
+      "selectedOn": "2026-12-02"
+    },
     {
       "id": "ae1c5f0008b06c",
       "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
@@ -222,6 +288,39 @@
       "selectedOn": "2026-12-01"
     },
     {
+      "id": "10d2162787d225",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+        }
+      ],
+      "publishedAt": "2026-11-30",
+      "source": "Hugging Face",
+      "title": "开源模型逼近闭源前沿，成本仅十分之一",
+      "summary": "Hugging Face 发布2026年秋季开源生态报告，称平台已托管超300万公开模型、100万数据集和150万Spaces。报告指出，Qwen3.8-27B发布首月获逾1.3万点赞，创平台最快纪录；最受欢迎的开源模型多数来自中国实验室。开源模型在编程与智能体评测上已接近闭源前沿，综合榜单显示差距约2至5个月，部分任务成本仅为闭源的十分之一。但科研类基准差距仍明显，DeepSeek V4.1 Flash等在科学智能体测试中远落后于闭源模型。报告同时记录机器人数据集一年增长15倍、地理空间数据增长近19倍，以及智能体贡献约七分之一新增仓库。",
+      "category": "报告解读",
+      "importance": 78,
+      "why": "该报告以平台数据量化开源模型追赶闭源的进度与成本优势，同时暴露科研能力短板，对判断开源AI格局和选型有参考价值。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "Hugging Face 于2026年11月30日发布秋季开源生态报告，统计截至发布时的平台数据。报告称，平台现有超300万公开模型、100万数据集、150万Spaces，十个月内新增约200万仓库。Qwen3.8-27B发布首月获逾1.3万点赞、三个月内超1.8万，为平台最快；最受点赞的开源模型多数来自Qwen、Kimi、DeepSeek等中国实验室。报告引用AI World综合榜单称，领先开源模型约落后闭源2至5个月，GLM-5.2在网页设计评测中超过Claude Fable 5，输出价格每百万token 4.40美元对50美元。但科研基准差距明显：Terminal-Bench-Science上DeepSeek V4.1 Flash 1017得13%，GPT-6 Astra为63%。报告未披露完整评测方法，部分数据为开发者自报，横向比较需谨慎。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把闭源前沿模型想成最新款旗舰手机，开源模型则是晚几个月上市、价格只要十分之一的同档产品。日常写代码、做网页、搭智能体，开源模型已经够用，企业能省下大笔调用费。但遇到高难度科研任务，比如让AI按步骤做实验分析，开源模型还像刚入门的研究助理，和顶尖闭源模型差一大截。对普通人来说，这意味着更多免费或低价AI应用会出现，手机端小模型也能撑起不少功能；同时，机器人数据和地理数据的爆发，预示着家用机器人和地图类AI应用可能加速落地。不过报告数据来自单一平台，实际体验仍取决于具体产品和场景。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "State of Open Source on Hugging Face: Fall 2026",
+      "image": "./illustrations/report.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "开源模型逼近闭源前沿，成本仅十分之一相关图片",
+      "selectedOn": "2026-12-02"
+    },
+    {
       "id": "a514cdf9e778b6",
       "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/",
       "sources": [
@@ -255,6 +354,39 @@
       "selectedOn": "2026-12-01"
     },
     {
+      "id": "b38afe7441a142",
+      "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
+      "sources": [
+        {
+          "name": "MIT News",
+          "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130"
+        }
+      ],
+      "publishedAt": "2026-11-30",
+      "source": "MIT News",
+      "title": "美能源部官员MIT谈AI科研革命",
+      "summary": "2026年11月30日，美国能源部科学副部长达里奥·吉尔在MIT.nano主办的纳米峰会上表示，美国正处于一场将改变科学与工程实践的计算革命之中。他介绍了“创世纪任务”：该计划锁定33项国家科技挑战，并选出297个项目，其中15个来自MIT，旨在用AI推动能源、发现科学与国家安全突破。吉尔强调政府、产业、高校与州政府需协作，建设算力基础设施，发展开源开放权重模型与共享数据集，并培养兼具领域专长与AI能力的新一代科研人才。峰会还讨论了AI材料发现、自主实验室、共享实验设施及从研究到量产的瓶颈。",
+      "category": "行业动态",
+      "importance": 72,
+      "why": "事件涉及美国国家级AI科研战略的公开阐述，披露项目数量与高校参与情况，反映AI与科学发现、算力基础设施及人才培养的政策走向，对科研界和产业界有参考价值。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "在MIT.nano主办的2026纳米峰会上，美国能源部科学副部长达里奥·吉尔与MIT教务长阿南塔·钱德拉卡桑对话，称美国正经历一场改变科学与工程实践的计算革命。他介绍“创世纪任务”已识别33项国家科技挑战，并选出297个项目，其中15个来自MIT，覆盖能源、物理科学、健康、太空等领域。吉尔主张政府、产业、慈善机构、高校和州政府协作，建设算力基础设施，开发开源开放权重模型和共享数据集，并培养兼具领域专长与AI能力的新一代人才。峰会另设AI材料发现、自主实验室、共享设施等讨论，但项目资金规模、时间表及具体成果尚未披露。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把这件事理解成：美国官方想给科学家配一台“超级AI助手”，不只让AI写文案，而是帮人找材料、算药物、优化电网，甚至缩短核聚变研究的路。吉尔的意思是，光有算法不够，还得有算力、有开放数据、有会同时懂本行和AI的年轻人，否则前沿创新会一直发生在别处。对普通人来说，这类投入短期看不到直接产品，但长期可能影响新药、新能源和电子产品的研发速度。不过目前公布的更多是方向和项目名单，钱怎么花、多久见效仍不确定，不能把愿景当成已兑现的成果。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "美能源部官员MIT谈AI科研革命相关图片",
+      "selectedOn": "2026-12-02"
+    },
+    {
       "id": "8d9145221ffc47",
       "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
       "sources": [
@@ -286,6 +418,39 @@
       "imageKind": "编辑示意图",
       "imageAlt": "MIT新框架揭示人机协作何时失效相关图片",
       "selectedOn": "2026-12-01"
+    },
+    {
+      "id": "061e4dd9a34fcc",
+      "url": "https://openai.com/business/customer-stories/netomi-2026/",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/netomi-2026/"
+        }
+      ],
+      "publishedAt": "2026-11-30",
+      "source": "OpenAI",
+      "title": "OpenAI案例：Netomi用AI重塑企业数字体验",
+      "summary": "OpenAI发布创业公司Netomi案例，介绍其基于OpenAI模型构建的Agentic Digital Experience Studio。该系统通过流式智能体架构、图结构数字世界模型和预推理三项技术，在客户浏览网站时实时调整内容、布局与推荐，并支持语音交互和页面内交互元素。Netomi称可在网页延迟与成本约束下服务数十亿次访问，但相关性能与成本数据未披露，实际效果仍待验证。",
+      "category": "产品动态",
+      "importance": 55,
+      "why": "这是OpenAI官方发布的客户案例，展示前沿模型在企业数字体验场景的落地方式，对关注AI智能体商业化的人有参考价值，但缺乏第三方验证。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "OpenAI于2026年11月30日发布创业公司Netomi案例，称其利用OpenAI模型构建Agentic Digital Experience Studio。该系统在客户访问网站或应用时，综合购买历史、停留时长、商品库存等信号，实时调整页面内容、推荐和布局，必要时弹出“微询问”获取反馈。技术上有三项设计：流式智能体架构处理连续交互事件；图结构数字世界模型把产品、内容、政策表示为节点；预推理在访客到来前预先分析品牌信息。系统还接入GPT-Live支持语音对话，并可用智能界面渲染交互元素。Netomi称可在网页延迟和成本约束下支撑数十亿次访问，但未公布具体性能、成本或客户数据，实际效果尚不确定。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "简单说，过去企业网站像提前铺好的固定路线，每个访客看到的大多一样；Netomi想把它变成会看人下菜碟的“活页面”。你多看两眼红色口红，页面就可能把红色系、哑光款往前排，还结合节日和库存提醒你能否节前收到。对企业来说，这相当于把营销、销售、客服的判断合成一个实时系统，减少各部门各管一段的割裂。对普通人，未来浏览购物网站时推荐可能更贴合当下需求，但也意味着页面会根据你的行为实时变化，隐私和“被引导消费”的感受值得留意。目前这只是厂商案例，真实体验和成本仍待观察。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Netomi unlocks the agentic web for the enterprise",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "OpenAI案例：Netomi用AI重塑企业数字体验相关图片",
+      "selectedOn": "2026-12-02"
     },
     {
       "id": "f5c40f447c02ed",
@@ -23283,13 +23448,13 @@
       "accessNote": "原始报告页面目前访问受限；此条作为历史档案保留，暂无可靠的替代公开入口。"
     }
   ],
-  "editionDate": "2026-12-01",
+  "editionDate": "2026-12-02",
   "dailyIds": [
+    "4bcb50a4fcf739",
+    "3048bf3e024d45",
     "b87677b6ad6745",
-    "ae1c5f0008b06c",
-    "8d9145221ffc47",
-    "bee434900b5ec6",
-    "f5c40f447c02ed"
+    "10d2162787d225",
+    "ae1c5f0008b06c"
   ],
-  "editionUpdatedAt": "2026-11-30T21:57:46.422211+00:00"
+  "editionUpdatedAt": "2026-12-02T11:35:02.297185+00:00"
 }
