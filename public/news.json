@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-02T11:35:02.297185+00:00",
-  "lastCheckedAt": "2026-12-02T11:35:02.297185+00:00",
+  "updatedAt": "2026-12-03T15:36:16.948174+00:00",
+  "lastCheckedAt": "2026-12-03T15:36:16.948174+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
       "ok": true,
-      "candidates": 3
+      "candidates": 10
     },
     {
       "source": "Google DeepMind",
@@ -19,7 +19,7 @@
     {
       "source": "Google Research",
       "ok": true,
-      "candidates": 1
+      "candidates": 0
     },
     {
       "source": "AWS AI",
@@ -39,12 +39,12 @@
     {
       "source": "Apple Machine Learning",
       "ok": true,
-      "candidates": 0
+      "candidates": 2
     },
     {
       "source": "Hugging Face",
       "ok": true,
-      "candidates": 9
+      "candidates": 12
     },
     {
       "source": "Microsoft Research",
@@ -64,7 +64,7 @@
     {
       "source": "TechCrunch AI",
       "ok": true,
-      "candidates": 6
+      "candidates": 4
     },
     {
       "source": "MIT Technology Review",
@@ -84,7 +84,7 @@
     {
       "source": "Simon Willison",
       "ok": true,
-      "candidates": 7
+      "candidates": 5
     },
     {
       "source": "Latent Space",
@@ -116,15 +116,15 @@
       "source": "人民网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 2,
-      "readable": 1
+      "count": 3,
+      "readable": 2
     },
     {
       "source": "新华网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 6,
-      "readable": 4
+      "count": 5,
+      "readable": 3
     },
     {
       "source": "温州网",
@@ -149,6 +149,40 @@
     }
   ],
   "articles": [
+    {
+      "id": "5c2bf9e7fd8ec7",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence/",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence/"
+        }
+      ],
+      "publishedAt": "2026-12-02",
+      "source": "OpenAI",
+      "title": "OpenAI报告：企业推理模型请求量增3.5倍",
+      "summary": "OpenAI经济研究团队12月2日发布报告，分析ChatGPT Business与Enterprise企业用户对大型推理模型的使用变化。报告以今年4月GPT-5.5、7月GPT-5.6、9月GPT-6三次发布为观察窗口，发现4月20日至11月22日间，每活跃企业用户每周前沿模型请求量增长3.5倍，整体请求量仅增1.4倍。工程、IT等技术部门使用比例更高；在19个受研究部门中，GPT-5.6在GDPval基准上进步越大的部门，前沿模型使用份额增长越快，相关系数为0.34。报告称基准可部分预测使用量，但无法解释全部因素。",
+      "category": "报告解读",
+      "importance": 62,
+      "why": "首次用企业真实请求数据量化前沿推理模型需求增长，并检验基准提升与使用增长的关联，为判断AI能力落地节奏提供参考。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "OpenAI经济研究团队发布报告，基于ChatGPT Business和Enterprise企业用户样本，统计今年4月20日至11月22日期间对大型推理模型的请求变化。报告将GPT-5.5-Thinking、GPT-6-Astra等推理模型定义为“前沿”，不含Instant或Luna等非大型模型。数据显示，每活跃企业用户每周前沿模型请求量增长3.5倍，而整体模型请求量增长1.4倍。工程、IT等技术部门发送给前沿模型的消息占比高于行政、销售等部门；研究部门约为企业平均的1.18倍。团队还用GDPval基准评估GPT-5.6相对GPT-5.5的进步，按部门分组后发现，基准提升越大的部门，前沿模型使用份额增长越快，19个部门相关系数为0.34。报告未披露样本量、企业数量及绝对请求数，也未说明增长中有多少来自新用户。",
+          "text_en": ""
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把前沿推理模型想成公司里的“资深专家”：普通模型处理日常快问快答，专家则被叫去啃硬骨头。这份报告的意思是，过去半年多，企业员工找“专家”的次数涨得比普通咨询快得多，说明大家越来越愿意把复杂任务交给更强模型。技术部门最先养成这个习惯，而模型在专业任务测试中进步越明显的领域，员工用它的频率也升得越快。对普通人来说，这意味着未来工作中遇到的AI可能更多参与写方案、查代码、做分析等费脑任务，而不只是聊天问答。不过0.34的相关系数只算中等，说明基准分数不是唯一指挥棒，价格、习惯、培训等也会影响企业用不用。报告来自OpenAI自身，样本限于其企业客户，结论不宜直接外推到整个行业。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "The demand for frontier intelligence",
+      "image": "./illustrations/report.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "OpenAI报告：企业推理模型请求量增3.5倍相关图片",
+      "selectedOn": "2026-12-03"
+    },
     {
       "id": "4bcb50a4fcf739",
       "url": "https://www.qbitai.com/2026/12/514404.html",
@@ -183,6 +217,105 @@
       "selectedOn": "2026-12-02"
     },
     {
+      "id": "c3bd158a0d643b",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership/",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/expanding-our-salesforce-partnership/"
+        }
+      ],
+      "publishedAt": "2026-12-02",
+      "source": "OpenAI",
+      "title": "OpenAI与Salesforce扩大合作，工作流接入ChatGPT",
+      "summary": "OpenAI与Salesforce宣布扩大自2023年以来的合作：增强版Salesforce插件在ChatGPT中进入测试，覆盖销售云、营销云和收入云的工作流，用户可通过语音讨论客户信息，并把持续性任务交给OpenAI的主动型代理dots。Salesforce将向全体开发者和知识工作者开放ChatGPT Enterprise与Codex，其Agentforce等产品继续使用OpenAI模型。插件权限沿用Salesforce现有账户规则，写入操作需用户确认。具体定价和全面上线时间尚未公布。",
+      "category": "产品动态",
+      "importance": 72,
+      "why": "两大企业软件与AI巨头深化绑定，把CRM工作流直接嵌入ChatGPT，并让AI代理承接持续任务，可能改变企业软件的使用入口和协作方式。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "OpenAI与Salesforce宣布扩大合作。增强版Salesforce插件在ChatGPT中进入测试阶段，新增营销云和收入云工作流，并扩展销售云能力；团队可用语音讨论客户信息，也可把持续性的准备工作交给dots——OpenAI的主动型代理，在ChatGPT或Slack中分配任务，代理会调用Salesforce客户信息准备材料并跟进。Salesforce将向所有开发者和知识工作者提供ChatGPT Enterprise和Codex，其Agentforce、Fin等产品继续由OpenAI模型驱动。权限方面，插件沿用Salesforce连接账户的权限、业务规则和审批，写入操作需用户在屏幕上确认。插件访问取决于套餐和工作区设置，具体定价和全面上线时间未说明。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把它理解成：以前用CRM像翻一本厚厚的客户档案，现在直接在聊天窗口里问、用嘴说，还能派一个“小助理”替你盯着后续。这个助理就是dots，它能在对话结束后继续干活，比如会议前客户账户有变化，它会更新简报并在Slack里提醒你。对普通员工来说，好处是少在系统间来回切换，把时间花在回应客户上；对管理者来说，AI仍受原有权限和审批约束，不是想改就能改。需要注意的是，这目前还是测试功能，能否用上取决于公司买的套餐和管理员设置，实际体验和成本仍待观察。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "OpenAI与Salesforce扩大合作，工作流接入ChatGPT相关图片",
+      "selectedOn": "2026-12-03"
+    },
+    {
+      "id": "6dc46c301aeeb9",
+      "url": "https://openai.com/business/customer-stories/godaddy/",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/godaddy/"
+        }
+      ],
+      "publishedAt": "2026-12-02",
+      "source": "OpenAI",
+      "title": "GoDaddy用OpenAI Daybreak做安全测试",
+      "summary": "OpenAI官网发布案例称，GoDaddy已将其Daybreak模型接入日常安全工作：Daybreak Blue辅助开发者做代码审查和漏洞分级，Daybreak Red用于红队攻击视角测试，并已把自动化安全测试嵌入新产品和重大更新的交付流程。GoDaddy首席信息安全官Geethakumar表示，AI帮助其在维持开发速度的同时不新增安全风险，公司还计划把同一能力扩展到遗留系统。该内容属厂商客户案例，效果数据未披露。",
+      "category": "产品动态",
+      "importance": 62,
+      "why": "这是OpenAI企业安全产品Daybreak的落地案例，显示大模型正进入代码审查、漏洞分级和红队测试等核心安全流程，对理解AI安全工具的商业化路径有参考价值。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "OpenAI在官网发布GoDaddy使用其Daybreak模型的案例。按文中说法，GoDaddy搭建了由Daybreak驱动的AI辅助渗透测试平台，对每个新产品或重大更新自动执行安全测试，使测试成为产品交付的一部分。具体分工是：Daybreak Blue帮开发者做代码审查和漏洞分级，判断哪些问题需要优先处理；Daybreak Red让安全团队从攻击者视角寻找弱点。GoDaddy首席信息安全官Sarath Geethakumar称，两者结合可同时看到代码弱点和攻击者可能的利用方式。GoDaddy还计划把该能力扩展到遗留系统，并关注网络、系统和产品之间的依赖关系。需要说明的是，这是OpenAI发布的客户案例，GoDaddy未独立披露测试覆盖率、漏洞发现数量或效率提升幅度，实际效果仍不确定。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把这件事理解成给软件开发配了两个AI助手：一个像校对员，写完代码先帮你挑错、判断哪些毛病要紧；另一个像请来的“假黑客”，专门试着攻破系统，看哪里容易被钻空子。过去这些活主要靠安全工程师人工做，产品出得越快，越容易漏检；现在把检查塞进开发流水线，相当于每道工序都过一遍安检。对普通用户来说，意义在于你用的域名、建站和支付服务，可能更早发现漏洞、更少被攻击者利用。但也要冷静看：这是厂商自述的案例，AI安检能不能真的少漏漏洞、会不会误报太多，还要看后续独立验证。对行业而言，信号是安全测试正从“人盯”转向“人机分工”，人负责判断高风险和不可逆的决定。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "GoDaddy用OpenAI Daybreak做安全测试相关图片",
+      "selectedOn": "2026-12-03"
+    },
+    {
+      "id": "a631707a165c21",
+      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/"
+        }
+      ],
+      "publishedAt": "2026-12-02",
+      "source": "GitHub",
+      "title": "GitHub推AI代码安全多层扫描",
+      "summary": "随着AI智能体加速写代码，漏洞风险同步放大。GitHub披露2026年1至10月检测到超2亿个漏洞，同比翻倍。为此GitHub把安全检查嵌入开发流程：本地用/security-review审查改动，拉取请求阶段由CodeQL与AI扫描互补覆盖，默认分支用标准AI扫描排查旧代码，另有面向发布与审计的Deep Scan私测。各层告警汇入同一待办并附修复建议，但官方强调没有任何单一检查能保证整个代码库安全。",
+      "category": "产品动态",
+      "importance": 78,
+      "why": "GitHub把AI代码生成与安全检测绑定为同一工作流，反映AI写码普及后漏洞激增的现实压力，也预示代码托管平台的安全能力将成为开发者选型的关键变量。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "GitHub发文介绍其代码安全组合：在Copilot应用、CLI或VS Code聊天中对本地改动运行/security-review，返回按优先级排序的发现与修复建议，但不直接改代码；拉取请求阶段以CodeQL为基础，辅以AI扫描覆盖CodeQL未支持的语言和业务逻辑漏洞；对长期未改动的旧代码，可在默认分支运行标准AI扫描，结果与CodeQL告警合并、重复项被抑制；面向发布测试和审计的Deep Scan由微软Codename MDASH驱动，仍处私测。GitHub称2026年前十个月检测漏洞超2亿个，同比增100%，但该数字来自内部数据，未说明统计口径与去重方式。文中PHP搜索端点SQL注入为示例场景，并非真实事件。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "AI写代码像请了个手速极快但偶尔粗心的实习生：测试全绿不代表没埋雷，比如把用户输入直接拼进数据库查询，普通搜索照常工作，攻击者却能借机翻你的数据。GitHub的做法相当于在工位、提交前和仓库巡检三个环节各设一道安检：写的时候先自查，合并前机器再查一遍，很久没动的老代码也定期体检。对普通用户而言，这意味着你用的App背后多了一层自动找漏洞的流程，但别把它当保险箱——工具会漏报也会误报，最终仍需人来判断和复核，安全没有一键通关。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "How do you build securely when AI is writing more of the code?",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "GitHub推AI代码安全多层扫描相关图片",
+      "selectedOn": "2026-12-03"
+    },
+    {
       "id": "3048bf3e024d45",
       "url": "https://openai.com/index/openai-aws-reinvent-2026/",
       "sources": [
@@ -214,6 +347,39 @@
       "imageKind": "编辑示意图",
       "imageAlt": "OpenAI与AWS扩大合作，Cyber模型上Bedrock相关图片",
       "selectedOn": "2026-12-02"
+    },
+    {
+      "id": "939519f2a6359a",
+      "url": "https://www.news.cn/tech/20261201/0321dc048763465883c6dd18a83642fe/c.html",
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www.news.cn/tech/20261201/0321dc048763465883c6dd18a83642fe/c.html"
+        }
+      ],
+      "publishedAt": "2026-12-01",
+      "source": "新华网",
+      "title": "构建安全可控AI发展体系",
+      "summary": "2026世界人工智能大会暨人工智能全球治理高级别会议开幕式上，提出强化风险意识、确保安全可控的要求。相关论述强调，人工智能风险贯穿数据采集、算法训练、模型验证、场景应用、运行维护等全生命周期，既有模型幻觉、数据滥用、深度伪造等内生与应用风险，也有系统失控、恶意滥用引发的公共安全、伦理等衍生风险。为此需健全安全监测、风险预警、应急响应机制，强化隐私保护、模型稳健性、内容识别与溯源等技术攻关，落实政府监管、企业负责、行业自律、社会监督的多方责任，并完善法律法规、伦理规范和标准体系，同时加强跨境安全协作。",
+      "category": "行业动态",
+      "importance": 88,
+      "why": "这是人工智能治理领域的顶层政策信号，明确安全可控为发展前提，涉及全生命周期监管、技术攻关、多方责任与跨境协作，对产业合规方向影响深远。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "在2026世界人工智能大会暨人工智能全球治理高级别会议开幕式上，相关讲话提出“强化风险意识，确保安全可控”，要求高度重视人工智能引发的内生和衍生风险，推动构建法律法规、技术监测、风险预警、应急响应体系。论述将风险细分为两类：模型幻觉、数据滥用、深度伪造等内生与应用风险，以及系统失控、恶意滥用带来的公共安全、伦理等衍生风险。应对路径包括建立全生命周期风险管理制度，对高风险系统重点监测、留痕审计和人工兜底；攻关隐私保护、模型稳健性、内容识别与溯源等技术；健全政府监管、企业负责、行业自律、社会监督的责任体系；完善分类分级监管与标准规范；并参与全球安全治理协作。目前具体制度细则、实施时间表和监管机构分工尚未公布。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "简单说，就是给人工智能这辆越跑越快的车同时装上刹车和安全气囊。以前大家更关心AI能干什么，现在明确要求它必须“受控于人、造福于民”。对普通人来说，这意味着以后用到的AI产品在隐私保护、内容真实性、异常行为拦截上会有更明确的要求，深度伪造、数据滥用等乱象会面临更严的监测和追责。对企业来说，安全评估要嵌入研发和运营流程，高风险应用可能面临准入管理和持续监测，合规成本上升但规则更透明。对行业而言，安全技术从“外挂”变成“内置”，隐私保护、内容溯源等方向可能迎来更多投入。不过，具体怎么分级、谁来认定高风险、跨境协作如何落地，仍有待细则明确。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "加快构建安全可控的人工智能发展体系",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "构建安全可控AI发展体系相关图片",
+      "selectedOn": "2026-12-03"
     },
     {
       "id": "ae1c5f0008b06c",
@@ -23448,13 +23614,13 @@
       "accessNote": "原始报告页面目前访问受限；此条作为历史档案保留，暂无可靠的替代公开入口。"
     }
   ],
-  "editionDate": "2026-12-02",
+  "editionDate": "2026-12-03",
   "dailyIds": [
+    "939519f2a6359a",
     "4bcb50a4fcf739",
+    "a631707a165c21",
     "3048bf3e024d45",
-    "b87677b6ad6745",
-    "10d2162787d225",
-    "ae1c5f0008b06c"
+    "c3bd158a0d643b"
   ],
-  "editionUpdatedAt": "2026-12-02T11:35:02.297185+00:00"
+  "editionUpdatedAt": "2026-12-03T15:36:16.948174+00:00"
 }
