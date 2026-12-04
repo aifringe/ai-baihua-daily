@@ -1,25 +1,26 @@
 {
-  "updatedAt": "2026-12-03T15:36:16.948174+00:00",
-  "lastCheckedAt": "2026-12-03T15:36:16.948174+00:00",
+  "updatedAt": "2026-12-04T11:26:43.376177+00:00",
+  "lastCheckedAt": "2026-12-04T11:26:43.376177+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
       "ok": true,
-      "candidates": 10
+      "candidates": 12
     },
     {
       "source": "Google DeepMind",
-      "ok": false
-    },
-    {
-      "source": "Google AI",
       "ok": true,
       "candidates": 2
     },
     {
+      "source": "Google AI",
+      "ok": true,
+      "candidates": 5
+    },
+    {
       "source": "Google Research",
       "ok": true,
-      "candidates": 0
+      "candidates": 1
     },
     {
       "source": "AWS AI",
@@ -29,7 +30,7 @@
     {
       "source": "MIT News",
       "ok": true,
-      "candidates": 3
+      "candidates": 5
     },
     {
       "source": "Berkeley AI Research",
@@ -74,22 +75,21 @@
     {
       "source": "The Verge AI",
       "ok": true,
-      "candidates": 4
+      "candidates": 3
     },
     {
       "source": "量子位",
-      "ok": true,
-      "candidates": 3
+      "ok": false
     },
     {
       "source": "Simon Willison",
       "ok": true,
-      "candidates": 5
+      "candidates": 4
     },
     {
       "source": "Latent Space",
       "ok": true,
-      "candidates": 6
+      "candidates": 5
     },
     {
       "source": "腾讯新闻",
@@ -116,8 +116,8 @@
       "source": "人民网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 3,
-      "readable": 2
+      "count": 1,
+      "readable": 1
     },
     {
       "source": "新华网",
@@ -137,7 +137,7 @@
       "source": "机器之心",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 4,
+      "count": 5,
       "readable": 0
     },
     {
@@ -145,10 +145,144 @@
       "ok": true,
       "stage": "search-responded, public-index-readable",
       "count": 5,
-      "readable": 1
+      "readable": 0
     }
   ],
   "articles": [
+    {
+      "id": "12d55e7e931a1f",
+      "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+      "sources": [
+        {
+          "name": "MIT News",
+          "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203"
+        }
+      ],
+      "publishedAt": "2026-12-03",
+      "source": "MIT News",
+      "title": "MIT研究：AI预测妊娠并发症仍有限",
+      "summary": "美国孕产妇死亡率在高收入国家中最高，MIT与Kaiser Permanente北加州团队因此探索用AI预测妊娠并发症。研究基于超40万例妊娠、10年常规就诊数据，覆盖先兆子痫、妊娠高血压、妊娠糖尿病、早产等七类风险，并用NIH“All of Us”数据做外部验证。结果显示，现有模型在跨人群泛化上表现不足，部分数据会低估黑人女性妊娠高血压等风险；但妊娠糖尿病、先兆子痫等预测已具临床与经济可行性，持续血压监测能明显提升预测力。模型尚未进入临床，团队下一步计划开展院内临床试验。",
+      "category": "报告解读",
+      "importance": 62,
+      "why": "研究系统评估了AI预测妊娠并发症的真实能力与短板，指出常规数据可用但泛化不足，为后续临床落地和公平性改进提供依据。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "MIT阿卜杜勒·拉蒂夫·贾米尔健康机器学习诊所与Kaiser Permanente北加州合作，在《Nature Communications Health》发表开放获取论文。团队先回顾800多篇相关论文，发现既往模型多依赖特殊数据或严格入组标准，换一批患者就表现下降，且不少研究只识别已存在的疾病，而非预测未来并发症。随后，他们用Kaiser北加州超40万例、跨10年的去标识化妊娠数据，纳入年龄、种族、教育、社会脆弱性及常规化验和生命体征，构建预测七类妊娠与不良出生结局的模型，并用NIH“All of Us”较小数据集验证。结果发现，妊娠糖尿病、先兆子痫、妊娠高血压的预测较具临床和经济可行性，出生结局预测则未必；持续血压监测可显著提升预测能力，但部分数据会低估黑人女性妊娠高血压等风险。模型尚未准备好进入诊室，仍需临床试验确认能否改善母婴结局。",
+          "text_en": ""
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把这项研究理解成：医生每次产检都会留下血压、血糖、化验等“日常账本”，AI想从这些账本里提前看出谁更可能出问题。好消息是，对妊娠糖尿病、先兆子痫这类常见并发症，现有数据已经能提供有用线索，甚至在家多量血压就可能帮上忙。坏消息是，AI不是万能算命先生：换一家医院、换一群人，准确率可能掉下来，还可能对黑人女性等群体低估风险。对普通人来说，这项研究暂时不会改变产检流程，但提示未来可能通过更规律的血压监测和更公平的模型，让高风险孕妇更早被注意到。真正关键的一步还没完成——需要医院里的临床试验证明，提前预警确实能减少母婴伤害，而不只是多一个分数。",
+          "text_en": ""
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Could AI be used to predict pregnancy complications?",
+      "image": "./illustrations/report.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "MIT研究：AI预测妊娠并发症仍有限相关图片",
+      "selectedOn": "2026-12-04"
+    },
+    {
+      "id": "4bf92543ca2a28",
+      "url": "https://openai.com/business/customer-stories/intuit/",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/intuit/"
+        }
+      ],
+      "publishedAt": "2026-12-03",
+      "source": "OpenAI",
+      "title": "Intuit与OpenAI开源安全审查系统NightFalcon",
+      "summary": "2026年12月3日，OpenAI发布案例称与Intuit合作构建AI安全审查系统NightFalcon，用于跨服务和代码仓库排查复杂业务流程中的安全漏洞。该系统结合Intuit业务上下文与OpenAI模型能力，先绘制应用代码图谱，再由智能体追踪授权缺口、过度权限和缺失认证等问题，高严重度发现还会经过对抗性复核。Intuit称其自身使用中87%的发现被确认为已修复漏洞，其余为良性。Intuit已将该系统开源，供其他安全团队复用。",
+      "category": "产品动态",
+      "importance": 72,
+      "why": "这是AI厂商与企业联合落地安全智能体的具体案例，且附带可量化的检出确认率并选择开源，对关注AI安全工具化的团队有参考价值。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "OpenAI于2026年12月3日发布案例，介绍其与Intuit共同构建的AI安全审查系统NightFalcon。该系统通过Daybreak Red和Daybreak Blue可用的OpenAI模型，审查业务规则与权限在多个服务和代码仓库之间是否成立，并把潜在漏洞关联到受影响的工作流，向工程师提供证据、复现步骤和修复建议。流程上，NightFalcon先绘制服务、数据与工作流的代码图谱，再由智能体调查授权缺口、过度权限和缺失认证等问题，较高严重度的发现会交由独立智能体进行对抗性复核。Intuit报告称，87%的系统发现被确认为已修复漏洞，其余被评估为良性；最常见类型为授权缺口约三成、过度权限近两成、缺失认证约七分之一。Intuit已开源NightFalcon。上述比例均为Intuit自述，尚无第三方验证，开源后的实际效果仍不确定。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把NightFalcon理解成一个不知疲倦的安全巡检员：过去查漏洞要人逐个服务翻代码、猜业务规则，现在它先把整个应用的关系图画出来，再顺着“谁能改这笔报销、哪个服务该拦”这类业务逻辑去找破绽，还会让另一组AI唱反调，避免误报。对普通人来说，这类工具若真能普及，意味着你用的报税、支付类产品在频繁更新时更不容易留下“改个金额就能多拿钱”的口子。但也要清醒：87%的确认率是企业自报，开源不等于好用，其他团队能否复现同样效果、误报会不会拖累工程师，都还要看后续实践。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "Intuit与OpenAI开源安全审查系统NightFalcon相关图片",
+      "selectedOn": "2026-12-04"
+    },
+    {
+      "id": "5d9050077246dd",
+      "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
+      "sources": [
+        {
+          "name": "MIT News",
+          "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203"
+        }
+      ],
+      "publishedAt": "2026-12-03",
+      "source": "MIT News",
+      "title": "MIT学者：企业AI落地瓶颈已从软件转向数据",
+      "summary": "MIT新闻12月3日刊发对MIT信息与决策系统实验室首席研究科学家Kalyan Veeramachaneni的报道。他十余年与企业合作，把产业难题转化为研究课题，提出主动协同分类算法，并开发自动特征合成技术；该技术用于西班牙对外银行反欺诈模型后，误报率降低54%，同时仍能识别真实欺诈。目前他正与巴西淡水河谷合作开发矿卡部件故障预测系统，并创办DataCebo探索合成数据。他认为软件与教育已不再是企业AI的主要障碍，高质量数据才是瓶颈。",
+      "category": "人物对话",
+      "importance": 62,
+      "why": "报道以研究者视角梳理企业AI从特征工程到合成数据的演进，并给出反欺诈误报降54%等具体结果，对理解企业AI落地难点有参考价值。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "MIT新闻12月3日报道，MIT信息与决策系统实验室首席研究科学家Kalyan Veeramachaneni长期与企业合作，把产业问题转化为研究课题。2010年他与一家香精香料公司合作，提出“主动协同分类”算法，用较少的人工作业完成产品分组。此后他聚焦预测式AI，发现特征工程是瓶颈，遂开发自动特征合成算法。西班牙对外银行用该技术重建反欺诈模型，误报率降低54%，仍能识别真实欺诈。目前他正与巴西淡水河谷合作，开发大型运输卡车部件非计划停机预测系统，可细化到单个轮胎。他还创办DataCebo，提供合成数据生成平台。报道称，他认为软件产品和教育已不再是企业AI的主要障碍，高质量数据才是瓶颈；合成数据在偏见与有效性方面仍存疑问。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把企业AI想成做饭：以前缺锅缺菜谱，现在锅和菜谱都不缺了，缺的是新鲜食材——高质量数据。Veeramachaneni的办法是让机器自动“配菜”，把数据里各种组合提前算好，银行反欺诈模型因此少冤枉了54%的正常客户，等于少给好人添麻烦。合成数据则像用食材模型做仿真菜，能大量练手，但味道是否走样、会不会带偏偏见，还得盯着。对普通人来说，短期影响是银行风控、工厂设备维护可能更准、更少误伤；长期看，合成数据若管不好，也可能让AI学到假规律。这事还没定论，值得继续观察。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Seeing the future with enterprise AI",
+      "image": "./illustrations/dialogue.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "MIT学者：企业AI落地瓶颈已从软件转向数据相关图片",
+      "selectedOn": "2026-12-04"
+    },
+    {
+      "id": "cd4f428758b1c6",
+      "url": "https://openai.com/business/customer-stories/pillsbury/",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/pillsbury/"
+        }
+      ],
+      "publishedAt": "2026-12-03",
+      "source": "OpenAI",
+      "title": "Pillsbury用ChatGPT整合律所知识库",
+      "summary": "OpenAI发布案例称，美国律所Pillsbury首席AI官Oz Benamram介绍该所使用ChatGPT Enterprise，让律师检索并比较过往并购交易中的条款措辞，从更丰富的数据集中找出常见表述，作为新案件的参考。他强调AI答案须锚定来源，法律判断仍由律师作出。该所还计划将AI延伸至重塑并购流程，但明确表示目前尚未真正重构并购工作方式。",
+      "category": "行业动态",
+      "importance": 55,
+      "why": "这是OpenAI官方发布的律所应用案例，展示大模型在专业服务知识管理中的落地路径，对法律等行业评估AI采用节奏有参考价值，但属厂商宣传材料，效果数据缺失。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "OpenAI于2026年12月3日发布客户案例，介绍美国律所Pillsbury使用ChatGPT Enterprise的情况。该所首席AI官Oz Benamram举例说，律师可以询问过去五年可比并购交易中某一条款是如何措辞的，AI会从更丰富的数据集中找出匹配事项、比较相关条款并呈现最常见表述，供律师在新案件中参考。他强调工具将每个答案锚定在来源上，便于律师核查，但看到来源本身并不等于答案准确，法律判断仍由律师掌握。推广方面，他建议先向律师解释变革为何更好，再让客户切实感受到更快更好的结果。长期看，他希望借此重塑并购流程，但明确表示目前尚未真正重构并购工作方式。案例未披露使用规模、效率提升幅度等量化数据。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把这理解成给律所装了一个“内部经验搜索引擎”：过去资深律师脑子里的条款写法、旧交易里的惯用表述，现在新律师也能快速翻出来对照，不用从头问人。对普通人的影响是，如果你委托律所处理并购等业务，律师可能更快给出有先例支撑的方案，收费结构也可能随效率变化而调整。但要注意，AI只是把旧材料摆到桌面上，选哪条、怎么改仍靠律师判断，答案对错不能全交给机器。另外，这是OpenAI自己发布的宣传案例，实际省了多少时间、有没有出错，外界还看不到独立验证，效果需要打个问号。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Pillsbury is rethinking access to its collective legal knowledge",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "Pillsbury用ChatGPT整合律所知识库相关图片",
+      "selectedOn": "2026-12-04"
+    },
     {
       "id": "5c2bf9e7fd8ec7",
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence/",
@@ -314,6 +448,40 @@
       "imageKind": "编辑示意图",
       "imageAlt": "GitHub推AI代码安全多层扫描相关图片",
       "selectedOn": "2026-12-03"
+    },
+    {
+      "id": "e7790c151146b2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content="
+        }
+      ],
+      "publishedAt": "2026-12-01",
+      "source": "Google DeepMind",
+      "title": "DeepMind开源CellGemma预测细胞药物反应",
+      "summary": "Google DeepMind发布开源基础模型CellGemma，用于预测人类细胞对候选药物的反应。该模型基于Gemma 4 E4B架构，训练数据超过5.64亿个细胞状态，可模拟小分子药物、细胞因子、CRISPR基因扰动及真实患者治疗数据四类干预。在合作研究中，团队用其对近2万个基因和1.5万种药物做超百万次虚拟筛选，找出能提升GPNMB表达的候选药，并在甲状腺癌细胞实验中验证：经药物预处理的肿瘤细胞可被GPNMB CAR T细胞清除，单用CAR T则不能。模型以Apache 2.0协议开放，可在单张工作站GPU上本地运行。",
+      "category": "产品动态",
+      "importance": 78,
+      "why": "开源且可在单卡本地运行，把大规模虚拟药物筛选门槛降到普通实验室；并有实验室验证的CAR T增敏案例，对肿瘤研究有直接参考价值。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "Google DeepMind于2026年12月1日发布CellGemma，一个预测细胞对治疗干预反应的开源基础模型。它基于Gemma 4 E4B架构，规模约为去年27B模型的六分之一，训练覆盖超5.64亿个细胞状态，支持小分子药物、细胞因子、CRISPR扰动和患者肿瘤治疗数据四类输入，还能同时建模多个基因变化的组合效应。官方称其在全部32项基因活性变化预测基准上均优于群体平均值。在肿瘤学验证中，团队针对GPNMB抗原做全基因组和化合物虚拟筛选，预测出可提升该抗原表达的候选药；合作者在低表达GPNMB的甲状腺癌细胞系中测试，部分药物确实提高了蛋白表达，预处理后GPNMB CAR T细胞能清除肿瘤细胞，而单用CAR T不能。需注意，这仍是细胞层面的概念验证，尚未进入动物或人体试验，具体药名和量化提升幅度未在正文披露。",
+          "sections_note": ""
+        },
+        {
+          "heading": "换成人话",
+          "text": "过去找抗癌药组合，像在漆黑仓库里靠手感摸开关：科学家凭经验挑几个基因或药物，再到实验台上逐个试，慢且贵，绝大多数可能性根本没被试过。CellGemma相当于先给仓库装了张地图和模拟器，在电脑里把上万个基因、上万种药快速跑一遍，标出哪几个最可能让癌细胞露出破绽。这次它指出的方向是：先用小分子药把肿瘤表面的GPNMB标签调高，CAR T免疫细胞才认得出并消灭它。对普通人的意义在于，这类虚拟筛选有望压缩早期药物发现的试错成本，让更多冷门靶点被看见；但它目前只是实验室里的概念验证，离临床用药还有很长距离，不能理解为已有新疗法可用。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "DeepMind开源CellGemma预测细胞药物反应相关图片",
+      "selectedOn": "2026-12-04"
     },
     {
       "id": "3048bf3e024d45",
@@ -23614,13 +23782,13 @@
       "accessNote": "原始报告页面目前访问受限；此条作为历史档案保留，暂无可靠的替代公开入口。"
     }
   ],
-  "editionDate": "2026-12-03",
+  "editionDate": "2026-12-04",
   "dailyIds": [
     "939519f2a6359a",
     "4bcb50a4fcf739",
     "a631707a165c21",
-    "3048bf3e024d45",
-    "c3bd158a0d643b"
+    "4bf92543ca2a28",
+    "e7790c151146b2"
   ],
-  "editionUpdatedAt": "2026-12-03T15:36:16.948174+00:00"
+  "editionUpdatedAt": "2026-12-04T11:26:43.376177+00:00"
 }
