@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-04T11:26:43.376177+00:00",
-  "lastCheckedAt": "2026-12-04T11:26:43.376177+00:00",
+  "updatedAt": "2026-12-04T21:22:48.300101+00:00",
+  "lastCheckedAt": "2026-12-04T21:22:48.300101+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
@@ -9,8 +9,7 @@
     },
     {
       "source": "Google DeepMind",
-      "ok": true,
-      "candidates": 2
+      "ok": false
     },
     {
       "source": "Google AI",
@@ -65,7 +64,7 @@
     {
       "source": "TechCrunch AI",
       "ok": true,
-      "candidates": 4
+      "candidates": 3
     },
     {
       "source": "MIT Technology Review",
@@ -79,7 +78,8 @@
     },
     {
       "source": "量子位",
-      "ok": false
+      "ok": true,
+      "candidates": 2
     },
     {
       "source": "Simon Willison",
@@ -89,7 +89,7 @@
     {
       "source": "Latent Space",
       "ok": true,
-      "candidates": 5
+      "candidates": 7
     },
     {
       "source": "腾讯新闻",
@@ -185,6 +185,39 @@
       "selectedOn": "2026-12-04"
     },
     {
+      "id": "22baa50f955c7a",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "sources": [
+        {
+          "name": "Google Research",
+          "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+        }
+      ],
+      "publishedAt": "2026-12-03",
+      "source": "Google Research",
+      "title": "谷歌发布医疗开源模型MedGemma 2",
+      "summary": "2026年12月3日，Google Research宣布医疗开源模型MedGemma 2正式可用。该模型基于Gemma 4构建，新增原生医疗工具调用与引用溯源能力，提供26B MoE和E4B两种规格，分别面向医院服务器与移动、离线设备。谷歌称初代MedGemma已被下载超1000万次、衍生模型超1000个。官方基准显示，其在电子病历检索、临床计算代码生成等任务上较Gemma 4有提升，但谷歌明确该模型不能直接用于临床诊断或治疗决策，需开发者自行验证适配。",
+      "category": "产品动态",
+      "importance": 72,
+      "why": "医疗AI是生成式模型落地最受关注的领域之一，开源且支持本地部署的医疗模型会降低开发者门槛，但官方免责声明也提示其距离临床实用仍有距离。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "谷歌发布MedGemma 2，定位为面向健康AI开发者的开源基础模型，基于Gemma 4构建。相比前代仅支持问答，新模型加入原生工具调用和引用溯源，可生成SQL、FHIR查询读取患者病历，编写Python代码计算临床评分，并在回答中标注参考来源。模型分两档：26B MoE每次激活4B参数，面向医院服务器和私有云；E4B面向移动设备和离线工作站，4位精度下可在手机端运行。谷歌公布其在MedAgentBench、AgentEHR、MedCalc-Bench等基准上较Gemma 4有提升，但未给出绝对分数。谷歌同时声明，模型输出不能直接用于临床诊断、患者管理或治疗建议，需独立验证。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把MedGemma 2理解成一个开源的“医疗AI毛坯房”：谷歌把图纸和建材都公开了，医院或创业公司可以搬回自己的服务器甚至手机里改造，不用把病人数据传到别人云端。它比上一代多了一项本事——会主动“查资料、调工具”，比如去病历系统里翻记录、按公式算分数，再把依据标出来，方便医生核对。对普通人来说，短期不会直接感受到变化，因为这类模型还不能替代医生看病；但它可能让更多小机构用低成本开发出辅助工具，长期或影响就诊流程。需要留意的是，谷歌自己强调这只是起点，实际效果取决于开发者后续验证，宣传中的提升幅度也仅相对自家上一代模型。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "谷歌发布医疗开源模型MedGemma 2相关图片",
+      "selectedOn": "2026-12-05"
+    },
+    {
       "id": "4bf92543ca2a28",
       "url": "https://openai.com/business/customer-stories/intuit/",
       "sources": [
@@ -216,6 +249,39 @@
       "imageKind": "编辑示意图",
       "imageAlt": "Intuit与OpenAI开源安全审查系统NightFalcon相关图片",
       "selectedOn": "2026-12-04"
+    },
+    {
+      "id": "94bcc8641b1b8f",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+        }
+      ],
+      "publishedAt": "2026-12-03",
+      "source": "The Verge AI",
+      "title": "OpenAI因AI数据中心气候污染遭联合国人权投诉",
+      "summary": "国际组织ClientEarth与欧洲智库Leitmotiv向联合国人权理事会投诉，指OpenAI未采取足够措施防止其高耗能AI数据中心通过气候变化造成人权损害。投诉援引投资者备忘录，称OpenAI计划到2030年达到30GW算力，相关温室气体排放或相当于爱尔兰与挪威年排放总和。投诉不具法律约束力，但可能触发联合国专家调查或警告信，并为未来诉讼提供依据。OpenAI回应称有责任减少气候影响，并希望以采购力推动清洁能源。",
+      "category": "行业动态",
+      "importance": 72,
+      "why": "AI能耗与气候责任首次被正式提交联合国人权机制，虽无强制力，但可能为全球针对AI巨头的环境诉讼提供权威依据，影响行业披露与合规走向。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "12月1日，ClientEarth与Leitmotiv向联合国人权理事会“特别程序”提交投诉，指控OpenAI未能防止其AI数据中心通过气候变化造成“人权损害”。投诉引用OpenAI投资者备忘录中2030年30GW算力目标，建模估算相关温室气体排放约115.78兆吨二氧化碳，称相当于爱尔兰与挪威年排放总和。投诉不要求OpenAI出庭，但可能促使联合国特别报告员调查并发出警告信，要求企业提供信息。OpenAI回应称有责任减少气候影响，并希望用采购力推动电网增加清洁能源。投诉方承认联合国决定仅具建议性，但强调可为未来有约束力诉讼提供法律澄清。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "简单说，有人把“AI太费电、加剧气候变暖”这件事告到了联合国，不是要法院判OpenAI赔钱，而是想让国际人权机构给个说法：AI公司烧这么多电，算不算损害普通人的生存权？一旦联合国专家认定有问题，各国环保组织和受影响社区就可能拿着这份意见去本国法院起诉AI公司。对普通人来说，这意味着未来AI服务可能因环保压力涨价或变慢，但也可能倒逼企业公开耗电和排放数据、多用清洁能源。眼下最直接的影响是声誉，法律风险还在后头。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "OpenAI因AI数据中心气候污染遭联合国人权投诉相关图片",
+      "selectedOn": "2026-12-05"
     },
     {
       "id": "5d9050077246dd",
@@ -282,6 +348,39 @@
       "imageKind": "编辑示意图",
       "imageAlt": "Pillsbury用ChatGPT整合律所知识库相关图片",
       "selectedOn": "2026-12-04"
+    },
+    {
+      "id": "a874373c842277",
+      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
+        }
+      ],
+      "publishedAt": "2026-12-03",
+      "source": "TechCrunch AI",
+      "title": "黄仁勋解释英伟达2025年封禁Megaspeed原因",
+      "summary": "2026年12月3日，英伟达CEO黄仁勋在美国参议院银行委员会听证会上解释，公司于2025年6月停止向马来西亚数据中心运营商Megaspeed供应AI芯片，原因是该公司拒绝配合设备检查，引发芯片走私至中国的担忧。黄仁勋称决定由总法律顾问Tim Teter作出，自己事后才得知，并承认与Megaspeed前高管Alice Huang有婚外情，美方怀疑后者为中国间谍。他无法确认英伟达是否通知商务部，承诺调查后告知委员会。",
+      "category": "行业动态",
+      "importance": 78,
+      "why": "事件涉及AI芯片出口管制与头部企业合规，牵出高管私德与国家安全疑云，对理解芯片供应链监管走向有参考价值。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "在参议院银行委员会听证会上，黄仁勋称2025年6月英伟达将Megaspeed列入禁运名单，起因是该公司不愿让英伟达检查部分装有芯片的箱子，总法律顾问Tim Teter据此作出停供决定，黄仁勋表示自己事后才知情。Megaspeed正因芯片是否被转运至中国接受调查，黄仁勋承认与该公司前高管Alice Huang存在婚外情，美方怀疑其为中国间谍。他未能确认英伟达是否向商务部通报相关担忧，仅承诺核查后回复委员会。听证会未给出走私是否属实的结论。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把英伟达比作卖高端食材的供应商，发现买家不让验货，怕货被转卖到禁售地区，于是直接断供。对普通人来说，这类芯片是训练AI的“发动机”，出口管制收紧可能推高算力成本，间接影响AI服务价格与可用性。更值得关注的是，CEO在国会承认私交关系且说不清是否上报监管，说明大公司在敏感技术出口上的内控和透明度仍有漏洞，后续调查可能牵出更多供应链合规要求。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "黄仁勋解释英伟达2025年封禁Megaspeed原因相关图片",
+      "selectedOn": "2026-12-05"
     },
     {
       "id": "5c2bf9e7fd8ec7",
@@ -448,6 +547,41 @@
       "imageKind": "编辑示意图",
       "imageAlt": "GitHub推AI代码安全多层扫描相关图片",
       "selectedOn": "2026-12-03"
+    },
+    {
+      "id": "95be51e5180ad1",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+        }
+      ],
+      "publishedAt": "2026-12-02",
+      "source": "OpenAI",
+      "title": "八家科技巨头联合支持后量子加密迁移",
+      "summary": "2026年12月2日，亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI和甲骨文发表联合声明，支持美国政府推动各组织迁移至NIST后量子密码学（PQC）标准的指导，并称正协助各组织和政府在互联网上实施这一变更。声明未给出具体迁移时间表、各公司分阶段计划或技术实施细节，也未说明对现有加密体系兼容性的处理方式。事件背景是量子计算对传统公钥加密构成潜在威胁，美国政府此前已发布相关指导。",
+      "category": "行业动态",
+      "importance": 78,
+      "why": "八家覆盖云、浏览器、AI和数据库的巨头集体表态，意味着后量子加密迁移从标准制定进入产业协同落地阶段，可能影响未来数年互联网安全基础设施的升级节奏。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "2026年12月2日，OpenAI官网发布一份由亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI和甲骨文共同署名的联合声明。声明表示强烈支持美国政府此前发布的指导，该指导敦促各组织迁移到美国国家标准与技术研究院（NIST）后量子密码学（PQC）标准所规定的算法，并尽快加速迁移。八家公司称，正在努力帮助各组织和政府在互联网范围内实施这一变更。目前仍不确定的是：声明没有列出具体迁移时间表、各公司各自的实施路线、对旧有加密协议的兼容安排，也没有说明政府指导中是否包含强制期限或合规要求。",
+          "text2": ""
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把现在的加密比作一把目前打不开的锁，但量子计算机未来可能配出万能钥匙。后量子加密就是提前换一把新锁，让量子计算机也难撬开。八家掌控云服务、浏览器、操作系统和AI平台的公司一起表态，相当于小区里最有影响力的几户人家带头换锁，会推动整个互联网的锁芯标准跟着变。对普通人来说，短期上网体验不会突变，但银行、购物、聊天等依赖加密的环节会在未来几年逐步升级；长期看，这是防止量子计算成熟后旧加密被攻破的预防性动作，代价是迁移期间可能出现兼容性摩擦和系统维护成本上升。",
+          "text2": ""
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Joint statement on transition to post-quantum cryptography",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "八家科技巨头联合支持后量子加密迁移相关图片",
+      "selectedOn": "2026-12-05"
     },
     {
       "id": "e7790c151146b2",
@@ -752,6 +886,39 @@
       "imageKind": "编辑示意图",
       "imageAlt": "MIT新框架揭示人机协作何时失效相关图片",
       "selectedOn": "2026-12-01"
+    },
+    {
+      "id": "177292e92b24d1",
+      "url": "https://latent.space/p/canva/",
+      "sources": [
+        {
+          "name": "Latent Space",
+          "url": "https://latent.space/p/canva/"
+        }
+      ],
+      "publishedAt": "2026-11-30",
+      "source": "Latent Space",
+      "title": "Canva推自研图像模型Craft与Brush",
+      "summary": "设计平台Canva在AI时代面临前沿实验室竞争压力，其AI研究负责人Stef Corazza向Latent Space介绍了两款自研模型：从零训练的图像生成模型Craft，以及基于开源权重模型的设计编辑视觉语言模型Brush。Craft在DesignArena图像榜单位列第12，单张成本3美分，低于OpenAI和微软的头部模型。Canva同时将MCP和API开放给AI助手，功能与自家产品一致。Corazza称AI只实现用户意图的70%至80%，因此可编辑性是重点。",
+      "category": "产品动态",
+      "importance": 72,
+      "why": "Canva拥有2.6亿月活用户，自研图像模型并开放MCP，反映设计工具在AI时代的防守策略，也影响普通用户的设计工作方式。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "Canva去年成立内部研究实验室，并在收购Leonardo AI后启动自研模型。首款模型Craft从零训练，先规划布局再扩散生成像素，训练数据包括采购数据、Canva自有内容及用户授权数据。发布时DesignArena将其列为图像榜第4，现降至第12，落后于OpenAI、微软、商汤SenseNova、Reve和xAI的Grok图像模型；其单张3美分的成本低于OpenAI头部模型的5.3美分和微软MAI-Image-2.7的3.5美分。数日后推出的Brush用于编辑设计的文字与布局，基于未公开的开源权重模型，目前仅向Pro用户开放。Canva还宣布MCP正式可用，并接入字节跳动Seedance 2.5实现视频生成，但明确不从零构建视频模型。Corazza称MCP与API功能同用户端产品无差异。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "Canva过去靠模板和拖拽设计吸引普通人，如今生成式AI让用户直接打字出图，它必须自己掌握模型，否则会沦为别人模型的展示壳。Craft像一位先画草图再上色的画师，便宜但排名不算顶尖；Brush像一位懂品牌规范的修图师，负责把生成结果改到能用。对普通用户来说，好处是生成图片更便宜、在Canva里改图更顺手，还能在Claude等AI助手里直接调用Canva功能。但也要注意，Canva承认AI只完成七八成意图，最终仍需人工调整；模型排名下滑说明它尚未追平头部实验室，用户选择时不必只看品牌。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "How Canva Competes in the AI Era: Models, Evals & MCP",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "Canva推自研图像模型Craft与Brush相关图片",
+      "selectedOn": "2026-12-05"
     },
     {
       "id": "061e4dd9a34fcc",
@@ -23782,13 +23949,13 @@
       "accessNote": "原始报告页面目前访问受限；此条作为历史档案保留，暂无可靠的替代公开入口。"
     }
   ],
-  "editionDate": "2026-12-04",
+  "editionDate": "2026-12-05",
   "dailyIds": [
     "939519f2a6359a",
     "4bcb50a4fcf739",
+    "a874373c842277",
     "a631707a165c21",
-    "4bf92543ca2a28",
-    "e7790c151146b2"
+    "95be51e5180ad1"
   ],
-  "editionUpdatedAt": "2026-12-04T11:26:43.376177+00:00"
+  "editionUpdatedAt": "2026-12-04T21:22:48.300101+00:00"
 }
