@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-05T17:45:07.923477+00:00",
-  "lastCheckedAt": "2026-12-06T03:41:26.866055+00:00",
+  "updatedAt": "2026-12-06T17:39:11.735180+00:00",
+  "lastCheckedAt": "2026-12-06T17:39:11.735180+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
@@ -64,7 +64,7 @@
     {
       "source": "TechCrunch AI",
       "ok": true,
-      "candidates": 2
+      "candidates": 1
     },
     {
       "source": "MIT Technology Review",
@@ -74,7 +74,7 @@
     {
       "source": "The Verge AI",
       "ok": true,
-      "candidates": 2
+      "candidates": 3
     },
     {
       "source": "量子位",
@@ -84,7 +84,7 @@
     {
       "source": "Simon Willison",
       "ok": true,
-      "candidates": 8
+      "candidates": 7
     },
     {
       "source": "Latent Space",
@@ -117,7 +117,7 @@
       "ok": true,
       "stage": "search-responded, public-index-readable",
       "count": 2,
-      "readable": 2
+      "readable": 1
     },
     {
       "source": "新华网",
@@ -214,6 +214,72 @@
       "imageKind": "编辑示意图",
       "imageAlt": "苹果CoRe：理解与生成共用一套表征相关图片",
       "selectedOn": "2026-12-06"
+    },
+    {
+      "id": "ac4c28c6ab04be",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+        }
+      ],
+      "publishedAt": "2026-12-05",
+      "source": "OpenAI",
+      "title": "OpenAI与Anthropic称发现互联网加密弱点",
+      "summary": "2026年12月5日，OpenAI与Anthropic发布联合声明，称两家研究人员在测试未发布模型时，各自发现部分保护互联网的密码学存在弱点。声明强调，弱点源于底层数学问题且一直存在，不影响NIST后量子标准，也非对公众的即时威胁。两家公司已向美国政府报告并协商披露节奏，政府12月2日公告提及相关发现。两家公司支持加快向后量子密码迁移，并将自身系统迁移时间提前至2027年上半年，关键系统更早完成。",
+      "category": "行业动态",
+      "importance": 88,
+      "why": "AI头部实验室首次联合披露模型辅助发现的密码学弱点，并推动全行业加速后量子迁移，涉及网络安全与AI能力边界，影响广泛。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "OpenAI与Anthropic在12月5日联合声明中称，研究人员在测试未发布模型时，分别发现部分互联网加密所依赖的数学基础存在弱点。声明强调这些弱点一直存在，不影响NIST后量子标准，也不是对公众的即时威胁。两家公司已向美国政府报告并协商披露内容与时机，政府12月2日公告提及相关发现。两家公司支持加快向后量子密码迁移，并将自身系统迁移从数年后提前至2027年上半年，关键系统更早完成。声明未公布具体算法、方法或发现时间线，并称已限制相关发现访问、加强模型安全。弱点与Anthropic近期格密码论文无关。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把互联网加密想成一把用了很多年的锁，AI在测试中摸到了锁芯里一直存在的细小裂纹。裂纹不是AI新凿的，也不代表明天就有人能开门，但说明这把锁该换了。两家公司把发现先交给政府，再商量怎么说、何时说，同时决定自己先换锁，还把换锁时间表提前。对普通人来说，眼下不用恐慌，但银行、网站和软件厂商会更快升级到后量子加密。更值得留意的是，AI正被用来找安全漏洞，能力越强，防守方越要抢时间。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "OpenAI与Anthropic称发现互联网加密弱点相关图片",
+      "selectedOn": "2026-12-07"
+    },
+    {
+      "id": "b3cc91b365aa6a",
+      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+      "sources": [
+        {
+          "name": "Latent Space",
+          "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/"
+        }
+      ],
+      "publishedAt": "2026-12-04",
+      "source": "Latent Space",
+      "title": "Anthropic押注15亿美元AI服务公司Ode",
+      "summary": "AI服务公司Ode由前Fractional AI团队与Anthropic合作成立，2026年7月启动，获Anthropic、Blackstone、Hellman & Friedman等共15亿美元投资。其CTO Eddie Siegel在播客中称，公司以小型工程师团队承接企业AI落地项目，不建平台，认为模型即平台；团队约百人、年增约六倍，曾接手一家30人服务商交付源码仅用Word文档的项目。公司还计划开展并购，并正首次尝试AI代码现代化项目，客户称其年价值超30亿美元。",
+      "category": "行业动态",
+      "importance": 72,
+      "why": "15亿美元押注AI服务模式，反映模型厂商向企业落地环节延伸，也暴露传统按小时计费咨询的脆弱性，对AI商业化路径有风向标意义。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "据Latent Space播客，Ode CTO Eddie Siegel与工程师Hugh Wimberly介绍，团队前身Fractional AI低调运营两年半，2026年5月被Anthropic选中组建服务合资公司，7月正式推出Ode，Anthropic、Blackstone、Hellman & Friedman等共投入15亿美元。Ode不建平台，以小型“AI工程师”团队嵌入客户解决落地问题，约百人、年增约六倍，约八成成员有十年以上经验。公司称曾接手一家30余人服务商的项目，对方交付源码竟是Word文档；目前正首次承接AI代码现代化项目，客户称年价值超30亿美元，双方设里程碑分阶段决策。播客还提到按结果定价谈判受挫、8月收购Casper Studios等细节，但具体财务与项目成效尚未披露。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把Ode理解成“AI装修队”：不卖图纸和工具，而是派几个老师傅直接住进客户家里把活干完。过去企业上AI，要么买软件自己摸索，要么请传统咨询公司按人头按小时收费；Ode赌的是代码和智能变便宜后，值钱的是懂业务、能动手的人。对普通人来说，这类公司若跑通，医院、保险公司等大机构的后台流程可能更快更便宜，比如文档处理成本从1美元降到8美分；但另一面，靠卖工时的咨询岗位会受挤压。至于“四个人几个月创造十亿美元价值”更像愿景，能否复制仍需观察。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "Anthropic押注15亿美元AI服务公司Ode相关图片",
+      "selectedOn": "2026-12-07"
     },
     {
       "id": "76cf40d9ac2b0f",
@@ -315,6 +381,39 @@
       "imageKind": "编辑示意图",
       "imageAlt": "谷歌发布医疗开源模型MedGemma 2相关图片",
       "selectedOn": "2026-12-05"
+    },
+    {
+      "id": "ebbfe3d9f0b372",
+      "url": "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning",
+      "sources": [
+        {
+          "name": "Apple Machine Learning",
+          "url": "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning"
+        }
+      ],
+      "publishedAt": "2026-12-03",
+      "source": "Apple Machine Learning",
+      "title": "苹果提出HyperTransport：文生图控制提速数千倍",
+      "summary": "苹果机器学习团队在NeurIPS发表论文，提出HyperTransport框架，用于更高效地控制文生图模型。现有激活引导方法需针对每个概念单独优化，耗时至少数分钟，难以应对概念集庞大或临时指定的场景。HyperTransport用超网络把CLIP编码的嵌入直接映射为干预参数，以最优传输损失端到端训练，单次前向即可生成新干预，比逐概念拟合快3600至7000倍。在158个未见测试概念上，其效果与最强基线相当，人类和视觉语言模型评委约两倍更偏好它而非提示词方法。",
+      "category": "产品动态",
+      "importance": 62,
+      "why": "这是苹果在生成模型可控性上的研究进展，把逐概念优化变成一次前向预测，若能落地，将影响文生图工具的精细控制方式。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "苹果机器学习团队发布论文《HyperTransport: Amortized Conditioning of T2I Generative Models》，被NeurIPS收录。研究针对激活引导方法的一个瓶颈：每新增一个控制概念，都要在目标模型上单独优化，至少耗时数分钟，概念集大或请求时才指定概念时难以部署。HyperTransport用超网络把预训练CLIP编码器的嵌入直接映射为干预参数，以最优传输损失端到端训练；训练完成后，每个新干预只需一次超网络前向，比逐概念拟合快3600至7000倍。团队在DMD2、Nitro-1-PixArt和FLUX.2 [klein]上，用158个训练中未出现的概念测试，称其效果匹配最强逐概念基线，人类与视觉语言模型评委约两倍更偏好它而非提示词。论文未披露推理开销、误用风险等部署细节。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把文生图模型想成一台调音台，过去想让它“更复古一点”或“更明亮一点”，得为每个词单独调一次旋钮，费时又麻烦。HyperTransport相当于提前学会“看词直接给旋钮位置”，新词来了也能一次到位，不用反复试调。对普通人来说，这意味着未来修图或生成图片时，调节风格强度可能像拖动滑杆一样即时、连续，还能用参考图直接引导文字生成。不过目前仍是研究阶段，离日常产品还有距离；论文也没说明大规模开放后会不会被滥用，或生成质量在复杂概念上是否稳定。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "HyperTransport: Amortized Conditioning of T2I Generative Models",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "苹果提出HyperTransport：文生图控制提速数千倍相关图片",
+      "selectedOn": "2026-12-07"
     },
     {
       "id": "4bf92543ca2a28",
@@ -818,6 +917,39 @@
       "selectedOn": "2026-12-06"
     },
     {
+      "id": "613560cffec551",
+      "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
+      "sources": [
+        {
+          "name": "MIT News",
+          "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201"
+        }
+      ],
+      "publishedAt": "2026-12-01",
+      "source": "MIT News",
+      "title": "MIT专家激辩AI玩具对儿童影响",
+      "summary": "2026年10月26日，MIT举办Arthur Miller科学伦理讲座，主题为AI玩具对童年的影响。Snorble创始人Rizkalla、加州大学欧文分校教授Ito和MIT教授Turkle参与讨论。Rizkalla称自己是AI乐观派，但承认资本激励错位；Ito认为AI可帮助儿童建立社交连接，反对按年龄一刀切封禁；Turkle则批评AI正在让儿童“去技能化”，并反对聊天机器人用第一人称对儿童说“我爱你”。三人均认为需要护栏，但在保护力度上存在分歧。",
+      "category": "行业动态",
+      "importance": 62,
+      "why": "AI玩具正快速进入儿童生活，MIT这场讨论汇集产业与学界，呈现乐观与警惕两种立场，为监管和产品设计提供参考。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "MIT于2026年10月26日举办Arthur Miller科学伦理讲座，主题为“人工伴侣：AI玩具对童年未来的意义”。Snorble创始人兼CEO Mike Rizkalla、加州大学欧文分校教授Mimi Ito、MIT科技与社会研究教授Sherry Turkle分别发言并参与讨论。Rizkalla介绍实体AI在玩具中的增长，称2020年相关投资达49亿美元，但指出资本与激励错位。Ito认为数字工具扩大了儿童能动性，并反对按年龄全面封禁，称这会伤害残障和神经多样性儿童。Turkle则称AI正在让儿童“去技能化”，并批评聊天机器人以第一人称对儿童说“我爱你”，认为这种设计应被取消。讨论中，Turkle还提到自己曾被AI错误介绍为《纽约客》诗歌编辑，以此说明AI会出错。三人一致认为需要护栏，但Turkle主张全面保护，Ito和Rizkalla倾向适度监管。目前尚无具体政策或产品标准出台。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "简单说，就是一群研究孩子和技术的专家在吵：AI玩具到底是在陪孩子，还是在害孩子。做玩具的老板说，这行有钱有技术，但大家更想赚快钱，不太管对孩子好不好。有教授说，AI能帮一些孩子交朋友、学东西，一刀切禁止反而伤到最需要帮助的孩子。另一位教授更担心，孩子会越来越依赖机器，连自己思考都懒得做；更别扭的是，玩具用“我”跟孩子说“我爱你”，孩子容易当真。对普通家长来说，这场讨论没有给出标准答案，但提醒了一件事：买不买AI玩具、怎么用，最终得由家长自己定规矩，别把陪伴和教育的责任全交给机器。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Children, AI, and chatbots",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "MIT专家激辩AI玩具对儿童影响相关图片",
+      "selectedOn": "2026-12-07"
+    },
+    {
       "id": "939519f2a6359a",
       "url": "https://www.news.cn/tech/20261201/0321dc048763465883c6dd18a83642fe/c.html",
       "sources": [
@@ -987,6 +1119,39 @@
       "imageKind": "编辑示意图",
       "imageAlt": "谷歌研究谈果蝇大脑图谱：连接组不等于意识上传相关图片",
       "selectedOn": "2026-12-01"
+    },
+    {
+      "id": "abf42666bd066b",
+      "url": "https://machinelearning.apple.com/research/efficiency-structured-pruning",
+      "sources": [
+        {
+          "name": "Apple Machine Learning",
+          "url": "https://machinelearning.apple.com/research/efficiency-structured-pruning"
+        }
+      ],
+      "publishedAt": "2026-11-30",
+      "source": "Apple Machine Learning",
+      "title": "苹果提出IDEA Prune：小模型预训练剪枝新法",
+      "summary": "苹果与佐治亚理工的研究者在NeurIPS论文中讨论边缘设备小模型训练路径。团队提出“先扩大再剪枝”框架，按全成本核算发现：传统分阶段流程（先训大模型、再剪枝、再恢复）在相同总token预算下并不稳定优于直接训练小模型。为此提出IDEA Prune，将扩大预训练、迭代结构化剪枝与恢复统一到单一余弦退火学习率调度中。在2.8B压缩至1.3B、最多2T token的受控实验中，MMLU准确率达46.4%，传统流程为31.4%–33.4%；监督微调后指令跟随、数学与代码任务持平或更优。",
+      "category": "报告解读",
+      "importance": 62,
+      "why": "论文给出可复现的全成本对比，纠正“先大后剪”必然省算力的直觉，并给出统一调度方案；对端侧小模型训练路线有直接参考价值，但结论限于特定规模与数据条件。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "苹果机器学习团队与佐治亚理工学院研究者发表NeurIPS论文，研究小语言模型预训练中的结构化剪枝效率。团队提出“扩大再剪枝”框架，把训练放大模型的前期成本计入总账，发现传统三段式流程在相同总token预算下并不稳定优于直接训练目标尺寸小模型。为此提出IDEA Prune，把扩大模型预训练、迭代结构化剪枝和恢复整合进一个余弦退火学习率调度。受控实验将2.8B模型压到1.3B、最多用2T token，MMLU准确率46.4%，传统流程31.4%–33.4%。论文还称中间检查点比完全收敛检查点更适合作为剪枝起点，约2.6倍扩大因子在测试区间最佳。上述结论限于论文设定规模与数据，尚未见独立复现。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "过去有种省事思路：先养一个“大号”模型，再削成小号，好像比直接养小号划算。但论文提醒，养大号本身也烧钱烧数据，算总账未必赚。IDEA Prune相当于把“养大、削小、补课”三步并成一条流水线，用同一套学习节奏调度，避免各阶段脱节。对普通人的影响是间接的：手机、耳机等端侧AI若能用更少算力训出够用的小模型，产品迭代可能更快、成本更低；但论文仍是实验室结果，离实际产品落地还有距离，且不意味着所有场景都该先训大再剪。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "On the Efficiency of Structured Pruning in Small Language Model Pretraining",
+      "image": "./illustrations/report.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "苹果提出IDEA Prune：小模型预训练剪枝新法相关图片",
+      "selectedOn": "2026-12-07"
     },
     {
       "id": "b38afe7441a142",
@@ -24116,13 +24281,13 @@
       "accessNote": "原始报告页面目前访问受限；此条作为历史档案保留，暂无可靠的替代公开入口。"
     }
   ],
-  "editionDate": "2026-12-06",
+  "editionDate": "2026-12-07",
   "dailyIds": [
+    "ac4c28c6ab04be",
     "e3da7edc78ad1d",
     "939519f2a6359a",
     "4bcb50a4fcf739",
-    "a874373c842277",
-    "a631707a165c21"
+    "a874373c842277"
   ],
-  "editionUpdatedAt": "2026-12-05T17:45:07.923477+00:00"
+  "editionUpdatedAt": "2026-12-06T17:39:11.735180+00:00"
 }
