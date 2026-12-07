@@ -1,20 +1,21 @@
 {
-  "updatedAt": "2026-12-06T17:39:11.735180+00:00",
-  "lastCheckedAt": "2026-12-07T03:59:42.988657+00:00",
+  "updatedAt": "2026-12-07T22:29:07.863752+00:00",
+  "lastCheckedAt": "2026-12-07T22:29:07.863752+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
       "ok": true,
-      "candidates": 14
+      "candidates": 12
     },
     {
       "source": "Google DeepMind",
-      "ok": false
+      "ok": true,
+      "candidates": 2
     },
     {
       "source": "Google AI",
       "ok": true,
-      "candidates": 5
+      "candidates": 4
     },
     {
       "source": "Google Research",
@@ -24,12 +25,12 @@
     {
       "source": "AWS AI",
       "ok": true,
-      "candidates": 0
+      "candidates": 8
     },
     {
       "source": "MIT News",
       "ok": true,
-      "candidates": 5
+      "candidates": 4
     },
     {
       "source": "Berkeley AI Research",
@@ -44,12 +45,12 @@
     {
       "source": "Hugging Face",
       "ok": true,
-      "candidates": 11
+      "candidates": 8
     },
     {
       "source": "Microsoft Research",
       "ok": true,
-      "candidates": 1
+      "candidates": 0
     },
     {
       "source": "NVIDIA AI",
@@ -79,17 +80,17 @@
     {
       "source": "量子位",
       "ok": true,
-      "candidates": 0
+      "candidates": 2
     },
     {
       "source": "Simon Willison",
       "ok": true,
-      "candidates": 7
+      "candidates": 6
     },
     {
       "source": "Latent Space",
       "ok": true,
-      "candidates": 8
+      "candidates": 6
     },
     {
       "source": "腾讯新闻",
@@ -116,8 +117,8 @@
       "source": "人民网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 3,
-      "readable": 2
+      "count": 2,
+      "readable": 1
     },
     {
       "source": "新华网",
@@ -149,6 +150,138 @@
     }
   ],
   "articles": [
+    {
+      "id": "5170fa581b7b4a",
+      "url": "https://finance.people.com.cn/n1/2026/1207/c1004-40846655.html",
+      "sources": [
+        {
+          "name": "人民网",
+          "url": "https://finance.people.com.cn/n1/2026/1207/c1004-40846655.html"
+        }
+      ],
+      "publishedAt": "2026-12-07",
+      "source": "人民网",
+      "title": "AI4S时代科研诚信指南4.0发布",
+      "summary": "第三届玉渊潭科研诚信会议在北京举行，主题为“AI for science时代可信研究生态建设”。中信所发布《学术出版中AIGC使用边界指南4.0》，明确禁止用AI模拟专家访谈生成观点性调研结论，编辑和审稿人不得将最终决策交由AI替代。会议还发布撤稿治理报告，提出撤稿应恪守五项原则，梳理11种应撤稿情形和5种不宜直接撤稿情形。专家警示“合成共识”风险，呼吁健全科学纠错机制。中信所与多家国际出版机构续签或新签合作协议。",
+      "category": "行业动态",
+      "importance": 72,
+      "why": "AI深度介入科研与出版，边界不清易滋生新型学术不端。指南4.0和撤稿治理规则为期刊、高校和研究者提供操作依据，关系学术生态可信度。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "中信所在第三届玉渊潭科研诚信会议上发布《学术出版中AIGC使用边界指南4.0》。新版指南明确两条红线：禁止用AI模拟专家访谈生成观点性调研结论；编辑、审稿人不能把最终决策交给AI，AI只能作为辅助工具。中信所杨代庆表示，需推动规范上升为科研诚信标准。会议同时发布撤稿治理报告，提出以纠正记录为目的等五项原则，列出重大研究错误、数据或图像造假、不当使用人工智能、严重伦理违规等11种应撤稿情形，以及证据不足或调查未完成、局部错误不影响核心结论等5种不宜直接撤稿情形。国际出版伦理委员会理事胡昌杰警示“合成共识”：错误论断经互联网和AI放大，看似被多个系统重复，实则源头未经实证。会议期间，中信所与STM续签合作谅解备忘录，与威立续签战略合作协议，与英国物理学会出版社首次签约。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把AI想成一个能力很强但不会担责的实习生：查资料、润色文字可以，但不能让它冒充专家接受访谈、编出“调研结论”，也不能让编辑和审稿人把录用与否的最终决定权交给它。撤稿则像论文的“召回通知”，目的是把错误记录改正，而不是给作者或机构贴耻辱标签。指南把该撤和不该撤的情形分开，是防止“一有质疑就撤稿”或“证据不足也硬撤”。对普通人来说，这意味着以后读到的论文，AI参与程度会更透明，错误结论被反复引用、越传越像真的情况有望减少。不过，指南目前仍是行业规范，约束力取决于期刊和机构是否采纳，具体执行效果尚待观察。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "近日，中国科学技术信息研究所（以下简称“中信所”）在京举办第三届玉渊潭科研诚信会议，主题为“AI for science时代可信研究生态建设”。与会专家聚焦人工智能赋能科学研究（AI4S）范式下的科研诚信治理、学术论文撤稿等热点议题展开研讨。",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "AI4S时代科研诚信指南4.0发布相关图片",
+      "selectedOn": "2026-12-08"
+    },
+    {
+      "id": "35eaeaa01ebca9",
+      "url": "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/",
+      "sources": [
+        {
+          "name": "AWS AI",
+          "url": "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/"
+        }
+      ],
+      "publishedAt": "2026-12-07",
+      "source": "AWS AI",
+      "title": "AWS开源智能体操作系统Quick",
+      "summary": "AWS发布博客介绍其智能体操作系统Quick，并宣布以开源形式随Strands Agents和AI Functions发布。该系统用确定性协调器调度线程，将智能体运行在独立工作进程中，会话以只追加事件记录保存，使任务在用户关闭应用后仍可继续、崩溃后可在别处恢复。同一运行时支撑桌面、网页、移动端等多个入口。基于该系统的深度研究功能在公开基准DRACO上得分82.2，高于对比的四款智能体。",
+      "category": "产品动态",
+      "importance": 72,
+      "why": "这是云厂商把操作系统式调度引入智能体运行时的公开实践，且选择开源，可能影响开发者构建长任务智能体的方式，但实际采用效果尚待观察。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "AWS在官方博客中介绍智能体操作系统Quick的架构：协调器由纯代码实现、不含模型，负责决定线程由哪个工作进程执行并按优先级排队；智能体运行在工作进程中，单个模型调用卡死或工具崩溃只影响一个工作进程。每次对话、任务和例行运行都对应一个只追加事件的会话记录，用于重建用户与模型所见内容，并支持后台任务在应用关闭后继续、重连后补齐、工作进程丢失后迁移重启。权限审批时线程暂停而其他线程继续。同一运行时服务桌面、网页、移动端、浏览器扩展和Office插件等入口。基于该系统重建的深度研究功能在公开基准DRACO上得分82.2，博客称高于另外四款对比智能体，但未披露对比对象与评测细节。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把Quick理解成给AI智能体配了一个“任务调度中心”：以前智能体像一个人同时干所有活，电脑一关、程序一崩，活就没了；现在它把活拆成小任务分给不同“工人”，进度记在账本上，窗口关了还能接着干，一个工人出问题也不拖垮其他人。对普通人来说，最直接的变化是让AI做耗时较长的研究或整理时，不必一直开着页面等，中途还能暂停某条线索、批准敏感操作。不过这套系统目前面向开发者，普通用户能否用上、体验如何，取决于后续产品落地，博客中的基准分数也缺少第三方复现。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Agentic OS: How AWS Quick runs and coordinates agents",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "AWS开源智能体操作系统Quick相关图片",
+      "selectedOn": "2026-12-08"
+    },
+    {
+      "id": "09471ae4077500",
+      "url": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
+      "sources": [
+        {
+          "name": "MIT News",
+          "url": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207"
+        }
+      ],
+      "publishedAt": "2026-12-07",
+      "source": "MIT News",
+      "title": "哈萨比斯MIT对话：AI商业化超预期，科学家角色待解",
+      "summary": "2026年12月3日，MIT校长科恩布鲁斯与诺贝尔奖得主、Google DeepMind联合创始人哈萨比斯在MIT举行对话，由麦戈文脑研究所主办。哈萨比斯表示，AI商业化速度超出预期，由此带来滥用与目标错位双重风险，企业、研究机构和国家的竞赛不利于合作与审慎思考。他认为大学应在AI安全、透明度与评测基准上发挥关键作用，并建议学生关注应用科学。他同时看好AI推动科学发现，但强调人类提出假设与验证结果仍不可替代。",
+      "category": "人物对话",
+      "importance": 72,
+      "why": "哈萨比斯是AI领域核心人物，其对商业化速度、安全风险与大学角色的判断，能反映头部AI机构对治理与科研生态的取向，对理解AI政策与人才方向有参考价值。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "12月3日，MIT校长科恩布鲁斯与Google DeepMind联合创始人、2024年诺贝尔化学奖得主哈萨比斯在MIT克雷斯吉礼堂对话，活动由麦戈文脑研究所主办。哈萨比斯称，AI成为商业技术的速度快于预期，正面与负面效应并存；企业、研究组和国家间的竞赛不利于合作与审慎思考，并放大AI被滥用和偏离目标的风险。他主张建立防护措施，由大学与产业合作研究AI安全与透明度，开发新基准评估系统内部机制。他还建议学生关注应用科学，认为提出真正新颖的假设往往比解决问题更难，人类专业判断仍不可替代。对话未给出具体政策方案或时间表。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把AI想象成一辆突然提速的赛车：跑得快是好事，但刹车和方向盘还没完全装好。哈萨比斯的意思是，各家公司和各国都在抢跑，容易顾不上安全，所以需要大学这类“第三方质检员”来定标准、查隐患。对普通人来说，短期影响是AI工具会更快进入工作和生活，但出错、被滥用的情况也可能增多；长期看，如果安全研究跟上，AI有望加速新药和科学发现。对选专业的学生，他的建议很直白：别只学写代码，数学、博弈论等应用科学和提出好问题的能力会更值钱。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "What does it mean to be a scientist in a world with AI?",
+      "image": "./illustrations/dialogue.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "哈萨比斯MIT对话：AI商业化超预期，科学家角色待解相关图片",
+      "selectedOn": "2026-12-08"
+    },
+    {
+      "id": "e14a1ba1ef3fcc",
+      "url": "https://www.qbitai.com/2026/12/515753.html",
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515753.html"
+        }
+      ],
+      "publishedAt": "2026-12-07",
+      "source": "量子位",
+      "title": "中国电信发布285B大模型Xing4.1-Preview",
+      "summary": "中国电信正式发布千亿参数大模型Xing4.1-Preview，并展示多项实测。在模拟网络运维中，模型通过多轮工具调用定位故障根因；在数据分析任务中，自主发现销售额增长但利润亏损的异常；在代码修复场景中，定位并修复退款逻辑Bug。模型采用MLA、DSA、IndexShare等技术优化长上下文推理，并借助众智FlagOS实现8款芯片适配。同时，星辰超级智能体升级至3.0版本，平台已汇聚超140个大模型，服务客户超7万家。",
+      "category": "产品动态",
+      "importance": 85,
+      "why": "运营商自研千亿大模型并落地复杂业务场景，体现AI从基础设施向业务流程渗透，对行业竞争格局和企业智能化转型有参考意义。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "中国电信发布285B参数大模型Xing4.1-Preview，官方实测覆盖七个场景。在网络运维模拟中，模型通过分析拓扑和日志，将故障定位到设备标识符变更导致认证失败；在企业数据分析中，模型从3.6万条记录中自主发现某渠道销售额增长但利润亏损的异常；在代码修复中，模型定位到历史兼容逻辑错误覆盖财务账本数据，导致退款重复扣减优惠券。技术层面，模型采用MLA压缩KV Cache、DSA筛选历史信息、IndexShare共享注意力索引，并借助众智FlagOS实现8款芯片适配。同时，星辰超级智能体升级至3.0，平台汇聚超140个大模型，服务客户超7万家。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把Xing4.1-Preview理解成一个能自己动手查问题的“数字工程师”。以前大模型更像问答机器人，问一句答一句；现在它能像人一样翻日志、查表格、改代码，一步步找到问题根源。比如网络断了，它能自己判断是哪台设备、哪个时间点出了岔子；企业账目不对劲，它能从海量数据里揪出是哪个渠道在亏钱。对普通人来说，这类模型成熟后，企业客服、运维、数据分析等环节的响应速度可能更快，出错率更低。但实测毕竟是模拟环境，真实业务中的复杂度和精度仍需验证，距离完全替代人工还有距离。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "中国电信发布285B大模型Xing4.1-Preview相关图片",
+      "selectedOn": "2026-12-08"
+    },
     {
       "id": "e3da7edc78ad1d",
       "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
@@ -880,6 +1013,39 @@
       "imageKind": "编辑示意图",
       "imageAlt": "OpenAI与AWS扩大合作，Cyber模型上Bedrock相关图片",
       "selectedOn": "2026-12-02"
+    },
+    {
+      "id": "8865f1872d6a4d",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+        }
+      ],
+      "publishedAt": "2026-12-01",
+      "source": "Google DeepMind",
+      "title": "谷歌推科研文献工具，可核查引用",
+      "summary": "2026年12月1日，Google DeepMind宣布在其科研智能体工作台Antigravity中上线Scientific Literature插件的新功能，包括数据集整理器与引用核查器。前者可从论文正文、图表和补充材料中提取数据并标注来源，后者比对参考文献是否真实存在、被引内容是否支持文中论断。官方称在12项基准、1036篇论文上，Gemini 4 Carbon平均F1为0.65、每篇成本约1.05美元。相关准确率与成本数据均来自厂商自测，尚待独立验证。",
+      "category": "产品动态",
+      "importance": 72,
+      "why": "科研文献处理长期耗时且易出错，该工具把数据提取与引用核查自动化，并强调来源可追溯，对科研工作流有实际影响；但效果数据来自厂商自测，需独立验证。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "Google DeepMind为Antigravity科研工作台上线Scientific Literature插件的新功能。数据集整理器可跨论文正文、图表、PDF表格和多标签补充文件提取定量与定性数据，每个数据点保留原文、页码及图表或单元格坐标，用户点击即可跳回原文核对。引用核查器分两步：先将参考文献与CrossRef、OpenAlex及网络搜索结果比对，标记不存在或信息不符的条目；再抓取开放获取全文，判断被引文献是否支持文中论断，结果在交互界面中高亮展示。官方称在12项专家整理基准、1036篇论文上，Gemini 4 Carbon平均F1为0.65、每篇约1.05美元，Neon为0.63、约0.38美元。上述指标均为厂商自测，未说明第三方复现情况，实际可靠性仍不确定。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把这套工具想成一个过目不忘的科研助理：它帮你把散落在几百篇论文里的实验数字抄进表格，每抄一个都贴好“出处标签”，你点一下就能看到原文那一页那一格，省去翻PDF对数字的功夫。引用核查则像查重加查证：先看参考文献是不是真的存在，再看被引论文到底有没有说过那句话，防止AI编造文献或张冠李戴。对普通人来说，这意味着未来读到的论文和科普内容里，虚假引用可能更少，药物、气候等研究的数据整理也可能更快。但要注意，它只是辅助，最终判断仍要靠研究者；厂商公布的高准确率也还需独立检验，不能当成万能保证。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "谷歌推科研文献工具，可核查引用相关图片",
+      "selectedOn": "2026-12-08"
     },
     {
       "id": "1b51d121d5cce9",
@@ -24281,13 +24447,13 @@
       "accessNote": "原始报告页面目前访问受限；此条作为历史档案保留，暂无可靠的替代公开入口。"
     }
   ],
-  "editionDate": "2026-12-07",
+  "editionDate": "2026-12-08",
   "dailyIds": [
+    "e14a1ba1ef3fcc",
     "ac4c28c6ab04be",
     "e3da7edc78ad1d",
-    "939519f2a6359a",
-    "4bcb50a4fcf739",
-    "a874373c842277"
+    "5170fa581b7b4a",
+    "35eaeaa01ebca9"
   ],
-  "editionUpdatedAt": "2026-12-06T17:39:11.735180+00:00"
+  "editionUpdatedAt": "2026-12-07T22:29:07.863752+00:00"
 }
