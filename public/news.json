@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-06T17:39:11.735180+00:00",
-  "lastCheckedAt": "2026-12-06T17:39:11.735180+00:00",
+  "lastCheckedAt": "2026-12-07T03:59:42.988657+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
@@ -74,7 +74,7 @@
     {
       "source": "The Verge AI",
       "ok": true,
-      "candidates": 3
+      "candidates": 2
     },
     {
       "source": "量子位",
@@ -89,7 +89,7 @@
     {
       "source": "Latent Space",
       "ok": true,
-      "candidates": 7
+      "candidates": 8
     },
     {
       "source": "腾讯新闻",
@@ -116,15 +116,15 @@
       "source": "人民网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 2,
-      "readable": 1
+      "count": 3,
+      "readable": 2
     },
     {
       "source": "新华网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 5,
-      "readable": 3
+      "count": 3,
+      "readable": 2
     },
     {
       "source": "温州网",
