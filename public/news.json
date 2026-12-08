@@ -1,20 +1,21 @@
 {
-  "updatedAt": "2026-12-07T22:29:07.863752+00:00",
-  "lastCheckedAt": "2026-12-08T08:00:57.020313+00:00",
+  "updatedAt": "2026-12-08T21:08:56.814378+00:00",
+  "lastCheckedAt": "2026-12-08T21:08:56.814378+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
       "ok": true,
-      "candidates": 12
+      "candidates": 14
     },
     {
       "source": "Google DeepMind",
-      "ok": false
+      "ok": true,
+      "candidates": 1
     },
     {
       "source": "Google AI",
       "ok": true,
-      "candidates": 4
+      "candidates": 6
     },
     {
       "source": "Google Research",
@@ -24,12 +25,12 @@
     {
       "source": "AWS AI",
       "ok": true,
-      "candidates": 8
+      "candidates": 10
     },
     {
       "source": "MIT News",
       "ok": true,
-      "candidates": 4
+      "candidates": 3
     },
     {
       "source": "Berkeley AI Research",
@@ -44,7 +45,7 @@
     {
       "source": "Hugging Face",
       "ok": true,
-      "candidates": 9
+      "candidates": 8
     },
     {
       "source": "Microsoft Research",
@@ -64,22 +65,22 @@
     {
       "source": "TechCrunch AI",
       "ok": true,
-      "candidates": 2
+      "candidates": 6
     },
     {
       "source": "MIT Technology Review",
       "ok": true,
-      "candidates": 1
+      "candidates": 0
     },
     {
       "source": "The Verge AI",
       "ok": true,
-      "candidates": 2
+      "candidates": 3
     },
     {
       "source": "量子位",
       "ok": true,
-      "candidates": 3
+      "candidates": 2
     },
     {
       "source": "Simon Willison",
@@ -89,7 +90,7 @@
     {
       "source": "Latent Space",
       "ok": true,
-      "candidates": 6
+      "candidates": 7
     },
     {
       "source": "腾讯新闻",
@@ -149,6 +150,142 @@
     }
   ],
   "articles": [
+    {
+      "id": "2a5d4d2662eaeb",
+      "url": "https://openai.com/index/vulnerability-response-with-ai/",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/vulnerability-response-with-ai/"
+        }
+      ],
+      "publishedAt": "2026-12-08",
+      "source": "OpenAI",
+      "title": "OpenAI用AI协同处置.NET高危漏洞",
+      "summary": "2026年12月8日，OpenAI发文称，Searchlight Cyber研究人员借助Codex与Daybreak模型在Windows .NET中发现名为NemesIIS的漏洞，涉及微软Exchange Server与SharePoint Server共用软件中的逻辑缺陷链。OpenAI称用Codex分析两款产品二进制并自建环境验证：测试的Exchange服务器可未认证远程执行代码，SharePoint则需具备站点内容编辑权限的账户。三方联合向微软和CISA报告，微软已发布安全更新，并提示漏洞影响范围超出Exchange和SharePoint。OpenAI同时扩大Daybreak对可信安全研究者的访问。",
+      "category": "行业动态",
+      "importance": 78,
+      "why": "AI参与真实高危漏洞的发现、影响面分析与补丁前防护验证，并牵动微软、CISA等多方协同，是AI安全能力落地的标志性案例，也提示攻防窗口正在收窄。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "OpenAI称，Searchlight Cyber研究团队的Adam Kues借助Codex和Daybreak模型，在Windows .NET中发现名为NemesIIS的漏洞，涉及微软Exchange Server与SharePoint Server共用软件中的一串逻辑缺陷。由于两款产品使用该软件的方式不同，确认一方受影响并不能直接推断另一方风险。OpenAI用Codex分析两款产品二进制，并在自有受控环境独立验证：在其测试的Exchange服务器上，攻击者可未登录远程执行代码；在测试的SharePoint服务器上，则需拥有添加或编辑站点内容权限的账户。三方联合向微软和CISA报告，微软已发布安全更新，并指出漏洞影响范围超出Exchange和SharePoint，建议组织排查受影响.NET Framework版本。补丁开发期间，OpenAI还用Codex设计并测试临时防护措施。相关验证仅限其测试环境，其他版本与配置的实际暴露范围仍待各方确认。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把这件事想成：一栋老楼里发现一条隐蔽裂缝，AI像一台能同时翻看几十年前图纸的扫描仪，帮工程师判断裂缝通向哪些房间、哪扇门最容易被推开。Exchange那扇门不用钥匙就能进，SharePoint那扇门则要先拿到编辑权限的钥匙，这决定了管理员先修哪边。对普通人来说，最直接的影响是：你所在公司或学校的邮件、文档系统可能收到一次安全更新，背后是研究团队、OpenAI、微软和监管机构接力完成的。小企业未必有专职安全团队，但最终可能只表现为“装个补丁”。另一面是，AI让找漏洞变快，攻击者也会用，防守方抢修的时间窗口在缩小，及时更新比以往更重要。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Scaling a coordinated response to critical vulnerabilities",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "OpenAI用AI协同处置.NET高危漏洞相关图片",
+      "selectedOn": "2026-12-09"
+    },
+    {
+      "id": "cf204bbdd2238a",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex/",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex/"
+        }
+      ],
+      "publishedAt": "2026-12-08",
+      "source": "OpenAI",
+      "title": "Perplexity用OpenAI模型与Codex构建AI搜索",
+      "summary": "OpenAI于2026年12月8日发布客户案例，介绍AI搜索初创公司Perplexity如何借助其技术构建产品。Perplexity的“Computer”代理平台协调GPT-6 Astra与GPT-6 Sol等模型，帮助用户完成耗时数小时乃至数天的长周期任务；工程团队则用Codex覆盖写代码、测试、审查及安全评估等环节，并测试Cyber模型与Daybreak平台排查跨系统安全问题。Perplexity高管称对GPT-6系列在编码任务上的表现感到兴奋。该文为供应商单方叙述，未披露具体性能数据或成本变化。",
+      "category": "产品动态",
+      "importance": 55,
+      "why": "案例揭示AI搜索公司如何把大模型嵌入产品与研发流程，反映代理式AI从演示走向工程化落地，对观察模型厂商与初创公司的生态绑定有参考价值。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "OpenAI在2026年12月8日发布案例，称Perplexity使用GPT-6 Astra和GPT-6 Sol支撑其面向知识工作的代理平台Computer，用户可自选模型或由系统按任务难度匹配。Perplexity工程团队用Codex参与写代码、写测试、代码审查和拉取请求的安全影响分析，工程师可在手机或Slack中触发任务并生成拉取请求。安全方面，Perplexity正在测试Cyber模型和Daybreak平台，用于跨系统关联安全线索。文中还提到Perplexity对GPT-6.1 Sol发布表示欢迎，但未给出具体性能、成本或效率数字，相关效果均为供应商与客户方高管的定性描述。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把这件事理解成：一家做AI搜索的公司，把“大脑”和“施工队”都外包给了OpenAI。大脑是GPT-6系列模型，负责理解复杂任务；施工队是Codex，负责写代码、查漏洞。好处是工程师动动手机就能派活，安全团队也能把多个系统的零散线索拼起来看。对普通人来说，未来用搜索或办公工具时，可能更容易把“查资料”变成“直接交活”，比如让它连续几小时处理一份报告。但也要注意，这只是OpenAI单方面讲的案例，实际好不好用、贵不贵，还没有独立数据验证。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "Perplexity用OpenAI模型与Codex构建AI搜索相关图片",
+      "selectedOn": "2026-12-09"
+    },
+    {
+      "id": "4d9f3d6d7ebcd9",
+      "url": "https://openai.com/index/millennium-expands-openai-access/",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/millennium-expands-openai-access/"
+        }
+      ],
+      "publishedAt": "2026-12-08",
+      "source": "OpenAI",
+      "title": "OpenAI与Millennium扩大多年合作",
+      "summary": "2026年12月8日，OpenAI宣布与全球另类投资机构Millennium达成多年协议，扩大后者对ChatGPT、Codex及OpenAI专业能力的访问。OpenAI称，该协议正值GPT-6 Astra、GPT-6.2 Sol等模型在银行、对冲基金等金融机构加速采用之际。Millennium早期即引入OpenAI模型，其投资、技术和运营团队已与OpenAI合作，将相关能力用于研究与分析等复杂工作流。协议还规定OpenAI应用型AI工程师将继续与Millennium技术与业务负责人协作，寻找产品与模型可发挥更大作用的场景。具体交易金额、部署规模及生效时间未披露。",
+      "category": "行业动态",
+      "importance": 62,
+      "why": "金融机构加速引入大模型，OpenAI以多年协议锁定大型资管客户，反映AI在投研与运营场景的商业化落地趋势，对行业采购有示范意义。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "OpenAI于2026年12月8日发布消息，称全球另类投资机构Millennium与其签署多年协议，扩大对ChatGPT、Codex以及OpenAI专业能力的访问。OpenAI表示，Millennium早期就采用了其模型，投资、技术和运营团队已与OpenAI合作，把相关能力用于研究与分析等复杂工作流。新协议下，OpenAI的应用型AI工程师将继续与Millennium的技术和业务负责人合作，识别产品与模型可进一步发挥作用的场景。OpenAI还提到，GPT-6 Astra和GPT-6.2 Sol等模型在银行、对冲基金等金融机构中加速采用，并列举摩根大通、摩根士丹利等合作机构。协议金额、覆盖员工规模、具体上线时间均未披露，属于仍不确定的信息。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把这件事理解成：一家管理大量资金的投资公司，不只买了AI工具的“会员”，还请OpenAI的工程师常驻协作，帮它把AI真正嵌进投研和日常运营流程。对普通人来说，这类合作不会立刻改变生活，但说明大模型正从“聊天玩具”变成金融机构的工作工具。金融机构用AI做研究和分析，可能让服务效率提高、成本下降，但也带来数据安全、模型出错和岗位调整等讨论。更值得关注的是，OpenAI正把大型金融机构作为标杆客户，这会推动更多同行跟进采购，AI在金融业的渗透可能进一步加快。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Millennium expands access to OpenAI models and expertise",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "OpenAI与Millennium扩大多年合作相关图片",
+      "selectedOn": "2026-12-09"
+    },
+    {
+      "id": "558a5ff0928aa9",
+      "url": "https://finance.people.com.cn/n1/2026/1208/c1004-40847381.html",
+      "sources": [
+        {
+          "name": "人民网",
+          "url": "https://finance.people.com.cn/n1/2026/1208/c1004-40847381.html"
+        },
+        {
+          "name": "新华网",
+          "url": "https://www.news.cn/tech/20261208/d5de3949bda0429b81606a712c73fd0a/c.html"
+        }
+      ],
+      "publishedAt": "2026-12-08",
+      "source": "人民网 / 新华网",
+      "title": "农业大模型密集发布 垂直赛道成趋势",
+      "summary": "2026年11月，多款农业大模型密集发布，包括河北首款农业垂直大模型“磁山”、覆盖全品类牛业的孺子牛大模型2.0、国内首款蔬菜专业大模型“智远蔬菜大模型”及农耕文明大模型“天稷”。全年看，从1月南京农业大学开源“司农”，到2月梨产业“棃想”、大豆产业“丰菽”，再到10月“耕天·旱地农业大模型”，农业大模型呈爆发态势。其特点是深耕垂直细分领域、产学研多主体协同，工科与农科跨界融合。报道同时指出，模型发布只是起点，关键在落地应用、对产业和增收产生实效。",
+      "category": "行业动态",
+      "importance": 72,
+      "why": "农业大模型一年内密集落地，反映AI向垂直产业渗透的趋势，涉及产学研协同与落地实效，对农业现代化有风向标意义。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "2026年11月，农业大模型迎来一波集中发布：12日河北首款农业优势特色产业垂直大模型“磁山”发布；15日孺子牛大模型2.0发布，覆盖奶牛、肉牛、牦牛、水牛全品类；29日国内首款蔬菜专业大模型“智远蔬菜大模型”发布；此外还有涵盖8000万条知识条目的农耕文明大模型“天稷”。全年来看，1月南京农业大学发布开源通用农业大模型“司农”，2月梨产业“棃想”和大豆产业“丰菽”在安徽发布，5月农业人工智能发展大会集中发布4项成果，10月中国农科院团队发布“耕天·旱地农业大模型”。这些模型多聚焦细分赛道，由高校院所联合行业协会、企业等多主体协同研发。报道未披露各模型的具体应用规模与效果数据，落地成效仍待观察。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把这波农业大模型理解成给农业各细分行业分别配了一位“数字老农”：过去靠老一辈经验口口相传的种养知识，被整理成随时可问的智能助手，农户查技术、看市场更方便。对普通人来说，短期直接影响有限，更多是间接的——如果模型真能帮养殖场算好饲料配方、帮旱地预测旱情，长期可能让农产品生产更稳、成本更可控。但发布不等于好用，就像买了一堆新工具却未必顺手，关键看能不能在田间地头真正用起来、帮农民多挣钱。报道也提醒，农业受气候、土壤等复杂因素影响，见效会比别的行业慢，需要循序渐进，避免脱离实际地铺摊子。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "农业大模型何以密集发布",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "农业大模型密集发布 垂直赛道成趋势相关图片",
+      "selectedOn": "2026-12-09"
+    },
     {
       "id": "5170fa581b7b4a",
       "url": "https://finance.people.com.cn/n1/2026/1207/c1004-40846655.html",
@@ -546,6 +683,39 @@
       "imageKind": "编辑示意图",
       "imageAlt": "苹果提出HyperTransport：文生图控制提速数千倍相关图片",
       "selectedOn": "2026-12-07"
+    },
+    {
+      "id": "f6c672705e4279",
+      "url": "https://www.news.cn/enterprise/20261203/9872d21a419b4e99bdc9fe4222056f93/c.html",
+      "sources": [
+        {
+          "name": "新华网",
+          "url": "https://www.news.cn/enterprise/20261203/9872d21a419b4e99bdc9fe4222056f93/c.html"
+        }
+      ],
+      "publishedAt": "2026-12-03",
+      "source": "新华网",
+      "title": "《人工智能赋能重点行业实践报告（2026）》发布",
+      "summary": "2026年12月3日，在海南博鳌举行的2026数智科技创新发展大会上，新华网与中国软件评测中心人工智能部课题组联合发布《人工智能赋能重点行业实践报告（2026）》。报告基于制造、政务、民生、科创、商贸、能源、绿色低碳等重点领域的实践征集，指出我国“人工智能+”政策支撑体系日趋完善，应用正从办公辅助向研发、生产、运维、决策等核心环节延伸，商业模式转向智能能力订阅与成效价值共创。报告同时指出行业模型适配不足、高质量数据集供给不足、评测体系滞后、中小企业落地障碍等挑战，并提出小切口复制、数据集建设、第三方评测、普惠支撑等建议。",
+      "category": "报告解读",
+      "importance": 72,
+      "why": "该报告由官方媒体与专业评测机构联合发布，系统梳理“人工智能+”从试点走向全链条渗透的落地情况与瓶颈，对判断政策走向和企业实践具有参考价值。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "12月3日，在2026企业家博鳌论坛的数智科技创新发展大会平行论坛上，新华网与中国软件评测中心人工智能部课题组发布《人工智能赋能重点行业实践报告（2026）》。课题组依托“数智样板工程”平台，面向制造、政务、民生、科创、商贸、能源、绿色低碳等领域征集人工智能落地做法，从技术创新性、场景典型性、落地实效性、推广高价值四个维度梳理形成报告。报告称“人工智能+”正从单点试点迈向全链条渗透，应用向研发、生产、运维、决策等核心业务延伸，商业模式转向智能能力订阅和成效价值共创。报告也列出行业模型适配短板、高质量数据集不足、分行业评测体系滞后、中小企业规模化落地障碍等挑战，并提出小切口复制、数据集与知识库建设、第三方评测、普惠支撑等建议。报告未披露具体企业案例数量与量化成效数据，相关细节仍待完整版公开。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "这份报告相当于给“人工智能+”做了一次行业体检：过去AI多用来写材料、做客服，现在开始进入工厂研发、生产排程、设备运维和政务决策等核心环节，卖法也从“卖软件”变成“卖智能能力、按效果付费”。对普通人来说，这意味着未来办事、就医、出行背后的系统可能更智能，但短期内中小企业用不起、用不好的问题仍在。报告建议先从一个小场景做出可复制方案，再逐步推广，同时补齐数据、评测和普惠服务，降低使用门槛。换句话说，AI进产业不是一蹴而就，而是先修好路、再跑车。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "《人工智能赋能重点行业实践报告（2026）》发布",
+      "image": "./illustrations/report.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "《人工智能赋能重点行业实践报告（2026）》发布相关图片",
+      "selectedOn": "2026-12-09"
     },
     {
       "id": "4bf92543ca2a28",
@@ -24446,13 +24616,13 @@
       "accessNote": "原始报告页面目前访问受限；此条作为历史档案保留，暂无可靠的替代公开入口。"
     }
   ],
-  "editionDate": "2026-12-08",
+  "editionDate": "2026-12-09",
   "dailyIds": [
     "e14a1ba1ef3fcc",
     "ac4c28c6ab04be",
+    "2a5d4d2662eaeb",
     "e3da7edc78ad1d",
-    "5170fa581b7b4a",
-    "35eaeaa01ebca9"
+    "558a5ff0928aa9"
   ],
-  "editionUpdatedAt": "2026-12-07T22:29:07.863752+00:00"
+  "editionUpdatedAt": "2026-12-08T21:08:56.814378+00:00"
 }
