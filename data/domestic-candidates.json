@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07T22:29:22.000194+00:00",
+  "checkedAt": "2026-12-08T08:01:13.198905+00:00",
   "sources": [
     {
       "source": "腾讯新闻",
@@ -26,8 +26,8 @@
       "source": "人民网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 1,
-      "readable": 0
+      "count": 2,
+      "readable": 1
     },
     {
       "source": "新华网",
@@ -65,7 +65,7 @@
       "source": "腾讯新闻",
       "weight": 4,
       "feedExcerpt": "",
-      "discoveredAt": "2026-12-07T22:29:17.053762+00:00",
+      "discoveredAt": "2026-12-08T08:01:06.513029+00:00",
       "discoveryUrl": "https://news.qq.com/rain/a/20260511A05SDP00",
       "topic": "business",
       "state": "历史线索",
@@ -81,51 +81,43 @@
       "source": "微博",
       "weight": 4,
       "feedExcerpt": "",
-      "discoveredAt": "2026-12-07T22:29:17.055533+00:00",
+      "discoveredAt": "2026-12-08T08:01:06.629866+00:00",
       "discoveryUrl": "https://www.weibo.com/ttarticle/p/show?id=2309405313423797256285",
       "topic": "business",
       "state": "待人工核验",
       "reason": "微博仅用于线索发现，需核对作者身份与原始材料"
     },
     {
-      "originalTitle": "第一批一人公司，现在怎么样了？-36氪",
+      "originalTitle": "",
       "url": "https://www.36kr.com/p/3868498998449415",
       "source": "36氪",
       "weight": 4,
       "feedExcerpt": "",
-      "discoveredAt": "2026-12-07T22:29:17.093760+00:00",
+      "discoveredAt": "2026-12-08T08:01:06.519031+00:00",
       "discoveryUrl": "https://www.36kr.com/p/3868498998449415",
       "topic": "business",
-      "state": "历史线索",
-      "reason": "不在最近60天窗口",
-      "publishedAt": "2026-06-25",
-      "bodyExcerpt": "这个词并不是AI时代才出现。2019年，Paul Jarvis在《一人公司》中描绘过一种主动拒绝扩张的商业形态：不追求不断招人和做大规模，一个人也可以经营一门可持续的生意。 在微软期间，她深度参与过Bing Chat和Copilot App等产品。GPT-3.5尚未公开普及时，编程经验有限的她已经开始在聊天框里让模型生成代码，再逐段复制粘贴。 它会连接电脑里已经安装的Claude Code、Cod",
-      "textLength": 720,
-      "contentHash": "ec9d6493c13b68326650929574969c7e73c4718bd7495a54ea2d21a67a13e276"
+      "state": "待人工核验",
+      "reason": "正文或发布日期不能可靠读取"
     },
     {
-      "originalTitle": "我一个人，用AI，把生意做到了海外-36氪",
+      "originalTitle": "",
       "url": "https://www.36kr.com/p/3747947088003588",
       "source": "36氪",
       "weight": 4,
       "feedExcerpt": "",
-      "discoveredAt": "2026-12-07T22:29:19.371763+00:00",
+      "discoveredAt": "2026-12-08T08:01:11.068995+00:00",
       "discoveryUrl": "https://www.36kr.com/p/3747947088003588",
       "topic": "business",
-      "state": "历史线索",
-      "reason": "不在最近60天窗口",
-      "publishedAt": "2026-04-01",
-      "bodyExcerpt": "数据显示，在整个跨境电商领域，个人跨境电商交易额增长迅速。数据最直观鲜明地印证了这一点：一带一路网显示，2025年1-9月，我国个人跨境电商商品出口累计843.5亿美元， 与此同时，一个名为OPC（One Person Company，一人公司）的新型创业模式正在崛起。全国多地甚至掀起“一人公司”争夺战。杭州每年安排1亿元专项资金，目标2026年建设10个OPC社区、培育100家AI企业、集聚10",
-      "textLength": 4261,
-      "contentHash": "9f0fc381c5c172095eb8e65f36a3d5ccf145b55e397565b776514cbdda276a10"
+      "state": "待人工核验",
+      "reason": "正文或发布日期不能可靠读取"
     },
     {
-      "originalTitle": "8月份一人公司搜索量暴增近1800%-36氪",
+      "originalTitle": "",
       "url": "https://www.36kr.com/newsflashes/4045152038458502",
       "source": "36氪",
       "weight": 4,
       "feedExcerpt": "",
-      "discoveredAt": "2026-12-07T22:29:20.689978+00:00",
+      "discoveredAt": "2026-12-08T08:01:12.087955+00:00",
       "discoveryUrl": "https://www.36kr.com/newsflashes/4045152038458502",
       "topic": "business",
       "state": "待人工核验",
@@ -296,7 +288,7 @@
       "source": "温州网",
       "weight": 4,
       "feedExcerpt": "",
-      "discoveredAt": "2026-12-07T22:29:20.118002+00:00",
+      "discoveredAt": "2026-12-08T08:01:11.241318+00:00",
       "discoveryUrl": "https://finance.66wz.com/system/2026/09/08/105835921.shtml",
       "topic": "business",
       "state": "待人工核验",
@@ -308,7 +300,7 @@
       "source": "人民网",
       "weight": 4,
       "feedExcerpt": "",
-      "discoveredAt": "2026-12-07T22:29:17.516775+00:00",
+      "discoveredAt": "2026-12-08T08:01:07.501563+00:00",
       "discoveryUrl": "https://zj.people.com.cn/n2/2026/0323/c228592-41531254.html",
       "topic": "business",
       "state": "待人工核验",
@@ -320,7 +312,7 @@
       "source": "新华网",
       "weight": 4,
       "feedExcerpt": "",
-      "discoveredAt": "2026-12-07T22:29:17.822089+00:00",
+      "discoveredAt": "2026-12-08T08:01:07.563134+00:00",
       "discoveryUrl": "https://www1.xinhuanet.com/fortune/20260321/943f6293dbe14f918ef29a481d12a6d0/c.html",
       "topic": "business",
       "state": "历史线索",
@@ -542,6 +534,23 @@
       "topic": "business",
       "state": "待人工核验",
       "reason": "访问规则未确认或不允许自动读取"
+    },
+    {
+      "originalTitle": "安徽省合肥市科技局等四部门联合印发了《合肥市加快智能体引领高质量发展的若干措施》（以下简称《若干措施》），自2026年10月13日起实施，有效期1年。这份全篇密集出现科研智能体、大科学装置、AI原生等专业技术名词的政策文件，引发不少科学家、创业者及政府工作人员关注和讨论。",
+      "url": "https://finance.people.com.cn/n1/2026/1208/c1004-40847373.html",
+      "source": "人民网",
+      "weight": 4,
+      "feedExcerpt": "",
+      "discoveredAt": "2026-12-08T08:01:07.087462+00:00",
+      "discoveryUrl": "https://www.people.com.cn/",
+      "topic": "business",
+      "publishedAt": "2026-12-08",
+      "imageUrl": "",
+      "state": "公开正文可读",
+      "reason": "正文已读取，事实和收入仍需编辑核验",
+      "bodyExcerpt": "“合肥发展智能体并非盲目追热度，而是站在‘十五五’开局这一时间节点，基于合肥在科研智能体和大科学装置等领域的优势资源，前瞻性布局智能体技术创新和产业应用的创新之举。”合肥市科技局科技招商处副处长秦艺丹近日接受科技日报记者采访时表示。 此前，安徽省合肥市科技局等四部门联合印发了《合肥市加快智能体引领高质量发展的若干措施》（以下简称《若干措施》），自2026年10月13日起实施，有效期1年。这份全篇密",
+      "textLength": 1211,
+      "contentHash": "70bde59fc00f33f1d6fd9c082810c0349b607cc4cbe3ef2241a8d08c4af3c389"
     }
   ]
 }
