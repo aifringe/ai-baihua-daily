@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08T21:09:16.120865+00:00",
+  "checkedAt": "2026-12-09T07:28:48.250513+00:00",
   "sources": [
     {
       "source": "腾讯新闻",
@@ -27,7 +27,7 @@
       "ok": true,
       "stage": "search-responded, public-index-readable",
       "count": 2,
-      "readable": 1
+      "readable": 0
     },
     {
       "source": "新华网",
@@ -65,7 +65,7 @@
       "source": "腾讯新闻",
       "weight": 4,
       "feedExcerpt": "",
-      "discoveredAt": "2026-12-08T21:09:09.520720+00:00",
+      "discoveredAt": "2026-12-09T07:28:38.871491+00:00",
       "discoveryUrl": "https://news.qq.com/rain/a/20260511A05SDP00",
       "topic": "business",
       "state": "历史线索",
@@ -81,7 +81,7 @@
       "source": "微博",
       "weight": 4,
       "feedExcerpt": "",
-      "discoveredAt": "2026-12-08T21:09:09.547164+00:00",
+      "discoveredAt": "2026-12-09T07:28:38.865797+00:00",
       "discoveryUrl": "https://www.weibo.com/ttarticle/p/show?id=2309405313423797256285",
       "topic": "business",
       "state": "待人工核验",
@@ -93,7 +93,7 @@
       "source": "36氪",
       "weight": 4,
       "feedExcerpt": "",
-      "discoveredAt": "2026-12-08T21:09:09.523852+00:00",
+      "discoveredAt": "2026-12-09T07:28:38.876367+00:00",
       "discoveryUrl": "https://www.36kr.com/p/3868498998449415",
       "topic": "business",
       "state": "待人工核验",
@@ -105,7 +105,7 @@
       "source": "36氪",
       "weight": 4,
       "feedExcerpt": "",
-      "discoveredAt": "2026-12-08T21:09:11.448756+00:00",
+      "discoveredAt": "2026-12-09T07:28:42.281919+00:00",
       "discoveryUrl": "https://www.36kr.com/p/3747947088003588",
       "topic": "business",
       "state": "待人工核验",
@@ -117,7 +117,7 @@
       "source": "36氪",
       "weight": 4,
       "feedExcerpt": "",
-      "discoveredAt": "2026-12-08T21:09:12.512637+00:00",
+      "discoveredAt": "2026-12-09T07:28:43.988121+00:00",
       "discoveryUrl": "https://www.36kr.com/newsflashes/4045152038458502",
       "topic": "business",
       "state": "待人工核验",
@@ -288,7 +288,7 @@
       "source": "温州网",
       "weight": 4,
       "feedExcerpt": "",
-      "discoveredAt": "2026-12-08T21:09:13.450431+00:00",
+      "discoveredAt": "2026-12-09T07:28:44.687156+00:00",
       "discoveryUrl": "https://finance.66wz.com/system/2026/09/08/105835921.shtml",
       "topic": "business",
       "state": "待人工核验",
@@ -300,7 +300,7 @@
       "source": "人民网",
       "weight": 4,
       "feedExcerpt": "",
-      "discoveredAt": "2026-12-08T21:09:10.359678+00:00",
+      "discoveredAt": "2026-12-09T07:28:39.828137+00:00",
       "discoveryUrl": "https://zj.people.com.cn/n2/2026/0323/c228592-41531254.html",
       "topic": "business",
       "state": "待人工核验",
@@ -312,7 +312,7 @@
       "source": "新华网",
       "weight": 4,
       "feedExcerpt": "",
-      "discoveredAt": "2026-12-08T21:09:11.390466+00:00",
+      "discoveredAt": "2026-12-09T07:28:39.889930+00:00",
       "discoveryUrl": "https://www1.xinhuanet.com/fortune/20260321/943f6293dbe14f918ef29a481d12a6d0/c.html",
       "topic": "business",
       "state": "历史线索",
@@ -551,6 +551,18 @@
       "bodyExcerpt": "“合肥发展智能体并非盲目追热度，而是站在‘十五五’开局这一时间节点，基于合肥在科研智能体和大科学装置等领域的优势资源，前瞻性布局智能体技术创新和产业应用的创新之举。”合肥市科技局科技招商处副处长秦艺丹近日接受科技日报记者采访时表示。 此前，安徽省合肥市科技局等四部门联合印发了《合肥市加快智能体引领高质量发展的若干措施》（以下简称《若干措施》），自2026年10月13日起实施，有效期1年。这份全篇密",
       "textLength": 1211,
       "contentHash": "70bde59fc00f33f1d6fd9c082810c0349b607cc4cbe3ef2241a8d08c4af3c389"
+    },
+    {
+      "originalTitle": "南京：“一人公司”向潮生",
+      "url": "https://js.people.com.cn/n2/2026/1209/c358232-41773626.html",
+      "source": "人民网",
+      "weight": 4,
+      "feedExcerpt": "",
+      "discoveredAt": "2026-12-09T07:28:39.151099+00:00",
+      "discoveryUrl": "https://www.people.com.cn/",
+      "topic": "business",
+      "state": "待人工核验",
+      "reason": "访问规则未确认或不允许自动读取"
     }
   ]
 }
