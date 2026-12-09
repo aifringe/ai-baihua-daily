@@ -1,21 +1,20 @@
 {
-  "updatedAt": "2026-12-08T21:08:56.814378+00:00",
-  "lastCheckedAt": "2026-12-09T07:28:26.021897+00:00",
+  "updatedAt": "2026-12-09T23:54:40.384710+00:00",
+  "lastCheckedAt": "2026-12-09T23:54:40.384710+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
       "ok": true,
-      "candidates": 14
+      "candidates": 11
     },
     {
       "source": "Google DeepMind",
-      "ok": true,
-      "candidates": 1
+      "ok": false
     },
     {
       "source": "Google AI",
       "ok": true,
-      "candidates": 6
+      "candidates": 8
     },
     {
       "source": "Google Research",
@@ -30,7 +29,7 @@
     {
       "source": "MIT News",
       "ok": true,
-      "candidates": 4
+      "candidates": 6
     },
     {
       "source": "Berkeley AI Research",
@@ -45,7 +44,7 @@
     {
       "source": "Hugging Face",
       "ok": true,
-      "candidates": 8
+      "candidates": 9
     },
     {
       "source": "Microsoft Research",
@@ -60,22 +59,22 @@
     {
       "source": "GitHub",
       "ok": true,
-      "candidates": 2
+      "candidates": 1
     },
     {
       "source": "TechCrunch AI",
       "ok": true,
-      "candidates": 6
+      "candidates": 8
     },
     {
       "source": "MIT Technology Review",
       "ok": true,
-      "candidates": 0
+      "candidates": 1
     },
     {
       "source": "The Verge AI",
       "ok": true,
-      "candidates": 4
+      "candidates": 3
     },
     {
       "source": "量子位",
@@ -90,7 +89,7 @@
     {
       "source": "Latent Space",
       "ok": true,
-      "candidates": 7
+      "candidates": 8
     },
     {
       "source": "腾讯新闻",
@@ -145,11 +144,176 @@
       "source": "智东西",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 5,
-      "readable": 0
+      "count": 6,
+      "readable": 1
     }
   ],
   "articles": [
+    {
+      "id": "ddf7fd857d1aec",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra/"
+        }
+      ],
+      "publishedAt": "2026-12-09",
+      "source": "OpenAI",
+      "title": "OpenAI与马自达用Astra优化汽车设计",
+      "summary": "OpenAI于2026年12月9日披露与马自达的合作：其Astra智能体在Codex技能约束下，自主完成碰撞吸能盒的三维改形、网格划分与碰撞仿真，数十轮迭代后找到在仿真中吸能近两倍于矩形坯料、重量更轻且峰值力不超限的形状；在车头面板气动优化中，约24小时测试数十种设计，局部总压亏损降低12.8%。但整车高保真仿真显示总阻力反而上升，原因是尾部尾流被扰乱。随后四组共16个智能体协同优化2017款CX-5，OpenFOAM估算整车阻力降低9.3%；借助代理模型，四小时内探索超1200种设计，预测阻力降低8%。",
+      "category": "产品动态",
+      "importance": 72,
+      "why": "这是AI智能体首次公开进入车企核心工程仿真闭环，且披露了局部优化导致整车阻力反升的失败细节，对理解AI在物理工程中的真实能力边界有参考价值。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "OpenAI称其前向部署工程师与马自达的空气动力学和碰撞安全团队合作，把马自达的设计与仿真规范写入Codex技能，再由Astra在西门子NX中自主改形、用HyperMesh划分网格并跑碰撞仿真。碰撞吸能盒经数十轮迭代，仿真吸能接近矩形坯料的两倍，重量更轻，峰值传递力不变。车头面板优化约24小时测试数十种形状，局部总压亏损比量产件低12.8%。但马自达用STAR-CCM+做整车高保真仿真时，车头改善成立，整车总阻力却上升，原因是气流能量更高、绕至车尾扰乱尾流。随后OpenAI用四组各四个智能体协同优化2017款CX-5，OpenFOAM估算阻力降低9.3%；再用DrivAerML数据集构建代理模型，四小时探索超1200种设计，预测整车阻力降低8%。上述数字均为仿真或预测结果，未见实车验证，量产时间未披露。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把这件事理解成：以前工程师改一个零件形状，要手动建模、画网格、跑仿真，一轮可能几天；现在AI像个不知疲倦的实习生，自己改形状、自己跑仿真、自己看结果再改，一天能试几十上百轮。马自达工程师那句“非得长这样吗”，正说明AI帮他们弄清了哪些造型真正影响风阻，设计师反而有了更多发挥空间。但这次也暴露了一个关键教训：车头变顺了，气流却可能跑到车尾捣乱，整车阻力不降反升。这说明局部最优不等于全局最优，AI再快也得靠高保真仿真把关。对普通人来说，短期内别指望买到“AI设计”的车，但长期看，这类工具可能让新车开发更快、油耗和电耗更低；至于AI预测靠不靠谱，仍需要真实风洞和碰撞测试来验证。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "OpenAI与马自达用Astra优化汽车设计相关图片",
+      "selectedOn": "2026-12-10"
+    },
+    {
+      "id": "24af17d4f6e9c0",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "sources": [
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+        }
+      ],
+      "publishedAt": "2026-12-09",
+      "source": "Google AI",
+      "title": "谷歌AI Ultra订阅可在第三方编程工具用Gemini 4",
+      "summary": "谷歌宣布启动一项为期约30天的试点：Google AI Ultra个人订阅用户可在Amp、OpenCode、Pi等七款第三方编程代理中直接调用Gemini 4系列模型，并获得独立于Antigravity等自家产品的月度额度。连接仅授予推理权限，不涉及Gmail、Drive等数据。试点持续至2027年1月9日，家庭共享成员、AI Pro及企业版账户暂不适用。",
+      "category": "产品动态",
+      "importance": 72,
+      "why": "这是谷歌首次把旗舰订阅额度开放给第三方编程代理，反映AI编程工具入口争夺加剧，也影响开发者选择工具与订阅的成本结构。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "谷歌DeepMind团队宣布，自2026年12月9日起启动试点，Google AI Ultra个人订阅用户可在Amp、Vercel的fx、Hermes Agent、omp、OpenClaw、OpenCode和Pi这七款第三方编程代理中直接使用Gemini 4模型。用户获得一笔独立的月度额度，不影响Antigravity、Gemini应用和AI Studio的既有用量限制。可调用模型包括Gemini 4 Neon、Carbon、Hydrogen及Gemini 3.5 Flash-Lite。连接仅授予推理权限，不开放Gmail、Drive、聊天记录或API密钥。试点至2027年1月9日，家庭共享成员、AI Pro/Plus及Workspace等账户不适用；额度用尽后可改用Gemini API密钥。官方称后续是否延长或增加合作方，取决于试点反馈。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "打个比方，谷歌过去只允许你在自家食堂用饭票，现在把饭票临时借给街边几家小餐馆，额度另算，不占自家食堂的份。对普通用户来说，如果你已经订阅Ultra，写代码时不必只守着谷歌自家工具，可以在习惯的第三方编辑器里直接用上Gemini 4，且不担心把主额度用光。对开发者生态而言，这意味着AI编程工具的竞争从“模型谁强”转向“入口谁多”，工具厂商可能更愿意兼容多家模型。不过试点只有一个月，家庭共享和企业账户还用不了，能否长期保留仍是未知数。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Try your Google AI Ultra plan in eligible coding agents",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "谷歌AI Ultra订阅可在第三方编程工具用Gemini 4相关图片",
+      "selectedOn": "2026-12-10"
+    },
+    {
+      "id": "68198ff7b36f86",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "sources": [
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/"
+        }
+      ],
+      "publishedAt": "2026-12-09",
+      "source": "Google AI",
+      "title": "谷歌与南非合作开发政策AI助手",
+      "summary": "2026年12月9日，Google Research宣布与南非总统府及斯泰伦博斯大学政策创新实验室合作，共同设计早期AI研究助手Policy Compass。双方在比勒陀利亚启动为期两年的研究合作与“生活实验室”，让政策官员在真实政策案例中测试草案，利用公开数据评估潜在经济影响，并尝试用Google Earth AI地理空间模型捕捉非正规经济等传统数据遗漏的活动。项目强调仅用公开数据、每项发现可溯源、决策权归人。目前仍处早期研究阶段，实际效果与推广范围尚不确定。",
+      "category": "产品动态",
+      "importance": 62,
+      "why": "这是AI进入公共政策制定流程的早期尝试，合作方为政府机构，且明确“AI辅助而非替代决策”的边界，对理解AI在治理场景中的落地方式有参考价值。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "Google Research于2026年12月9日宣布，与南非总统府和斯泰伦博斯大学政策创新实验室建立为期两年的研究合作，共同设计名为Policy Compass的早期AI研究助手。合作在比勒陀利亚设立“生活实验室”，团队与总统府官员围绕真实政策案例工作，探索如何用公开数据测试政策草案并评估其潜在经济影响。项目还尝试用Google Earth AI地理空间模型识别非正规经济活动等传统政府数据可能遗漏的信息。官方强调三条护栏：仅使用公开数据、每项发现可溯源、最终决策由人做出。目前项目处于早期研究阶段，尚未公布具体政策案例、评估指标或推广时间表，实际效果仍不确定。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把Policy Compass理解成一个给政策制定者用的“智能资料员”：它不替官员拍板，而是帮忙把公开数据翻出来、把草案可能带来的经济后果先算一算，还能从卫星图像里看出官方统计没覆盖的街边小生意。好比装修前先用软件模拟效果图，而不是直接砸墙。对普通人来说，短期没有直接可用的产品，但若这类工具成熟，政策出台前的数据依据可能更透明、更可追溯。不过它只是“指南针不是船长”，最终决定仍由人做，且目前只是南非一个实验室里的早期试验，离普及还有距离。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "We’re co-designing an AI research assistant for policymakers.",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "谷歌与南非合作开发政策AI助手相关图片",
+      "selectedOn": "2026-12-10"
+    },
+    {
+      "id": "b030d215df1127",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt/"
+        }
+      ],
+      "publishedAt": "2026-12-09",
+      "source": "OpenAI",
+      "title": "OpenAI联手Moonshot推ChatGPT暴力风险干预",
+      "summary": "2026年12月9日，OpenAI宣布与非营利组织Moonshot合作，在ChatGPT中上线更早的暴力风险干预措施，包括聊天内自动警告、终止涉及他人安全的对话、对持续令人担忧的使用临时暂停账户24小时。OpenAI称回溯评估显示约60%被安全专家审查的账户本可提前触发干预，启用保护的一组账户平均减少43%潜在危害信息。讨论暴力本身不构成终止理由，措施针对持续且令人担忧的暴力兴趣；最严重违规仍可永久停用账户。",
+      "category": "行业动态",
+      "importance": 78,
+      "why": "头部AI公司首次公开将暴力威胁评估流程产品化，并给出量化效果，涉及安全边界与账户处置，对行业安全实践和用户使用预期都有直接影响。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "OpenAI于2026年12月9日发布博客，称与专注网络安全的Moonshot合作，在ChatGPT中推出分层干预：当对话显示对暴力持续且令人担忧的兴趣时，先出现聊天内自动警告；若涉及他人安全，可能直接结束对话并说明原因，该对话随后不可访问，同时提示联系危机支持、专业人士或信任的人，青少年则被建议联系父母、监护人或老师。若跨对话持续出现令人担忧的使用，账户可能被临时暂停24小时，期满可重新登录，但触发暂停的对话仍不可见；最严重违规仍可能永久停用。OpenAI称回溯估计约60%被专家审查账户可提前触发干预，启用保护组平均减少43%潜在危害信息。讨论新闻中的暴力或如何避免暴力不构成终止理由，具体判定阈值未公开。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把这套机制理解成小区门口的保安：以前只在有人已经动手时才报警，现在看到有人反复在门口比划、打听怎么翻墙，就先亮灯提醒，必要时请他先在外面待24小时。对普通人来说，正常聊新闻里的暴力事件、问怎么防身或避免冲突，不会因此被封号；但如果你或身边人反复表达想伤害别人的念头，ChatGPT会更早打断对话、给出求助提示，严重时短暂停用账户。对家长而言，绑定青少年账户后，若孩子对话因暴力担忧被关闭或账户被暂停，可能收到安全通知。需要说明的是，AI并不能可靠预测谁会施暴，这些措施只是把求助和干预的时点提前，效果仍待2027年初首份社区安全报告检验。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "OpenAI联手Moonshot推ChatGPT暴力风险干预相关图片",
+      "selectedOn": "2026-12-10"
+    },
+    {
+      "id": "a38d9f2a50d77f",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+        }
+      ],
+      "publishedAt": "2026-12-09",
+      "source": "OpenAI",
+      "title": "OpenAI首次公布AI单次查询耗水耗电数据",
+      "summary": "OpenAI于2026年12月9日发布报告，基于2026年7月ChatGPT与Codex真实请求及数据中心记录，首次同时统计数据中心直接耗水与发电间接耗水。典型查询耗电0.33瓦时、数据中心耗水0.002毫升；平均查询耗电2.9瓦时、耗水0.97毫升，发电耗水11毫升。报告承认样本仅覆盖略超四分之一推理算力，且不含训练、建厂与芯片制造，数据仅单月快照。",
+      "category": "报告解读",
+      "importance": 72,
+      "why": "AI能耗争议长期缺乏企业一手数据，OpenAI首次公开直接与间接用水口径，为行业与公众讨论提供可对照基准，但样本与边界限制明显。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "OpenAI发布技术报告，统计2026年7月ChatGPT和Codex单次查询的资源消耗。典型查询耗电0.33瓦时，数据中心耗水0.002毫升；平均查询耗电2.9瓦时、耗水0.97毫升，发电环节另耗水11毫升，排放1.5克二氧化碳当量。报告解释，早期“一瓶水一封邮件”等估算与近期“五滴水”说法差异大，源于统计口径不同：有的只算数据中心直接消耗，有的计入发电耗水，假设、地点和能源结构也各异。OpenAI称这是首个同时报告直接与间接用水的行业研究。但报告明确局限：样本仅覆盖略超四分之一推理算力，间接用水与排放仅限美国站点，数据为单月快照，不含模型训练、API流量、建厂和芯片制造。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "简单说，问AI一个问题，耗电大约相当于看十几秒电视，耗水只有芝麻大一滴；但遇到写代码、查资料这类复杂任务，耗电和耗水会明显上升，平均被少数“大活”拉高。报告还给了直观换算：半升瓶装水约对应25万次典型查询，微波炉转一分钟约对应51次典型查询。对普通人而言，这意味着日常聊天式使用AI的资源压力没有网传那么夸张，但AI整体用电用水会随用户和任务量增长而上升。更值得关注的是，数据中心建在哪儿、怎么冷却，会直接影响当地水电网；OpenAI承诺未来自建数据中心公开实际用水并制定本地用水方案，但眼下多数社区仍拿不到具体数据。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "How much water and electricity does AI use?",
+      "image": "./illustrations/report.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "OpenAI首次公布AI单次查询耗水耗电数据相关图片",
+      "selectedOn": "2026-12-10"
+    },
     {
       "id": "2a5d4d2662eaeb",
       "url": "https://openai.com/index/vulnerability-response-with-ai/",
@@ -24616,13 +24780,13 @@
       "accessNote": "原始报告页面目前访问受限；此条作为历史档案保留，暂无可靠的替代公开入口。"
     }
   ],
-  "editionDate": "2026-12-09",
+  "editionDate": "2026-12-10",
   "dailyIds": [
     "e14a1ba1ef3fcc",
+    "b030d215df1127",
     "ac4c28c6ab04be",
-    "2a5d4d2662eaeb",
-    "e3da7edc78ad1d",
-    "558a5ff0928aa9"
+    "24af17d4f6e9c0",
+    "e3da7edc78ad1d"
   ],
-  "editionUpdatedAt": "2026-12-08T21:08:56.814378+00:00"
+  "editionUpdatedAt": "2026-12-09T23:54:40.384710+00:00"
 }
