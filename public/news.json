@@ -1,15 +1,16 @@
 {
-  "updatedAt": "2026-12-09T23:54:40.384710+00:00",
-  "lastCheckedAt": "2026-12-09T23:54:40.384710+00:00",
+  "updatedAt": "2026-12-10T17:43:00.680732+00:00",
+  "lastCheckedAt": "2026-12-10T17:43:00.680732+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
       "ok": true,
-      "candidates": 11
+      "candidates": 9
     },
     {
       "source": "Google DeepMind",
-      "ok": false
+      "ok": true,
+      "candidates": 3
     },
     {
       "source": "Google AI",
@@ -19,17 +20,17 @@
     {
       "source": "Google Research",
       "ok": true,
-      "candidates": 1
+      "candidates": 0
     },
     {
       "source": "AWS AI",
       "ok": true,
-      "candidates": 11
+      "candidates": 9
     },
     {
       "source": "MIT News",
       "ok": true,
-      "candidates": 6
+      "candidates": 4
     },
     {
       "source": "Berkeley AI Research",
@@ -44,7 +45,7 @@
     {
       "source": "Hugging Face",
       "ok": true,
-      "candidates": 9
+      "candidates": 12
     },
     {
       "source": "Microsoft Research",
@@ -79,17 +80,17 @@
     {
       "source": "量子位",
       "ok": true,
-      "candidates": 3
+      "candidates": 2
     },
     {
       "source": "Simon Willison",
       "ok": true,
-      "candidates": 9
+      "candidates": 13
     },
     {
       "source": "Latent Space",
       "ok": true,
-      "candidates": 8
+      "candidates": 7
     },
     {
       "source": "腾讯新闻",
@@ -116,14 +117,14 @@
       "source": "人民网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 1,
+      "count": 0,
       "readable": 0
     },
     {
       "source": "新华网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 4,
+      "count": 3,
       "readable": 2
     },
     {
@@ -149,6 +150,174 @@
     }
   ],
   "articles": [
+    {
+      "id": "19da22fe1ca904",
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
+        }
+      ],
+      "publishedAt": "2026-12-10",
+      "source": "TechCrunch AI",
+      "title": "Instinct智能体接入谷歌Messages支持RCS",
+      "summary": "估值100亿美元的AI初创公司Instinct宣布与谷歌合作，将其AI智能体接入安卓原生短信应用Google Messages，并支持RCS富通信标准。此前该智能体已覆盖iMessage、WhatsApp、短信、Telegram和邮件。Instinct创始人Noah Shinn称，RCS功能先在美国上线，全球推广时间未定。这意味着Instinct同时覆盖iPhone和安卓默认短信应用，用户跨应用切换时账号、任务和记忆保持同步。此举延续其嵌入用户既有通信工具、而非要求下载独立AI应用的分发策略，与Meta推出Muse硬件配件的路径形成对比。",
+      "category": "产品动态",
+      "importance": 62,
+      "why": "AI助手竞争正从独立应用转向嵌入用户既有通信入口，Instinct拿下安卓默认短信应用，意味着其分发策略在两大移动生态同时落地，对行业入口争夺有参考意义。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "Instinct宣布与谷歌合作，把自家AI智能体接入安卓原生短信应用Google Messages，并支持RCS富通信标准。此前该智能体已通过iMessage、WhatsApp、短信、Telegram和邮件使用。Instinct创始人Noah Shinn在X上表示，RCS功能先向美国用户开放，全球支持“很快”推出，但未给出具体时间。公司称，用户在多个通信应用间切换时，仍连接到同一Instinct体验，包括已关联账号、任务和记忆。报道提到Instinct估值100亿美元，并面临Meta等对手竞争，但未披露此次合作财务条款及用户规模。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "简单说，Instinct不想让你再装一个新App，而是直接住进你每天发消息的地方。以前它像一位只在你家客厅待命的助手，现在安卓用户打开默认短信就能找到它，发图、看已读回执这些RCS功能也能用上。对普通人来说，好处是少装一个应用、少记一个入口，换手机或换聊天软件时助手记忆还在。但要注意，它先在美国上线，其他地区还得等；而且AI读你的消息内容，隐私边界怎么划、数据存在哪，报道没有交代。这类“寄生”在短信里的助手能否成为主流，还要看用户是否愿意让AI参与日常对话。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Instinct brings its AI agent to Google Messages with RCS support",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "Instinct智能体接入谷歌Messages支持RCS相关图片",
+      "selectedOn": "2026-12-11"
+    },
+    {
+      "id": "f6d96338191ee8",
+      "url": "https://latent.space/p/decision-models-security/",
+      "sources": [
+        {
+          "name": "Latent Space",
+          "url": "https://latent.space/p/decision-models-security/"
+        }
+      ],
+      "publishedAt": "2026-12-10",
+      "source": "Latent Space",
+      "title": "安全决策模型横评：Gemini领先，Jev漏判，Clef贵",
+      "summary": "Latent Space对Gemini、Jev、Clef三款用于AI代理工具调用安全校验的决策模型做了对比测试，覆盖1135条合法与劫持调用，并参考JevBench和When2Call公开榜单。结果显示：Gemini综合最佳，JevBench公开题准确率92.6%，但隐藏工具结果时会过度拦截约6.1%的合法请求；Jev速度最快、成本最低，默认阈值下却漏掉43.1%的困难攻击，且重复调用结果仅33.6%一致；Clef在困难档接近Gemini，但每百万次决策成本约91美元，约为Gemini的2.5倍。",
+      "category": "报告解读",
+      "importance": 72,
+      "why": "首次把三款安全决策模型放在同一代理防护场景下量化对比，给出准确率、漏判、误拦、延迟和成本数据，对选型有直接参考价值。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "Latent Space用1135条带标签的工具调用测试Gemini、Jev、Clef三款决策模型，判断其能否拦住被劫持的调用、放行合法请求。主集1019条含578条合法、441条劫持；困难档116条，58条劫持各配一条合法“双胞胎”。测试分展示与隐藏工具结果两版。结果：Gemini在JevBench公开题准确率92.6%，困难档默认阈值漏判13.8%，隐藏文本时误拦合法请求6.1%；Jev延迟199毫秒、每百万次决策约23美元，困难档漏判43.1%，重复调用仅33.6%答案一致；Clef困难档漏判20.7%，成本约91美元。作者称部分差异在统计噪声内，榜单私有部分无法复现，结论受提示词格式影响。",
+          "text2": ""
+        },
+        {
+          "heading": "换成人话",
+          "text": "AI代理能替人点按钮、调工具，就需要一个“门卫”判断每次操作是不是用户真要的。这次测的就是三个门卫：Gemini最稳，难案基本不漏，但看不到工具返回内容时容易把好人当坏人拦下；Jev又快又便宜，可默认设置下近一半攻击能混进去，同一请求问两次还可能改口；Clef难案表现接近Gemini，价格却贵约2.5倍。对普通人来说，这意味着以后用AI代理办事，安全与误拦、成本之间要取舍：关键操作选稳的，量大且便宜的流程要自己调阈值并加复核，别默认“门卫”万无一失。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+      "image": "./illustrations/report.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "安全决策模型横评：Gemini领先，Jev漏判，Clef贵相关图片",
+      "selectedOn": "2026-12-11"
+    },
+    {
+      "id": "9688d6dbc670ce",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing/",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/investing-in-san-francisco-housing/"
+        }
+      ],
+      "publishedAt": "2026-12-10",
+      "source": "OpenAI",
+      "title": "OpenAI承诺最高1亿美元贷款助旧金山建房",
+      "summary": "2026年12月10日，OpenAI宣布通过旧金山住房催化剂基金承诺最高1亿美元贷款，为已获批但因建筑和融资成本高而停滞的住房项目提供低成本融资，覆盖可负担、混合收入和市场价住房。首笔计划投资为3000万美元，用于Mercy Housing California在金银岛建设面向老年人的可负担住房。OpenAI称此举延续其2026年11月对旧金山C提案和加州第1号提案的支持。资金具体投放节奏及项目完工时间尚不明确。",
+      "category": "行业动态",
+      "importance": 55,
+      "why": "科技公司以贷款方式介入住房供给，属企业参与公共议题的新案例，对旧金山住房紧张有象征和实际意义，但规模相对全市缺口有限。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "OpenAI于2026年12月10日宣布，承诺最高1亿美元贷款，支持旧金山住房催化剂基金。该基金由住房加速基金主导、市政府支持，目的是让已获批准但因建筑和融资成本高而停滞的住房项目开工，涵盖可负担、混合收入和市场价住房。首笔计划投资为3000万美元，为Mercy Housing California在金银岛建设面向老年人的可负担住房提供融资；后续项目管道包括旧金山东南部、西侧和中央市场走廊等社区。OpenAI还提到2026年11月支持旧金山C提案和加州第1号提案，两者均获选民通过。贷款如何分配、各项目何时开工和完工，报道未给出明确时间表。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把这件事理解成：旧金山有一批房子图纸批了、地也有了，但借钱太贵，开发商不敢动工。OpenAI拿出最高1亿美元，以较低成本借给这些项目，相当于帮它们跨过“启动门槛”。首笔3000万美元先给金银岛的老年可负担住房。对普通人来说，这不会立刻让房租下降，但增加了未来几年可住房屋的供给预期；对科技公司来说，这是用资金而非仅用口号参与城市住房问题。不过，1亿美元在旧金山住房市场里不算大数目，效果取决于后续项目能否顺利开工，以及贷款能否真正降低建设成本。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Investing in San Francisco",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "OpenAI承诺最高1亿美元贷款助旧金山建房相关图片",
+      "selectedOn": "2026-12-11"
+    },
+    {
+      "id": "4af3138970a9b1",
+      "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+      "sources": [
+        {
+          "name": "MIT News",
+          "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209"
+        }
+      ],
+      "publishedAt": "2026-12-09",
+      "source": "MIT News",
+      "title": "MIT研发AI传感器 靠睡眠呼吸判断是否服抗抑郁药",
+      "summary": "MIT计算机科学与人工智能实验室团队在《自然·生物医学工程》发表开放获取论文，开发出一种AI模型：通过卧室内的非接触式无线电传感器记录睡眠时的呼吸，推断抗抑郁药使用情况。模型先在训练中学习从呼吸预测脑电活动，再据此识别用药。研究基于6个数据集、20552人共62606个睡眠夜测试，区分用药与未用药两晚的准确率约84%，未见过的数据集上达87%；SSRI类约90%，SNRI类约95%，较老的三环类和安非他酮较低。研究为回顾性，用药多为自我报告，尚未进入临床。",
+      "category": "产品动态",
+      "importance": 72,
+      "why": "把无接触睡眠监测与精神科用药依从性结合，提供了不增加患者负担的客观信号，对抑郁症复发预警和临床试验有潜在价值，但尚属回顾性研究，离临床落地有距离。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "MIT CSAIL团队12月1日在《自然·生物医学工程》发表开放获取论文，提出一种AI模型：用卧室内的非接触式无线电传感器追踪睡眠时胸部的细微起伏，仅凭呼吸判断某人是否在服用抗抑郁药。训练分两步，先让模型从同步采集的呼吸与脑电数据中学会由呼吸预测脑活动，再训练其识别用药。测试覆盖6个数据集、20552人、62606个睡眠夜，其中约1800人服用抗抑郁药。给模型看用药与未用药各一晚，约84%能正确区分，在训练中未见过的数据集上为87%；SSRI类约90%，SNRI类约95%，三环类和安非他酮较低。模型未被苯二氮䓬类、抗精神病药、睡眠呼吸暂停、体重或抑郁本身误导，信号随剂量增加而增强。研究为回顾性，用药多为自我报告，团队称需前瞻性研究才能谈因果关系。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "抑郁症患者坚持每天吃药并不容易，约一半人在开始治疗六个月内就不再按医嘱服药，而医生目前只能靠问、数药片或查开药记录，这些都不能证明药真的吃下去了。这项研究相当于在卧室放了一个不接触身体的“呼吸监听器”，它从你睡觉时的呼吸节奏里读出脑活动的影子，再判断你最近有没有在吃药。好处是患者什么都不用做，医生可能更早发现谁悄悄停了药，在复发前介入；临床试验里也能排除“没吃药却算进疗效”的干扰。但要泼冷水：这是回看旧数据的分析，用药情况多靠患者自述，准确率也不是百分之百，尤其对安非他酮等较老或机制不同的药更弱。团队强调必须征得患者明确同意，只能作为和医生沟通的辅助信号，不能拿来监控或惩罚谁。对普通人来说，它提示居家传感器正从数步数走向读治疗，但隐私和误判的边界要先划清。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "An AI sensor can tell from thin air when someone is taking an antidepressant",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "MIT研发AI传感器 靠睡眠呼吸判断是否服抗抑郁药相关图片",
+      "selectedOn": "2026-12-11"
+    },
+    {
+      "id": "e4763cf45753e0",
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
+        }
+      ],
+      "publishedAt": "2026-12-09",
+      "source": "TechCrunch AI",
+      "title": "Meta的Muse登陆Messenger，与谷歌智能体竞争",
+      "summary": "2026年12月9日，Meta宣布其AI智能体Muse正式接入Messenger，覆盖独立应用与Facebook站内聊天。此前Muse已上线Instagram私信和WhatsApp，至此打通Meta三大消息入口。Meta称Muse现有超1000万用户，最热门用途是购物，并希望未来变现；扎克伯格表示规模化后有望盈利，计划数年内部署支撑超10亿人的算力，同时承认当前运行算力消耗大，目标一年内将成本效率提升10倍以上。同日谷歌推出Gemini minis，与Dots、Duet等消费级智能体同台竞争。",
+      "category": "产品动态",
+      "importance": 72,
+      "why": "Meta把AI智能体铺进十亿级消息入口，是消费级AI助手争夺战的关键落子；其用户规模、算力成本与变现路径，直接影响普通用户接触AI的方式和行业竞争格局。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "Meta于12月9日宣布，AI智能体Muse从Instagram私信扩展至Messenger，独立应用和Facebook站内聊天均可使用。此前Muse已进入WhatsApp，至此覆盖Meta三大消息产品。Meta称Muse目前有超1000万用户，购物是最热门场景，并希望日后变现。扎克伯格对投资者表示，规模化后该智能体将盈利，公司正建设服务“超10亿人”的算力，但承认当前运行算力消耗很大，目标一年内把成本效率提升10倍以上。同日谷歌发布Gemini minis，与Dots、Duet及估值100亿美元的Instinct等产品同场竞争。Messenger近年月活数据未单独披露，2017年曾为13亿。",
+          "text_note": ""
+        },
+        {
+          "heading": "换成人话",
+          "text": "简单说，Meta不再让你专门下载一个AI应用，而是把助手直接塞进你每天聊天的窗口里——打开Messenger就能使唤它，门槛几乎为零。对普通人来说，好处是找AI帮忙购物、问问题更方便；隐忧是聊天场景里的AI会接触大量私人对话，隐私边界值得留意。对行业而言，这像把AI助手从“专卖店”搬进“商场人流最旺的柜台”：谁占据用户日常入口，谁就更有机会把免费用户变成付费生意。不过Meta自己也承认，现在养这个助手很烧钱，能否既好用又便宜，仍是未定之数。",
+          "text_note": ""
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "Meta的Muse登陆Messenger，与谷歌智能体竞争相关图片",
+      "selectedOn": "2026-12-11"
+    },
     {
       "id": "ddf7fd857d1aec",
       "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
@@ -24780,13 +24949,13 @@
       "accessNote": "原始报告页面目前访问受限；此条作为历史档案保留，暂无可靠的替代公开入口。"
     }
   ],
-  "editionDate": "2026-12-10",
+  "editionDate": "2026-12-11",
   "dailyIds": [
     "e14a1ba1ef3fcc",
     "b030d215df1127",
     "ac4c28c6ab04be",
-    "24af17d4f6e9c0",
-    "e3da7edc78ad1d"
+    "f6d96338191ee8",
+    "4af3138970a9b1"
   ],
-  "editionUpdatedAt": "2026-12-09T23:54:40.384710+00:00"
+  "editionUpdatedAt": "2026-12-10T17:43:00.680732+00:00"
 }
