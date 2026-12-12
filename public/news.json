@@ -1,15 +1,16 @@
 {
-  "updatedAt": "2026-12-10T17:43:00.680732+00:00",
-  "lastCheckedAt": "2026-12-11T11:55:34.728961+00:00",
+  "updatedAt": "2026-12-12T06:21:48.785773+00:00",
+  "lastCheckedAt": "2026-12-12T06:21:48.785773+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
       "ok": true,
-      "candidates": 11
+      "candidates": 12
     },
     {
       "source": "Google DeepMind",
-      "ok": false
+      "ok": true,
+      "candidates": 4
     },
     {
       "source": "Google AI",
@@ -19,12 +20,12 @@
     {
       "source": "Google Research",
       "ok": true,
-      "candidates": 0
+      "candidates": 1
     },
     {
       "source": "AWS AI",
       "ok": true,
-      "candidates": 12
+      "candidates": 13
     },
     {
       "source": "MIT News",
@@ -44,7 +45,7 @@
     {
       "source": "Hugging Face",
       "ok": true,
-      "candidates": 14
+      "candidates": 13
     },
     {
       "source": "Microsoft Research",
@@ -64,7 +65,7 @@
     {
       "source": "TechCrunch AI",
       "ok": true,
-      "candidates": 6
+      "candidates": 4
     },
     {
       "source": "MIT Technology Review",
@@ -74,12 +75,12 @@
     {
       "source": "The Verge AI",
       "ok": true,
-      "candidates": 5
+      "candidates": 4
     },
     {
       "source": "量子位",
       "ok": true,
-      "candidates": 2
+      "candidates": 3
     },
     {
       "source": "Simon Willison",
@@ -89,7 +90,7 @@
     {
       "source": "Latent Space",
       "ok": true,
-      "candidates": 8
+      "candidates": 7
     },
     {
       "source": "腾讯新闻",
@@ -116,8 +117,8 @@
       "source": "人民网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 0,
-      "readable": 0
+      "count": 1,
+      "readable": 1
     },
     {
       "source": "新华网",
@@ -137,7 +138,7 @@
       "source": "机器之心",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 5,
+      "count": 3,
       "readable": 0
     },
     {
@@ -149,6 +150,76 @@
     }
   ],
   "articles": [
+    {
+      "id": "319eda35164f60",
+      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+      "sources": [
+        {
+          "name": "Latent Space",
+          "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/"
+        }
+      ],
+      "publishedAt": "2026-12-12",
+      "source": "Latent Space",
+      "title": "OpenAI发布GPT-6.3 Astra：成本降三倍、原生音视频",
+      "summary": "OpenAI在11周年之际发布GPT-6.3 Astra，被视为对口碑不佳的GPT-6.2的纠偏。官方称其每任务成本约为前代三分之一、API价格不变但速度快25%，并新增原生音频/视频理解与最长24小时的“持久推理”模式。第三方评测显示其智能指数位列第二、代码竞技场登顶，但幻觉率上升约5个百分点。部分评测与官方口径存在差异，实际体验仍待更多独立验证。",
+      "category": "产品动态",
+      "importance": 88,
+      "why": "头部厂商旗舰模型迭代，直接改变开发者选型与成本结构；原生音视频和长时推理是能力形态变化，不只是跑分提升，因此重要性较高。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "OpenAI于12月11日发布GPT-6.3 Astra，定位为编程、专业工作与设计的新旗舰，在ChatGPT、Codex和API上线，API维持6.2定价，官方称速度快25%、同套餐用量提升至3倍。新功能包括原生音频与视频输入、最长24小时的持久推理模式，以及1M上下文、128k输出。官方基准称Terminal-Bench 4.1为67.3%，每任务成本约4.40美元，远低于竞品的49.98美元。第三方Artificial Analysis给出智能指数64、排名第二，代码竞技场WebDev登顶，但幻觉率升至64%。需注意：多数跑分由厂商自报，持久模式成本约为最高档三倍，且部分评测样本有限，实际表现仍不确定。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把这次更新理解成同一价位换了台更省油、还能“看视频听录音”的车：干同样的活花更少钱，还能连续干一整天不撒手。对普通人来说，最直接的变化是聊天工具更会看图听声、写代码做小游戏更靠谱，订阅额度也更耐用。但便宜不等于不出错，它在不确定时更容易“编”，长时模式也可能该停不停、白烧额度。所以把它当成一个能力强但需要你验收的实习生更合适：给明确任务、设可检验的标准，别把关键判断全交出去。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "OpenAI发布GPT-6.3 Astra：成本降三倍、原生音视频相关图片",
+      "selectedOn": "2026-12-12"
+    },
+    {
+      "id": "25b5acd365aa08",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
+      "sources": [
+        {
+          "name": "AWS AI",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/"
+        },
+        {
+          "name": "AWS AI",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/"
+        }
+      ],
+      "publishedAt": "2026-12-10",
+      "source": "AWS AI",
+      "title": "AWS披露Jamf与Databox智能体落地细节",
+      "summary": "AWS官方博客同日发布两篇客户案例：Jamf基于Amazon Bedrock AgentCore构建面向Apple设备管理员的自然语言助手，2026年3月31日全面可用，周使用量增长约3倍，可查询合规、版本分布等问题；Databox为AI分析师Genie接入AgentCore Memory，2026年9月向全部用户开放，98%活跃用户至少保存一条偏好，记忆加载中位数约0.39秒。两篇均为厂商自述，使用量、用户比例等数据未经独立核实。",
+      "category": "产品动态",
+      "importance": 55,
+      "why": "两案例展示托管智能体运行时与记忆服务进入生产，反映云厂商正把智能体基础设施产品化，对评估企业AI落地路径有参考价值，但数据来自厂商自述。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "AWS博客披露两个客户案例。Jamf为管理超3360万台Apple设备的IT管理员构建自然语言助手，用户提问后助手经API网关鉴权，在AgentCore运行时中由Strands Agents SDK编排，调用Amazon Bedrock模型及只读工具，返回带来源的答案，并用Guardrails防提示注入。该助手2026年3月31日全面可用，官方称周使用量增长约3倍。Databox则为AI分析师Genie加入长期记忆，每轮对话前并行加载用户偏好与近期对话摘要，3秒内未加载完则跳过；记忆按用户和工作区隔离，支持查看与删除。两篇均为AWS客户自述，未提供第三方验证。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把这两件事理解成给AI配了“工位”和“记事本”。Jamf的助手像一位熟悉苹果设备管理的同事，管理员不用记复杂查询语法，直接问“哪些设备没达标”，它就去翻系统里的只读数据并给出出处，省下几小时翻控制台的时间。Databox的记忆则像 analyst 的笔记本，记住你看哪些指标、服务哪些客户，下次不用重复交代；笔记本上锁，同事看不到，你还能撕掉某页。对普通人来说，企业客服、内部工具里的AI会越来越“记得你”，但前提是厂商把数据隔离和删除权做好，否则便利背后是隐私风险。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "AWS披露Jamf与Databox智能体落地细节相关图片",
+      "selectedOn": "2026-12-12"
+    },
     {
       "id": "19da22fe1ca904",
       "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
@@ -215,6 +286,106 @@
       "imageKind": "编辑示意图",
       "imageAlt": "安全决策模型横评：Gemini领先，Jev漏判，Clef贵相关图片",
       "selectedOn": "2026-12-11"
+    },
+    {
+      "id": "8b09c9326c1797",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/"
+        }
+      ],
+      "publishedAt": "2026-12-10",
+      "source": "OpenAI",
+      "title": "OpenAI发布冷冻电镜基准，GPT-6.2可自主解析分子结构",
+      "summary": "OpenAI于2026年12月10日发布研究，推出与Ligo Biosciences合作的CryoAnalysisBench基准，含100项冷冻电镜分析任务，覆盖密度图重建、原子模型构建等。测试显示，GPT-6.2 Astra可在无RELION、Coot等专用软件条件下，自主编写代码完成运动校正、颗粒挑选与重构，部分数据集数小时达到专家分辨率，如铁蛋白1.50 Å、20S蛋白酶体2.2 Å；超80%复合物主链与已存结构接近。但研究承认其优势主要集中在较易复合物，早期决策失误会影响后续分析，可靠性仍待提升。",
+      "category": "产品动态",
+      "importance": 82,
+      "why": "前沿模型首次展示不依赖专用软件、自主完成冷冻电镜端到端分析的能力，触及药物发现基础环节，但尚处基准测试阶段，离实际科研部署仍有距离。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "OpenAI发布研究并推出CryoAnalysisBench，用100项任务评估GPT-6.2 Astra处理冷冻电镜数据的能力，任务包括50项密度图重建、30项原子模型构建、10项全流程和10项局部分辨率提升。测试中，Astra在无互联网、无RELION或Coot等专用软件的环境下自主运行，自行编写GPU加速的运动校正、分类和重构代码。在铁蛋白、β-半乳糖苷酶和20S蛋白酶体上，其修正半图分辨率与已存结构相差0.1 Å以内；在部分更难目标上也完成重建。模型构建方面，超80%复合物主链Cα lDDT不低于0.85。OpenAI同时指出，Astra在较易复合物上表现接近专家，部分任务因早期决策失误导致后续分析受损，可靠性仍需改进。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "冷冻电镜像给分子拍大量模糊照片，再靠专家花数周拼出三维结构，是药物研发的基础工作。这次相当于让AI自己写工具、自己判断照片怎么拼，几小时拼出接近专家水平的结果，而且没用人家的现成软件。对普通人来说，短期不会直接感知，但长期若这类分析提速，科学家研究疾病相关蛋白、筛选药物靶点的周期可能缩短，新药研发有望加快。不过别急着欢呼：它目前主要在较简单的分子上表现好，复杂样本和判断失误仍是短板，离真正替科学家值班还有距离。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Reconstructing molecular structures with AI",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "OpenAI发布冷冻电镜基准，GPT-6.2可自主解析分子结构相关图片",
+      "selectedOn": "2026-12-12"
+    },
+    {
+      "id": "cad960d3755d9e",
+      "url": "https://machinelearning.apple.com/research/astra-bench",
+      "sources": [
+        {
+          "name": "Apple Machine Learning",
+          "url": "https://machinelearning.apple.com/research/astra-bench"
+        }
+      ],
+      "publishedAt": "2026-12-10",
+      "source": "Apple Machine Learning",
+      "title": "苹果发布ASTRA-bench智能体评测基准",
+      "summary": "苹果机器学习研究团队发布论文，推出ASTRA-bench评测基准，用于检验工具调用型AI智能体在个人用户上下文中的推理与行动规划能力。该基准通过事件驱动流程生成2413个场景，覆盖四位主角的长期生活事件，并从指代、功能、信息三个维度标注复杂度。对Claude-4.5-Opus、DeepSeek-V3.2等前沿模型的评测显示，高复杂度条件下性能明显下降，参数生成成为主要瓶颈。团队同时开源完整执行环境与评测脚本。",
+      "category": "报告解读",
+      "importance": 62,
+      "why": "苹果以论文形式发布评测基准，属于研究产出而非产品上线；其揭示的上下文推理短板，对智能体落地有参考价值。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "苹果机器学习研究团队于2026年12月发表论文，提出ASTRA-bench评测基准，全称为“工具使用、推理与行动规划中的助手技能”。该基准的特点是同时引入随时间演变的个人上下文、可交互工具箱和复杂用户意图，而现有基准多为无上下文、单轮任务。研究团队用事件驱动流程生成2413个场景，围绕四位主角的长期生活事件构建，并按指代、功能、信息三类复杂度标注。论文称，对Claude-4.5-Opus、DeepSeek-V3.2等先进模型的评测显示，高复杂度条件下性能显著下降，参数生成是主要瓶颈。团队已发布完整执行环境和评测脚本。论文未披露各模型具体得分，也未说明场景生成与人工标注的比例。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "现在的AI助手大多在“干净”题目里表现不错：问题说清楚，它调个工具就能答。但真实生活里，用户的话往往含糊，信息散落在日程、邮件、聊天记录里，还要分好几步才能办成。ASTRA-bench相当于给AI出了一套“生活模拟考”：给它一个虚拟人物的长期经历，再让它用工具箱完成复杂请求。结果显示，题目一复杂，顶尖模型也容易掉链子，最常卡在“把参数填对”这一步。对普通人的影响是：想让AI真正替你订票、整理资料、处理杂事，还得等它在杂乱个人数据中稳定发挥；苹果开源这套考题，等于把短板摆上台面，推动行业往“懂你上下文”的方向改进。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "ASTRA-bench: Evaluating Tool-Use Agent Reasoning and Action Planning with Personal User Context",
+      "image": "./illustrations/report.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "苹果发布ASTRA-bench智能体评测基准相关图片",
+      "selectedOn": "2026-12-12"
+    },
+    {
+      "id": "8ba99c9f625db5",
+      "url": "https://openai.com/policies/au-privacy-information/",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/policies/au-privacy-information/"
+        }
+      ],
+      "publishedAt": "2026-12-10",
+      "source": "OpenAI",
+      "title": "OpenAI发布澳大利亚用户隐私补充说明",
+      "summary": "2026年12月10日，OpenAI面向澳大利亚用户发布隐私补充说明，称依据澳大利亚隐私法提升个人信息管理透明度。文件列出可能被自动化程序使用的信息类型，包括账户与设置、推断年龄、登录与位置、设备及IP、身份验证信息、提示词与上传文件、对话历史、记忆与自定义指令（可能含敏感信息）、支付交易信息；用途涵盖执法判断、风险标记与转介、年龄保护、模型与功能访问及退款，以及个性化响应和广告。文件未说明具体执行机制与用户权利细节。",
+      "category": "行业动态",
+      "importance": 55,
+      "why": "头部AI公司按国别披露隐私处理范围，涉及敏感数据与执法转介，影响用户信任与合规预期，但未公布新功能或具体执行细则。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "OpenAI于2026年12月10日发布针对澳大利亚用户的隐私补充说明，称按澳大利亚隐私法提供透明度。文件明确，其计算机程序可能使用个人信息判断是否对账户采取执法行动（含欺诈、滥用或违反条款）、是否标记潜在有害活动并可能转介执法或其他机构、是否适用年龄保护，以及模型与功能访问、用量限制和退款资格；同时用于个性化服务，包括定制响应和广告。可使用的信息包括账户与设置（含推断年龄）、登录与位置、设备与IP、身份验证信息、提示词与上传文件、对话历史、保存记忆与自定义指令（可能含敏感信息）、支付与交易信息。文件未披露具体算法、保留期限或用户申诉流程，执行细节仍不确定。",
+          "sections_note": ""
+        },
+        {
+          "heading": "换成人话",
+          "text": "简单说，OpenAI告诉澳大利亚用户：你聊天时留下的内容、上传的文件、登录地点和设备信息，可能被系统自动拿来判断你有没有违规、要不要限制账号，甚至可能被转给执法部门；这些信息也会用来给你定制回答和投放广告。对普通人的影响是，使用AI聊天不再只是“对话”，更像在一个会记录、分析并可能上报的平台上活动。敏感信息一旦写进提示词或文件，也可能进入处理范围。目前公开的只是说明，不是新功能上线，具体怎么判断、保存多久、如何申诉都没有细说，用户能做的仍是谨慎输入个人信息并关注后续细则。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Additional privacy information for Australian users",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "OpenAI发布澳大利亚用户隐私补充说明相关图片",
+      "selectedOn": "2026-12-12"
     },
     {
       "id": "9688d6dbc670ce",
@@ -24948,13 +25119,13 @@
       "accessNote": "原始报告页面目前访问受限；此条作为历史档案保留，暂无可靠的替代公开入口。"
     }
   ],
-  "editionDate": "2026-12-11",
+  "editionDate": "2026-12-12",
   "dailyIds": [
+    "319eda35164f60",
+    "8b09c9326c1797",
     "e14a1ba1ef3fcc",
     "b030d215df1127",
-    "ac4c28c6ab04be",
-    "f6d96338191ee8",
-    "4af3138970a9b1"
+    "f6d96338191ee8"
   ],
-  "editionUpdatedAt": "2026-12-10T17:43:00.680732+00:00"
+  "editionUpdatedAt": "2026-12-12T06:21:48.785773+00:00"
 }
