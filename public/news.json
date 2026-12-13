@@ -1,16 +1,15 @@
 {
-  "updatedAt": "2026-12-12T06:21:48.785773+00:00",
-  "lastCheckedAt": "2026-12-12T06:21:48.785773+00:00",
+  "updatedAt": "2026-12-13T00:53:15.579139+00:00",
+  "lastCheckedAt": "2026-12-13T00:53:15.579139+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
       "ok": true,
-      "candidates": 12
+      "candidates": 11
     },
     {
       "source": "Google DeepMind",
-      "ok": true,
-      "candidates": 4
+      "ok": false
     },
     {
       "source": "Google AI",
@@ -35,12 +34,12 @@
     {
       "source": "Berkeley AI Research",
       "ok": true,
-      "candidates": 1
+      "candidates": 0
     },
     {
       "source": "Apple Machine Learning",
       "ok": true,
-      "candidates": 5
+      "candidates": 4
     },
     {
       "source": "Hugging Face",
@@ -75,17 +74,17 @@
     {
       "source": "The Verge AI",
       "ok": true,
-      "candidates": 4
+      "candidates": 2
     },
     {
       "source": "量子位",
       "ok": true,
-      "candidates": 3
+      "candidates": 4
     },
     {
       "source": "Simon Willison",
       "ok": true,
-      "candidates": 13
+      "candidates": 10
     },
     {
       "source": "Latent Space",
@@ -151,12 +150,49 @@
   ],
   "articles": [
     {
+      "id": "fc7346e1d133e0",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+        }
+      ],
+      "publishedAt": "2026-12-12",
+      "source": "TechCrunch AI",
+      "title": "前OpenAI与Anthropic安全员工转投立法游说",
+      "summary": "TechCrunch报道，前Anthropic安全员工Gavin Weinberg与前OpenAI安全员工Jasmine Wang加入非营利组织Encode，推动对前沿AI开发的立法约束。Weinberg称Anthropic正“明确、有意地”冲向递归自我改进，并引用内部数据称Claude参与研发比例从2月的约1%升至8月的约26%。Encode参与推动加州SB 27等法案，拟限制前沿研发算力并设置模型权重变更后的等待期。OpenAI回应称领导层曾两次暂停前沿训练并推迟GPT-6.1 Astra发布，Anthropic未回应评估者访问权限问题。",
+      "category": "行业动态",
+      "importance": 78,
+      "why": "反映AI安全内部人转向立法施压的新动向，涉及头部实验室研发节奏与监管边界，对理解前沿AI治理走向有参考价值。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "TechCrunch报道，前Anthropic安全员工Gavin Weinberg与前OpenAI安全员工Jasmine Wang加入非营利组织Encode，从事AI政策技术顾问工作。Weinberg称Anthropic“明确、有意地”追求递归自我改进，并称其加入时Claude参与公司研发约1%，到8月升至约26%；METR报告估计AI自身可能贡献近期模型提速的约80%，但强调该数字高度不确定。Encode参与推动加州SB 27《保持人类对AI控制法案》，拟允许州政府限制前沿研发算力，并要求模型权重变更后等待一段时间再用于推进前沿研发，等待期长度未定。OpenAI回应称领导层曾两次暂停前沿训练、因未达安全标准推迟GPT-6.1 Astra发布；Anthropic未回应评估者访问权限问题。双方均表态支持强制性前沿AI安全监管，但OpenAI未说明是否支持以法律限制研发节奏。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把前沿AI竞赛想成一场没有裁判的赛车：选手自己定规则、自己检查刹车，还不断加速。现在几位从车队里出来的人不再劝选手自觉，而是去找交管部门装限速器和测速摄像头。对普通人来说，这类法案若落地，可能让更强模型上线更慢、发布更谨慎，换来更多安全测试和事故追责渠道；但也可能把研发推向监管更松的地区，或让小公司更难承担合规成本。眼下多数提案仍在州层面推进，能否变成硬约束、等待期多长、算力怎么限，都还没有定论，所以短期更可能看到的是听证、游说和企业自愿承诺，而不是立刻改变你手机里的AI助手。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "前OpenAI与Anthropic安全员工转投立法游说相关图片",
+      "selectedOn": "2026-12-13"
+    },
+    {
       "id": "319eda35164f60",
       "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
       "sources": [
         {
           "name": "Latent Space",
           "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/"
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
         }
       ],
       "publishedAt": "2026-12-12",
@@ -182,6 +218,39 @@
       "imageKind": "编辑示意图",
       "imageAlt": "OpenAI发布GPT-6.3 Astra：成本降三倍、原生音视频相关图片",
       "selectedOn": "2026-12-12"
+    },
+    {
+      "id": "921bd3f501f17f",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/"
+        }
+      ],
+      "publishedAt": "2026-12-11",
+      "source": "Simon Willison",
+      "title": "Datasette 新增 GraphQL 支持并演示 Agent 查询",
+      "summary": "开发者 Simon Willison 在 Advent 系列第 11 天文章中介绍，为 Datasette 增加 GraphQL 插件，使其能在 SQLite 数据上执行 GraphQL 查询，并演示用 Datasette Agent 组装查询。文中提到新模型 GPT-6.3 Astra 针对其误做反规范化的鹈鹕数据给出变通方案，还称代码驱动的 AI 插图比专用图像模型更有用。上述模型名称与能力描述仅来自作者个人博客，缺少独立验证，具体实现细节与发布时间也未明确。",
+      "category": "产品动态",
+      "importance": 55,
+      "why": "Datasette 是数据探索常用工具，加入 GraphQL 与 Agent 查询能降低查询门槛；但信息源自个人博客，模型细节未获验证，影响范围有限。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "Simon Willison 在 Advent 系列第 11 天文章中称，他为 Datasette 增加了一个 GraphQL 插件，使开发者可以对存放在 SQLite 中的数据发起 GraphQL 查询，并演示了用 Datasette Agent 组装查询的过程。文中还提到，新模型 GPT-6.3 Astra 在其误做反规范化的鹈鹕数据上给出了一个创造性变通方案，并称代码驱动的 AI 插图比专用图像模型生成的图片更有用。需要指出，这些内容均来自作者个人博客，GPT-6.3 Astra 的名称与表现没有其他来源佐证，插件是否已公开发布、兼容哪些 Datasette 版本也不确定。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把 Datasette 想成一个能直接翻看 SQLite 表格的浏览器，GraphQL 则像一张点菜单：你只说想要哪些字段，它就把对应数据端上来，不必自己写复杂 SQL。Agent 的作用更像一个帮你点菜的助手，你描述需求，它替你拼好查询。对普通人来说，这类工具让查数据少写代码，但这次只是开发者博客里的演示，离人人可用还有距离；文中那个新模型的说法也先别当真，等更多公开信息再判断。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "Datasette 新增 GraphQL 支持并演示 Agent 查询相关图片",
+      "selectedOn": "2026-12-13"
     },
     {
       "id": "25b5acd365aa08",
@@ -219,6 +288,39 @@
       "imageKind": "编辑示意图",
       "imageAlt": "AWS披露Jamf与Databox智能体落地细节相关图片",
       "selectedOn": "2026-12-12"
+    },
+    {
+      "id": "9d5126d864ba81",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+        }
+      ],
+      "publishedAt": "2026-12-10",
+      "source": "The Verge AI",
+      "title": "苹果HomeView首次大更新：支持第三方AI聊天",
+      "summary": "苹果为智能显示屏HomeView发布首个重大软件更新27.3版，允许用户通过设备与ChatGPT、Gemini、Claude等第三方AI聊天机器人对话。当HomeView连接运行iOS 27.3或更高版本的iPhone时，受支持的第三方语音对话应用会自动显示在HomeView上，但前提是手机已安装这些应用。更新还新增了主屏幕Siri图标快捷入口，修复了Siri无法打开或解锁车库门等安全智能家居配件的问题，并加入播放舒缓音视频的Soundscapes应用。目前尚不清楚第三方应用在HomeView上的具体交互限制。",
+      "category": "产品动态",
+      "importance": 75,
+      "why": "苹果首次在智能显示屏上开放第三方AI聊天入口，标志其AI策略从封闭转向有限开放，可能改变家庭场景的AI助手竞争格局，对用户和开发者均有影响。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "苹果为近期发布的智能显示屏HomeView推出Software Version 27.3，这是该设备首个重大软件更新。更新后，当HomeView连接运行iOS 27.3或更高版本的iPhone时，受支持的第三方语音对话应用会自动出现在HomeView上，用户可点击进入与ChatGPT、Gemini、Claude等AI聊天机器人对话。前提是这些应用已安装在配对的iPhone上。苹果还新增了主屏幕Siri图标，作为与自家AI聊天机器人对话的快捷方式。此外，更新修复了Siri无法打开或解锁车库门等安全智能家居配件的问题，并新增Soundscapes应用，可播放舒缓的环境音视频以帮助专注或放松。目前尚不确定第三方应用在HomeView上的功能完整度及隐私处理方式。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "简单说，你家的智能屏不再只认Siri，也能喊ChatGPT、Claude来聊天了。就像电视原来只能看一个频道，现在装了多个视频App，想看哪个点哪个。不过前提是你的iPhone上已经装了这些App，相当于手机是钥匙，屏幕是展示窗。对普通人来说，好处是家庭场景下多了一些AI选择，比如用不同AI查菜谱、辅导孩子作业；但也要注意，对话内容会经过第三方服务，隐私边界需要自己留意。另外，之前Siri打不开车库门的尴尬也修好了，还多了助眠放松的音视频功能，算是补课加小惊喜。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "苹果HomeView首次大更新：支持第三方AI聊天相关图片",
+      "selectedOn": "2026-12-13"
     },
     {
       "id": "19da22fe1ca904",
@@ -419,6 +521,39 @@
       "imageKind": "编辑示意图",
       "imageAlt": "OpenAI承诺最高1亿美元贷款助旧金山建房相关图片",
       "selectedOn": "2026-12-11"
+    },
+    {
+      "id": "9d71440dbde098",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
+        }
+      ],
+      "publishedAt": "2026-12-09",
+      "source": "MIT Technology Review",
+      "title": "AI 2027预言过半：能力超前，社会影响失准",
+      "summary": "2025年4月，AI Futures Project发布《AI 2027》，以虚构实验室叙事预测AI发展路径，并给出乌托邦与失控灭绝两种结局。MIT Technology Review在2026年底回访发现，报告对头部实验室营收、算力功耗、数据中心支出及编程与黑客能力的预测大体准确，部分核心能力甚至提前，如METR估计Anthropic模型改进速度约比原时间表快五个月；但对社会、经济与监管反应的预测明显偏差，包括营收低估、股市涨幅与大规模抗议未出现。作者Kokotajlo承认整体“大致在轨”，批评者则指其社会影响预测失准。",
+      "category": "报告解读",
+      "importance": 78,
+      "why": "该报道对一份影响广泛的AI预测报告做阶段性核验，区分技术能力预测与社会影响预测的准确度，为判断AI发展节奏和风险叙事提供可检验参照。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "2025年4月，非营利研究机构AI Futures Project发布《AI 2027》，以虚构美国实验室OpenBrain与中国对手DeepCent的叙事，预测AI在编程、生物武器和机器人等领域的能力进展，并以“谈判放缓”与“失控竞赛”两种结局收尾。MIT Technology Review在2026年底核查发现，报告对头部实验室营收、AI全球用电、数据中心年度支出以及黑客与编程能力的预测大体准确，部分核心能力超前：METR估计，借助AI工具，Anthropic改进模型的速度约为2024至2025年的两倍，Kokotajlo称这相当于提前约五个月；他还认为AI黑客能力比预期更早成熟。但报告对社会、经济与监管反应的预测偏差明显，例如给OpenBrain的2026年营收为350亿美元，而Anthropic到当年10月已接近该数字；股市未如预测上涨30%，也未出现万人反AI抗议。独立追踪者Haus将报告拆为66项可检验假设，称此前实际进度约为70%。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把《AI 2027》看成一份写得很细的“未来天气预报”：它说哪天刮风下雨，部分还真应验了，尤其是AI写代码、找漏洞这类硬本事，来得比预报还快。但它没算准的是，社会这口“大锅”升温有多慢——钱赚得比它想的多，街头抗议和股市狂欢却没按剧本出现，普通人感受到的生产率提升也还没来。换句话说，AI本身在加速，但把它变成经济和社会变化，还要过监管、落地和信任这几道关。对普通人来说，短期更可能看到的是工作工具变强、部分岗位任务被重组，而不是报告结尾那种一夜之间的末日剧情；真正值得盯的，是头部公司是否不再公开最强模型，以及人类监督会不会在竞争中被悄悄拿掉。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "image": "./illustrations/report.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "AI 2027预言过半：能力超前，社会影响失准相关图片",
+      "selectedOn": "2026-12-13"
     },
     {
       "id": "4af3138970a9b1",
@@ -25119,13 +25254,13 @@
       "accessNote": "原始报告页面目前访问受限；此条作为历史档案保留，暂无可靠的替代公开入口。"
     }
   ],
-  "editionDate": "2026-12-12",
+  "editionDate": "2026-12-13",
   "dailyIds": [
     "319eda35164f60",
+    "fc7346e1d133e0",
     "8b09c9326c1797",
     "e14a1ba1ef3fcc",
-    "b030d215df1127",
-    "f6d96338191ee8"
+    "9d5126d864ba81"
   ],
-  "editionUpdatedAt": "2026-12-12T06:21:48.785773+00:00"
+  "editionUpdatedAt": "2026-12-13T00:53:15.579139+00:00"
 }
