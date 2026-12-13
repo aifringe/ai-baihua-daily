@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-13T00:53:15.579139+00:00",
-  "lastCheckedAt": "2026-12-13T00:53:15.579139+00:00",
+  "updatedAt": "2026-12-13T17:00:46.676122+00:00",
+  "lastCheckedAt": "2026-12-13T17:00:46.676122+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
@@ -9,7 +9,8 @@
     },
     {
       "source": "Google DeepMind",
-      "ok": false
+      "ok": true,
+      "candidates": 4
     },
     {
       "source": "Google AI",
@@ -64,7 +65,7 @@
     {
       "source": "TechCrunch AI",
       "ok": true,
-      "candidates": 4
+      "candidates": 5
     },
     {
       "source": "MIT Technology Review",
@@ -89,7 +90,7 @@
     {
       "source": "Latent Space",
       "ok": true,
-      "candidates": 7
+      "candidates": 6
     },
     {
       "source": "腾讯新闻",
@@ -116,8 +117,8 @@
       "source": "人民网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 1,
-      "readable": 1
+      "count": 0,
+      "readable": 0
     },
     {
       "source": "新华网",
@@ -251,6 +252,105 @@
       "imageKind": "编辑示意图",
       "imageAlt": "Datasette 新增 GraphQL 支持并演示 Agent 查询相关图片",
       "selectedOn": "2026-12-13"
+    },
+    {
+      "id": "0ccddec4cba823",
+      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+      "sources": [
+        {
+          "name": "Google Research",
+          "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/"
+        }
+      ],
+      "publishedAt": "2026-12-11",
+      "source": "Google Research",
+      "title": "谷歌AI眼底筛查十年破百万例",
+      "summary": "谷歌研究团队回顾2016年发表于《JAMA》的深度学习糖尿病视网膜病变筛查研究，称其授权给第三方合作伙伴的AI模型已在印度、泰国、澳大利亚数百家诊所完成超100万次筛查。合作方Forus Health、Aurolab、Perceptra已获当地监管批准，澳大利亚Lions Eye Institute在授权处方路径下使用。谷歌强调落地依赖本地伙伴、工作流与信任，并提及开放模型MedGemma下载量超千万次。",
+      "category": "行业动态",
+      "importance": 72,
+      "why": "AI医疗从论文走向大规模临床落地，百万筛查量是标志性节点，且揭示本地化合作与监管路径比算法本身更关键，对医疗AI商业化有参考价值。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "谷歌研究副总裁Yossi Matias发文回顾：2016年团队在《JAMA》发表研究，用12.8万余张视网膜图像训练卷积神经网络，在近1.2万张图像上验证，筛查可转诊糖尿病视网膜病变的敏感度与特异度与眼科医生相当。十年后，授权该模型的第三方伙伴在印度、泰国、澳大利亚数百家诊所完成超100万次筛查。印度Forus Health、Aurolab与泰国Perceptra已获当地监管批准；澳大利亚Lions Eye Institute在TGA授权处方路径下使用。泰国合作方将模型接入140多家医院的国家筛查项目。文中还提到合作方合计目标为十年内免费提供超600万次筛查，但这是目标而非已完成数字。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "简单说，就是拍一张眼底照片，AI当场判断有没有糖尿病眼病风险，护士就能操作，不用等专家几周后看片。对糖尿病高发、眼科医生稀缺的地区，这相当于把筛查从“排队等专家”变成“当场出结果”，查出问题的人能立刻转诊。谷歌没有自己下场开诊所，而是把模型授权给本地机构，由它们搞定设备、网络、审批和转诊，这解释了为什么十年才走到百万级——难点不在算法，而在落地。对普通人而言，意义是偏远地区筛查更可及；但要注意，AI只是初筛，确诊和治疗仍靠医生，且各地审批和报销情况不同，不能一概而论。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "10 years: From a landmark paper to one million AI eye screenings",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "谷歌AI眼底筛查十年破百万例相关图片",
+      "selectedOn": "2026-12-14"
+    },
+    {
+      "id": "917c16d1e3902f",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security/",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security/"
+        }
+      ],
+      "publishedAt": "2026-12-11",
+      "source": "OpenAI",
+      "title": "GPT-6 Cyber助Mozilla三周发现146个Firefox漏洞",
+      "summary": "OpenAI发布案例称，Mozilla用GPT-6 Cyber搭建代理式工作流，在约三周内对当前Firefox代码测试，发现146个漏洞，其中17个为高危。流程由代理提出漏洞假设、用模糊测试工具验证并生成可复现用例与建议补丁，再经第二代理复核，最终由浏览器工程师评估、修补和交叉审查后合入代码库。Mozilla称2026年发现和修复的漏洞数量约为2025年的8倍，但该数字来自其自述，尚无独立核实。",
+      "category": "产品动态",
+      "importance": 72,
+      "why": "这是大模型参与真实浏览器安全审计的公开案例，展示了代理式工作流从发现到验证的落地方式，也引发对漏洞统计口径和AI安全工具边界的关注。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "OpenAI在12月11日的案例文章中称，Mozilla围绕GPT-6 Cyber构建了代理式漏洞挖掘流程，在约三周测试中发现146个Firefox漏洞，其中17个为高危。每个目标在独立虚拟机中运行，代理可访问Firefox源码和Mozilla模糊测试工具，先提出漏洞假设并尝试触发崩溃，再由第二个代理复核发现是否有效、是否人为改代码制造崩溃，并评估严重程度。通过验证的发现会附带建议补丁和测试用例，交由浏览器工程师判断是否解决根因，最终补丁还需另一名工程师审查。Mozilla还称2026年漏洞发现和修复量约为2025年的8倍，但这是其单方面说法，文章未给出可独立核验的统计方法。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把这理解成给安全团队配了一个不知疲倦的实习侦探：它先翻代码找可疑点，再亲手做实验证明“这里真能出事”，最后写一份带复现步骤和修改建议的报告。人类工程师不必从零排查，但仍要判断报告靠不靠谱、补丁是否治本，并做最终审核。对普通用户来说，意义在于浏览器漏洞可能被更快发现和修掉，上网多一层保障；但“三周146个”不等于Firefox突然变得不安全，更多是检测手段变强、原来难发现的问题被翻出来。真正影响体验的，仍是补丁多快推送、更新是否顺畅，以及AI报告会不会带来误报和额外审核负担。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "GPT-6 Cyber助Mozilla三周发现146个Firefox漏洞相关图片",
+      "selectedOn": "2026-12-14"
+    },
+    {
+      "id": "34c9d7b5e73b0d",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+        }
+      ],
+      "publishedAt": "2026-12-11",
+      "source": "Google DeepMind",
+      "title": "DeepMind推电网调度AI模型",
+      "summary": "Google DeepMind于2026年12月11日发布CANOS-PST与CANOS-Switch两款机器学习模型，用于缓解电网拥塞。模型以电网快照为输入，结合图神经网络与可微分潮流求解器，分别预测移相变压器档位和变电站开关状态。在模拟美国真实输电网的合成数据上，CANOS-PST将线路过载降低31%，CANOS-Switch降低21%，速度比传统优化器快2至3个数量级。研究团队称，这有望减少为缓解拥塞而调整发电带来的成本，但模型仍需离线测试与专家评估，距离实际控制室部署尚远。",
+      "category": "产品动态",
+      "importance": 72,
+      "why": "电网拥塞成本高企，AI将求解时间压至毫秒级，为调度工具打开新空间；但尚属研究阶段，未进入实际运行。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "DeepMind发布CANOS-PST和CANOS-Switch两个模型，分别控制移相变压器和变电站开关，以毫秒级速度寻找缓解线路过载的配置。测试基于模拟美国输电网的合成数据：在含上千变电站、数千线路和29台移相变压器的网络中，CANOS-PST将总过载降低31%，与传统优化器效果相当但快2至3个数量级；在含15个开关的网络中，CANOS-Switch降低过载21%，优于快速近似解法的10%，与慢速精确优化器的20%相当。团队明确，模型目前分别控制两类设备，而真实控制室需协同多种设备；部署前还须经领域专家严格离线测试并与实际运行对比。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "电网拥塞好比高峰期某条路堵死，旁边车道却空着。过去调度员要么临时让电厂少发电、多发电来绕开堵点，费钱又可能浪费清洁电力；要么用软件重新分配潮流，但算得太慢来不及用。这两个模型相当于给调度员配了毫秒级导航，能快速算出该调哪台变压器、合哪个开关，把电引到空闲线路上。对普通人来说，短期可能意味着电费账单里少摊一些拥塞成本；长期看，新建风电光伏项目因“送不出去”被否的情况可能减少。不过它现在还是实验室工具，离真正上岗有距离。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Easing power grid congestion",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "DeepMind推电网调度AI模型相关图片",
+      "selectedOn": "2026-12-14"
     },
     {
       "id": "25b5acd365aa08",
@@ -754,6 +854,41 @@
       "imageKind": "编辑示意图",
       "imageAlt": "OpenAI联手Moonshot推ChatGPT暴力风险干预相关图片",
       "selectedOn": "2026-12-10"
+    },
+    {
+      "id": "b3ed5f58773c34",
+      "url": "https://machinelearning.apple.com/research/persistent-awareness-external-memory",
+      "sources": [
+        {
+          "name": "Apple Machine Learning",
+          "url": "https://machinelearning.apple.com/research/persistent-awareness-external-memory"
+        }
+      ],
+      "publishedAt": "2026-12-09",
+      "source": "Apple Machine Learning",
+      "title": "苹果论文：AI智能体需持久记忆而非仅外部检索",
+      "summary": "2026年12月，苹果机器学习团队发布立场论文，指出当前AI智能体在长周期任务中缺乏对过往交互的持续感知能力。作者认为，依赖上下文窗口和外部记忆检索只能部分近似这一能力，导致状态碎片化、长程表现下降。论文分析持续学习虽为原则性方案，但受灾难性遗忘和大规模在线训练成本制约，短期内不现实。作者主张在推理阶段结合外部记忆与内部表示，构建持久感知机制，并呼吁重视长程行为与记忆的评估。",
+      "category": "报告解读",
+      "importance": 62,
+      "why": "苹果从架构层面指出智能体长程记忆的短板，提出推理期持久感知路线，对AI智能体产品设计与评测方向有参考价值，但属立场论文而非实证突破。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "苹果机器学习团队12月发布立场论文，聚焦AI智能体在长周期运行中的记忆问题。论文将“对过去的感知”定义为智能体依据结构化、选择性的历史轨迹表示来调整行为的能力，并指出当前主流的上下文窗口和外部记忆检索只是部分近似，容易造成状态碎片化，拖累长程任务表现。作者评估了持续学习路线，认为其虽能将经验写入模型参数，但受灾难性遗忘和大规模在线训练成本限制，近期难以落地。论文因此主张在推理阶段融合外部记忆与内部表示，形成持久感知，而非仅靠被动检索，同时提出研究议程，强调长程行为与记忆评估仍是薄弱环节。论文未给出具体系统实现或量化结果，相关机制效果仍待验证。",
+          "text_note": ""
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把现在的AI智能体想象成一个每次上班都要重新翻档案柜的员工：柜子里资料很多，但他不记得昨天干了什么，只能临时去查，查得对不对、全不全全看运气。苹果这篇论文说的是，光有档案柜不够，得让员工脑子里始终有本账，知道之前做过什么、为什么这么做。对普通人来说，这意味着未来的AI助手在处理跨天、跨会话的复杂任务时，可能更少“失忆”和前后矛盾，比如长期跟进项目、记住你的偏好。但论文只是提出方向，没有拿出成品，短期内别期待手机里的助手立刻变聪明；它更像给行业提了个醒：评价AI不能只看单次回答，还要看它能不能长时间靠谱。",
+          "text_note": ""
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "AI Agents Need Persistent Awareness, Not Just External Memory",
+      "image": "./illustrations/report.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "苹果论文：AI智能体需持久记忆而非仅外部检索相关图片",
+      "selectedOn": "2026-12-14"
     },
     {
       "id": "a38d9f2a50d77f",
@@ -25254,13 +25389,13 @@
       "accessNote": "原始报告页面目前访问受限；此条作为历史档案保留，暂无可靠的替代公开入口。"
     }
   ],
-  "editionDate": "2026-12-13",
+  "editionDate": "2026-12-14",
   "dailyIds": [
     "319eda35164f60",
     "fc7346e1d133e0",
     "8b09c9326c1797",
     "e14a1ba1ef3fcc",
-    "9d5126d864ba81"
+    "0ccddec4cba823"
   ],
-  "editionUpdatedAt": "2026-12-13T00:53:15.579139+00:00"
+  "editionUpdatedAt": "2026-12-13T17:00:46.676122+00:00"
 }
