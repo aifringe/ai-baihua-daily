@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-13T17:00:46.676122+00:00",
-  "lastCheckedAt": "2026-12-13T17:00:46.676122+00:00",
+  "updatedAt": "2026-12-14T10:28:21.845101+00:00",
+  "lastCheckedAt": "2026-12-14T10:28:21.845101+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
@@ -9,8 +9,7 @@
     },
     {
       "source": "Google DeepMind",
-      "ok": true,
-      "candidates": 4
+      "ok": false
     },
     {
       "source": "Google AI",
@@ -65,12 +64,12 @@
     {
       "source": "TechCrunch AI",
       "ok": true,
-      "candidates": 5
+      "candidates": 6
     },
     {
       "source": "MIT Technology Review",
       "ok": true,
-      "candidates": 1
+      "candidates": 2
     },
     {
       "source": "The Verge AI",
@@ -117,15 +116,15 @@
       "source": "人民网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 0,
+      "count": 1,
       "readable": 0
     },
     {
       "source": "新华网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 4,
-      "readable": 3
+      "count": 3,
+      "readable": 2
     },
     {
       "source": "温州网",
@@ -150,6 +149,39 @@
     }
   ],
   "articles": [
+    {
+      "id": "147ee710fd9342",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+        }
+      ],
+      "publishedAt": "2026-12-13",
+      "source": "TechCrunch AI",
+      "title": "Anthropic调查：Claude用户最盼AI安全",
+      "summary": "Anthropic对49万Claude用户调查显示，32%受访者希望公司更安全地开发AI，27%希望降低使用门槛。调查覆盖180个国家，但样本存在自选择偏差，不代表公众。用户对AI经济影响看法分化：多数人自感受益，却认为对周围人负面。北美支持放缓AI，东亚更倾向加速。70%用户对AI持正面态度，与公众负面趋势相反。",
+      "category": "行业动态",
+      "importance": 65,
+      "why": "调查规模空前，揭示AI用户对安全与可及性的核心诉求，以及经济影响感知的职业分化，为AI公司策略和监管讨论提供参考。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "Anthropic公布一项针对490,074名Claude和Claude Code用户的调查，自称“最大规模定性研究”。当被问及希望公司改变什么时，32%受访者首选更安全地开发AI，27%希望改善AI可及性。调查覆盖180个国家，但公司承认样本仅来自其平台且需自愿参与，存在自选择偏差，不代表公众。地区差异明显：北美5.9%受访者希望放缓或暂停AI开发，高于希望加速的4.0%；东亚则相反，2.3%希望放缓，8.0%希望加速。经济影响方面，受访者普遍对自身受益积极，但超80%认为AI对周围人经济影响负面；媒体、设计、艺术从业者负面感受最强。70%受访者对AI持正面态度，较2025年的67%略升。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "这就像问一群已经买了某品牌手机的人：你们最希望厂家改进什么？答案最多的是“更安全”，其次是“更便宜好用”。但这些人本来就爱用这手机，不能代表所有路人。有意思的是，大家觉得自己用AI挺赚，却觉得邻居可能被AI抢饭碗——尤其搞创作和媒体的人最焦虑。北美用户更想踩刹车，东亚用户更想踩油门。对普通人来说，这意味着AI公司未来可能一边强调安全，一边想办法降低使用成本；而你的工作如果涉及创意或软件，可能需要早点想想怎么和AI配合，而不是被它替代。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Claude users’ biggest request is AI safety",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "Anthropic调查：Claude用户最盼AI安全相关图片",
+      "selectedOn": "2026-12-14"
+    },
     {
       "id": "fc7346e1d133e0",
       "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
@@ -25397,5 +25429,5 @@
     "e14a1ba1ef3fcc",
     "0ccddec4cba823"
   ],
-  "editionUpdatedAt": "2026-12-13T17:00:46.676122+00:00"
+  "editionUpdatedAt": "2026-12-14T10:28:21.845101+00:00"
 }
