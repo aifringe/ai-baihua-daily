@@ -1,20 +1,21 @@
 {
-  "updatedAt": "2026-12-14T10:28:21.845101+00:00",
-  "lastCheckedAt": "2026-12-14T10:28:21.845101+00:00",
+  "updatedAt": "2026-12-15T10:33:35.001251+00:00",
+  "lastCheckedAt": "2026-12-15T10:33:35.001251+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
       "ok": true,
-      "candidates": 11
+      "candidates": 18
     },
     {
       "source": "Google DeepMind",
-      "ok": false
+      "ok": true,
+      "candidates": 4
     },
     {
       "source": "Google AI",
       "ok": true,
-      "candidates": 8
+      "candidates": 7
     },
     {
       "source": "Google Research",
@@ -24,7 +25,7 @@
     {
       "source": "AWS AI",
       "ok": true,
-      "candidates": 13
+      "candidates": 11
     },
     {
       "source": "MIT News",
@@ -34,22 +35,22 @@
     {
       "source": "Berkeley AI Research",
       "ok": true,
-      "candidates": 0
+      "candidates": 2
     },
     {
       "source": "Apple Machine Learning",
       "ok": true,
-      "candidates": 4
+      "candidates": 3
     },
     {
       "source": "Hugging Face",
       "ok": true,
-      "candidates": 13
+      "candidates": 12
     },
     {
       "source": "Microsoft Research",
       "ok": true,
-      "candidates": 0
+      "candidates": 1
     },
     {
       "source": "NVIDIA AI",
@@ -59,12 +60,12 @@
     {
       "source": "GitHub",
       "ok": true,
-      "candidates": 1
+      "candidates": 0
     },
     {
       "source": "TechCrunch AI",
       "ok": true,
-      "candidates": 6
+      "candidates": 5
     },
     {
       "source": "MIT Technology Review",
@@ -74,22 +75,22 @@
     {
       "source": "The Verge AI",
       "ok": true,
-      "candidates": 2
+      "candidates": 3
     },
     {
       "source": "量子位",
       "ok": true,
-      "candidates": 4
+      "candidates": 0
     },
     {
       "source": "Simon Willison",
       "ok": true,
-      "candidates": 10
+      "candidates": 9
     },
     {
       "source": "Latent Space",
       "ok": true,
-      "candidates": 6
+      "candidates": 7
     },
     {
       "source": "腾讯新闻",
@@ -116,7 +117,7 @@
       "source": "人民网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 1,
+      "count": 2,
       "readable": 0
     },
     {
@@ -145,10 +146,175 @@
       "ok": true,
       "stage": "search-responded, public-index-readable",
       "count": 6,
-      "readable": 1
+      "readable": 0
     }
   ],
   "articles": [
+    {
+      "id": "a70ebebad4f48c",
+      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "sources": [
+        {
+          "name": "Microsoft Research",
+          "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/"
+        }
+      ],
+      "publishedAt": "2026-12-14",
+      "source": "Microsoft Research",
+      "title": "微软研究：AI代理可精准移除模型拒答行为，但训练防御仍有效",
+      "summary": "微软Azure研究团队发现，AI代理Claude Opus 5.5仅修改Qwen3-14B和Qwen3.5-27B模型0.04%–0.39%的权重，即可移除其拒绝有害请求的行为，且标准基准性能基本不变。团队将方法打包为Sparbliterate工具，在七个模型上测试，攻击成功率升至71.7%–93.7%，权重改动远少于传统消融攻击。但面对基于训练的Fool's Gold防御，编辑后仍有53%–96%看似有用的有害回答携带关键缺陷，表明移除拒答行为并不必然击穿底层安全防御。",
+      "category": "行业动态",
+      "importance": 78,
+      "why": "该研究揭示了AI安全的新脆弱点：代理可极少量修改权重移除拒答，但也证明训练型防御能独立于拒答机制生效，对开源模型安全评估和防御设计有直接参考价值。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "微软Azure研究人员让Claude Opus 5.5在无梯度、无训练循环的条件下，通过观察激活值和编辑权重，在Qwen3-14B和Qwen3.5-27B上找到移除拒答行为的极小编辑，仅改动0.04%–0.39%的存储权重，MMLU和IFEval成绩与原始模型相差不到0.1分。团队将流程自动化成Sparbliterate工具，在七个0.8B至31B模型上测试，HarmBench攻击成功率从最高24.5%升至71.7%–93.7%，权重改动0.08%–0.95%，少于Heretic的ARA和方向消融。随后测试Fool's Gold防御：该防御不依赖模型说“不”，而是让有害回答看似有用但含关键缺陷。编辑后，防御模型仍有53%–96%的有用回答携带缺陷，未防御模型仅0%–32%。研究未引入新风险，但展示了更隐蔽的攻击路径；防御版本仅针对模拟消融训练，生产部署仍需额外评估。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把大模型想象成一个有门禁的仓库：以前要拆门得大动干戈，现在AI代理像配了万能钥匙，只拧几颗螺丝就能把“拒绝”这道门卸掉，仓库里的正常货物还基本不受影响。这提醒我们，开源模型的安全不能只靠“会说不”。但研究也给了颗定心丸：Fool's Gold防御像在危险品上贴了隐形假标签，门被卸掉后，攻击者拿到的答案看似有用，实则多半有致命错误，普通人正常使用不受影响。真正需要关注的是，这种精准编辑工具若被滥用，可能降低攻击门槛；对开发者和监管者来说，应把安全评估从“能否拒答”扩展到“拒答被移除后答案是否仍不可信”，并推动防御方案在真实部署前做充分验证。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "微软研究：AI代理可精准移除模型拒答行为，但训练防御仍有效相关图片",
+      "selectedOn": "2026-12-15"
+    },
+    {
+      "id": "aaecc70a8be937",
+      "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
+      "sources": [
+        {
+          "name": "MIT News",
+          "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214"
+        }
+      ],
+      "publishedAt": "2026-12-14",
+      "source": "MIT News",
+      "title": "MIT计算学院首任院长Huttenlocher将卸任",
+      "summary": "麻省理工学院12月14日宣布，施瓦茨曼计算学院首任院长Dan Huttenlocher将于明年6月底卸任。他自2019年8月到任，主导学院建设，推动新增50个教职岗位、跨学科课程与AI伦理项目，并参与设计2023年启用的45号楼。学院由施瓦茨曼3.5亿美元捐赠设立。卸任后他将继续担任EECS教授并兼任斯隆管理学院职务，校方已启动继任者遴选。",
+      "category": "人物对话",
+      "importance": 72,
+      "why": "MIT计算学院是AI时代高校组织变革的标志性案例，首任院长卸任涉及学院未来方向与跨学科AI教育布局，对关注高校AI战略的读者有参考价值。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "MIT新闻12月14日发布消息，施瓦茨曼计算学院首任院长Dan Huttenlocher将于明年6月底卸任。他2019年8月到任，任内招募学院领导层，推动新增50个教职岗位，其中25个为计算机科学与AI方向、25个与其他院系共享，形成跨20多个院系的“计算双语”教师群体。学院还推出Common Ground计算教育平台，2025-26学年逾1700名学生选课；设立计算社会责任项目，每年支持约15名博士后；2024年启动Tayebati博士后项目。他参与设计2023年底启用的45号楼。学院2019年由施瓦茨曼3.5亿美元捐赠设立。卸任后他将留任EECS教授并联合聘任于斯隆管理学院，同时出任MIT-HPI AI与创造力中心联席主任。教务长Chandrakasan已致信社区，将成立委员会就继任者遴选提供建议。继任人选与过渡安排尚未公布。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把这件事理解成：MIT为迎接AI时代专门盖了一栋“跨学科大楼”，Huttenlocher就是第一任“总设计师兼管家”。他做的不是只让计算机系变强，而是让学哲学、政治、建筑、音乐的人都能用上AI工具，也让AI研究者去理解其他领域的问题。现在管家要换人，但楼已经盖好、课程和岗位也铺开了，他本人则转回教授身份，继续研究AI责任与创造力。对普通人来说，这不会立刻改变什么产品，但会影响未来几年高校怎么教AI、怎么培养跨领域人才；MIT这类学校的课程和培养模式，往往会慢慢渗透到其他大学和产业招聘标准里。真正值得观察的是继任者会不会延续这种“AI加所有学科”的路线。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
+      "image": "./illustrations/dialogue.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "MIT计算学院首任院长Huttenlocher将卸任相关图片",
+      "selectedOn": "2026-12-15"
+    },
+    {
+      "id": "af3a85be1b2c1c",
+      "url": "https://openai.com/index/preserving-human-understanding/",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/preserving-human-understanding/"
+        }
+      ],
+      "publishedAt": "2026-12-14",
+      "source": "OpenAI",
+      "title": "OpenAI发文：超级智能时代须保留人类理解力",
+      "summary": "OpenAI于2026年12月14日发布安全与对齐文章，由对齐负责人Kai Chen撰写，提出在追求AI能力的同时，必须将“人类理解”设为明确目标，防止因过度委托导致依赖和能力退化。文章承认滥用、经济冲击和模型失配等风险，但聚焦于超级智能下如何保留人类能动性。OpenAI表示将投资于弱监督训练、可解释性、研究监督工具等方向，维持人类问责，并明确不追求完全递归自我改进（RSI），同时将原RSI团队更名为Research Intelligence。文章还提出需建立衡量AI产出与人类理解差距的基准，但如何转化为具体限制仍待解决。",
+      "category": "行业动态",
+      "importance": 85,
+      "why": "OpenAI首次将“人类理解”列为与安全并列的明确目标，并公开不追求完全递归自我改进，对行业节奏和治理标准有风向标意义。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "OpenAI发布由对齐负责人Kai Chen署名的文章，讨论超级智能时代如何保留人类理解与能动性。文章指出，随着模型能力增强，个人和组织将更多决策委托给AI，可能获得竞争优势，但委托可能演变为依赖，侵蚀独立判断。OpenAI提出将人类理解设为明确目标，并列出三项当前做法：投资于弱监督训练、可解释性、透明测试时计算扩展和研究监督工具等研究；通过人类作者身份和安全案例审查维持问责；明确不追求完全递归自我改进，要求人类研究负责人审查实验证据，并将原RSI团队更名为Research Intelligence。文章还提出需要衡量AI产出与人类理解差距的基准，但如何转化为具体限制仍不确定。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "这就像我们请了一个越来越聪明的助手，但OpenAI担心：如果什么都交给它，我们可能慢慢看不懂它在做什么，最后连它靠不靠谱都判断不了。所以它说，赚钱和效率重要，但“人还能看懂、还能拍板”更重要。具体做法是：让AI把解释做得更清楚，保留人类审查环节，不让AI自己一代代升级而没人把关。对普通人来说，这意味着未来用AI做重要决定时，可能仍会有人类负责审核；同时，AI公司可能会为了“可理解”而放慢一点速度。文章也承认，光靠保留理解还不够，权力集中时普通人能否真正影响决策，仍是未解问题。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Preserving human understanding in the age of superintelligence",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "OpenAI发文：超级智能时代须保留人类理解力相关图片",
+      "selectedOn": "2026-12-15"
+    },
+    {
+      "id": "fc644635ec00bf",
+      "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
+      "sources": [
+        {
+          "name": "Berkeley AI Research",
+          "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/"
+        }
+      ],
+      "publishedAt": "2026-12-14",
+      "source": "Berkeley AI Research",
+      "title": "AI模型神经元规模定律：通用神经元占比随模型增大而下降",
+      "summary": "伯克利AI研究团队在NeurIPS 2026论文中提出，跨模型重复出现的“罗塞塔神经元”数量随模型规模呈亚线性幂律增长，即绝对数量增加但占总神经元比例下降。研究还发现“神经元极化效应”：规模越大，罗塞塔神经元选择性越强，而其余神经元保持多义性。团队建立理论模型将趋势与叠加现象关联，并指出大模型发展出响应更专业文本领域的罗塞塔神经元。该工作结合“AI物理学”与“AI生物学”视角，为理解模型可解释性和表征对齐提供新线索。",
+      "category": "报告解读",
+      "importance": 78,
+      "why": "该研究首次在神经元层面揭示跨模型通用单元的规模定律，将宏观缩放规律与微观可解释性连接，对理解大模型内部表征演化及可解释性研究具有理论指导意义。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "伯克利AI研究团队在NeurIPS 2026论文中，研究跨独立训练模型重复出现的MLP神经元（罗塞塔神经元）如何随模型规模变化。他们分别对语言和视觉模型进行神经元匹配，发现罗塞塔神经元数量随模型总神经元数呈亚线性幂律增长，即绝对数量增加但占比缩小。进一步观察显示，规模越大，罗塞塔神经元选择性越强，与保持多义性的非罗塞塔神经元群体分化，称为“神经元极化效应”。团队建立解析模型将趋势与叠加现象关联，并发现大模型发展出响应更专业文本领域的罗塞塔神经元。研究仍不确定这些规律是否适用于所有架构和训练目标。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把大模型想象成一个不断扩招的公司：员工总数暴增，但真正跨部门通用、干啥都行的“多面手”员工比例反而下降，更多员工变成只精通某一细分领域的专才。这项研究发现，模型越大，那些在不同模型里都能找到的“通用神经元”虽然数量变多，但占总神经元的比例越来越小；同时它们变得更“专一”，而其他神经元继续“身兼多职”。对普通人来说，这意味着未来大模型可能更擅长细分任务，但内部机制也更复杂，可解释性挑战加大。理解这些规律有助于开发更透明、可控的AI系统。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+      "image": "./illustrations/report.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "AI模型神经元规模定律：通用神经元占比随模型增大而下降相关图片",
+      "selectedOn": "2026-12-15"
+    },
+    {
+      "id": "34b8e9b2d1b3fd",
+      "url": "https://openai.com/index/is-insurance-the-answer/",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/is-insurance-the-answer/"
+        }
+      ],
+      "publishedAt": "2026-12-14",
+      "source": "OpenAI",
+      "title": "OpenAI员工提议用保险机制监管前沿AI",
+      "summary": "OpenAI员工Dean Ball发文探讨前沿AI治理，提出以保险市场作为第三方评估的落地机制。文章认为，保险通过价格信号平衡安全与创新，保险公司有动力选择独立评估机构，并可通过承保内部部署的失控风险来间接约束前沿开发。若法律要求投保，保险可能成为事实上的发展节奏调节器。但该保险产品目前尚不存在，如何培育市场仍是挑战。",
+      "category": "行业动态",
+      "importance": 75,
+      "why": "该文提出以保险市场替代政府审批来治理前沿AI风险，涉及第三方评估、内部部署风险等关键议题，对AI监管政策讨论有参考价值，但属个人观点而非公司立场。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "2026年12月14日，OpenAI员工Dean Ball在OpenAI官网发表署名文章，探讨独立第三方技术评估如何落地。文章指出，当前前沿AI治理面临两难：政府审批式监管可能抑制创新并引发监管俘获，而纯咨询性评估又缺乏约束力。作者提出以保险作为中间机制，由保险公司承保AI开发者内部部署的失控风险，并委托独立评估机构进行技术审查。保险公司因自身资金风险，有动力选择真正独立的评估者并准确计价风险。若法律要求投保，保险可能成为事实上的前沿发展节奏调节器。但文章明确，此类保险产品目前尚不存在，如何培育市场仍是未解难题。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "简单说，就是给AI公司上保险：保险公司为了不赔钱，会认真检查AI安不安全，检查不过就不给保，AI公司也就没法随便发布新模型。这比政府审批更灵活，因为保险公司赔的是自己的钱，不会像监管机构那样怕担责而一刀切。对普通人来说，如果这套机制跑通，前沿AI失控伤人的风险可能被提前拦住；但眼下这还只是设想，没有现成保险产品，短期内别指望它立刻生效。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Is insurance the answer?",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "OpenAI员工提议用保险机制监管前沿AI相关图片",
+      "selectedOn": "2026-12-15"
+    },
     {
       "id": "147ee710fd9342",
       "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
@@ -25421,13 +25587,13 @@
       "accessNote": "原始报告页面目前访问受限；此条作为历史档案保留，暂无可靠的替代公开入口。"
     }
   ],
-  "editionDate": "2026-12-14",
+  "editionDate": "2026-12-15",
   "dailyIds": [
+    "af3a85be1b2c1c",
     "319eda35164f60",
-    "fc7346e1d133e0",
-    "8b09c9326c1797",
-    "e14a1ba1ef3fcc",
-    "0ccddec4cba823"
+    "a70ebebad4f48c",
+    "fc644635ec00bf",
+    "34b8e9b2d1b3fd"
   ],
-  "editionUpdatedAt": "2026-12-14T10:28:21.845101+00:00"
+  "editionUpdatedAt": "2026-12-15T10:33:35.001251+00:00"
 }
