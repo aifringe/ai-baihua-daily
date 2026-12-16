@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-15T10:33:35.001251+00:00",
-  "lastCheckedAt": "2026-12-15T10:33:35.001251+00:00",
+  "updatedAt": "2026-12-16T06:20:08.561587+00:00",
+  "lastCheckedAt": "2026-12-16T06:20:08.561587+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
@@ -10,12 +10,12 @@
     {
       "source": "Google DeepMind",
       "ok": true,
-      "candidates": 4
+      "candidates": 6
     },
     {
       "source": "Google AI",
       "ok": true,
-      "candidates": 7
+      "candidates": 9
     },
     {
       "source": "Google Research",
@@ -45,7 +45,7 @@
     {
       "source": "Hugging Face",
       "ok": true,
-      "candidates": 12
+      "candidates": 14
     },
     {
       "source": "Microsoft Research",
@@ -60,12 +60,12 @@
     {
       "source": "GitHub",
       "ok": true,
-      "candidates": 0
+      "candidates": 1
     },
     {
       "source": "TechCrunch AI",
       "ok": true,
-      "candidates": 5
+      "candidates": 3
     },
     {
       "source": "MIT Technology Review",
@@ -75,12 +75,12 @@
     {
       "source": "The Verge AI",
       "ok": true,
-      "candidates": 3
+      "candidates": 4
     },
     {
       "source": "量子位",
       "ok": true,
-      "candidates": 0
+      "candidates": 1
     },
     {
       "source": "Simon Willison",
@@ -117,15 +117,15 @@
       "source": "人民网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 2,
-      "readable": 0
+      "count": 6,
+      "readable": 5
     },
     {
       "source": "新华网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 3,
-      "readable": 2
+      "count": 6,
+      "readable": 5
     },
     {
       "source": "温州网",
@@ -150,6 +150,175 @@
     }
   ],
   "articles": [
+    {
+      "id": "ff4dc0dbc26a26",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content="
+        },
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+        }
+      ],
+      "publishedAt": "2026-12-15",
+      "source": "Google DeepMind / Google AI",
+      "title": "Gemini 4 科研案例：量子证明、酶设计与模拟加速",
+      "summary": "Google DeepMind 与 Google AI 同日发布 Gemini 4 在 Google Antigravity 平台上的科研案例。斯坦福物理学家 Patrick Hayden 借助 Gemini 完成三维被动量子存储的数学证明，并在 Lean 4 中形式化验证，但该结果仍为预印本、未经同行评审。在蛋白质结构预测中，Gemini 代理将 15 个 CASP17 靶点的 AlphaFold 3 平均 TM-score 从 0.66 提升至 0.84；在酶工程中设计并实验测试逾 800 个酶；还加速了 9 个高被引开源模拟引擎，63 个补丁已合并。免费试点已接纳逾 1 万名研究人员。",
+      "category": "产品动态",
+      "importance": 78,
+      "why": "这是 Gemini 4 发布后首次集中展示科研落地案例，覆盖量子物理、蛋白质预测、酶工程和开源科学软件，且强调形式化验证与湿实验验证，对评估 AI 代理在科研中的实际价值有参考意义。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "Google DeepMind 与 Google AI 于 2026 年 12 月 15 日发布 Gemini 4 在 Google Antigravity 平台上的科研案例。量子物理方面，斯坦福物理学家、Google DeepMind 访问研究员 Patrick Hayden 与 Gemini 合作，证明存在一类能同时抵抗热噪声和微小缺陷的三维局域量子模型，并在 Lean 4 中完成形式化验证；该结果以预印本形式发布，尚未经同行评审。蛋白质预测方面，Gemini 代理在 CASP17 的 15 个已公布实验结构的靶点上，将 AlphaFold 3 的平均 TM-score 从 0.66 提升至 0.84，接近实验精度（TM-score≥0.90）的靶点由 5 个增至 10 个。酶工程方面，团队设计并实验测试逾 800 个酶，涉及酯酶、DEHP 降解酶和细菌 Rubisco，其中约三分之一 Rubisco 设计转化二氧化碳快于天然酶，但植物 Rubisco 的作物增产突破仍需更多研究。开源模拟软件方面，Gemini 加速了 10 个最高被引引擎中的 9 个，63 个补丁已合并，代表性工作流平均耗时最多减少 54%。免费试点已收到约 5 万份申请，逾 1 万名学术及非营利机构研究人员获准使用。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把 Gemini 4 和 Antigravity 想成给科学家配了一个不知疲倦的科研助手：它不直接替人下结论，而是帮忙写代码、跑模拟、查数据、整理证明，最后再由科学家用数学证明或实验室实验来验收。对普通人来说，最直接的影响是科研工具变快了——原本要跑两周的化学模拟可能一周就能完成，实验室能试更多方案，新药、新材料和作物改良的探索周期有望缩短。酶工程案例里，AI 设计的酶在实验室里真的被做出来并测了活性，说明这不只是纸面演示。不过也要冷静看：量子存储的证明还是预印本，Rubisco 的成果只停留在细菌版本，离提高粮食产量还很远；免费名额也有限，目前主要面向学术和非营利机构。整体上，这是科研效率工具的一次集中展示，而不是立刻改变日常生活的突破。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "How Gemini 4 is helping scientists accelerate their research",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "Gemini 4 科研案例：量子证明、酶设计与模拟加速相关图片",
+      "selectedOn": "2026-12-16"
+    },
+    {
+      "id": "472a13cd5b8ace",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "sources": [
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+        }
+      ],
+      "publishedAt": "2026-12-15",
+      "source": "Google AI",
+      "title": "谷歌Flow升级AI代理：单线程生成60秒多镜头视频",
+      "summary": "谷歌于2026年12月15日宣布，Google Flow中的AI代理完成重新设计，现可在单一聊天线程内规划、生成、配乐并编辑最长60秒的多镜头视频。该代理支持标准与深度思考模式，能根据自然语言描述生成镜头列表、视觉素材、旁白，并利用Lyria同步背景音乐，还可对成品进行局部修改而无需重做整个项目。早期访问面向符合条件的Google AI Ultra订阅用户（桌面网页端，18岁以上），计划2027年初更广泛推出。",
+      "category": "产品动态",
+      "importance": 75,
+      "why": "谷歌将AI视频创作从单镜头生成推进到多镜头、多步骤的完整工作流，降低了视频制作门槛，可能改变内容创作工具竞争格局，对创作者和营销人员影响直接。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "谷歌宣布对Google Flow中的AI代理进行重新设计，使其能够在单个聊天线程中处理更长的多步骤视频制作任务。用户用自然语言描述创意后，代理可帮助规划镜头列表、生成视觉素材、添加旁白、同步背景音乐，并制作动态图形，最终输出最长60秒的多镜头视频。代理提供标准与深度思考两种模式，支持上传参考图和品牌标识，并可调用网络搜索和谷歌地图获取现实背景信息。用户还能对成品中的标题文字、单个镜头或旁白时间进行局部调整，无需从头重做。该功能以早期访问形式向符合条件的Google AI Ultra订阅用户开放，仅限桌面网页端且年满18岁，用户可在设置中切回经典版Flow。谷歌表示计划在2027年初更广泛推出，但具体时间与范围尚未确定。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "以前用AI做视频，更像请了个只会画单张图的画师，你得自己拼镜头、配音乐、调时间。现在谷歌Flow里的AI代理更像一个能陪你从头到尾干完活的制片助理：你说个想法，它帮你列分镜、找素材、写旁白、配乐，甚至把品牌logo准确地放进画面。最实用的是，做完之后想改个标题或换个镜头，不用整个重来，就像改文档里的一个词那么方便。对普通人来说，这意味着做产品宣传片、短视频广告的门槛又低了一截，不会剪辑的人也可能独立完成一支像样的60秒视频。不过目前只有付费的Ultra订阅用户能在电脑上尝鲜，普通用户还得再等等。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "A more helpful creative agent in Google Flow",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "谷歌Flow升级AI代理：单线程生成60秒多镜头视频相关图片",
+      "selectedOn": "2026-12-16"
+    },
+    {
+      "id": "fcf3e63993eb9c",
+      "url": "https://www.qbitai.com/2026/12/517293.html",
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2026/12/517293.html"
+        }
+      ],
+      "publishedAt": "2026-12-15",
+      "source": "量子位",
+      "title": "六校联合发布Param3DBench评测基准",
+      "summary": "北京大学、清华大学、同济大学、新南威尔士大学、厦门大学和中科院自动化所联合推出Param3DBench，这是首个面向编程智能体的参数化三维资产生成评测基准与榜单。该基准包含200项任务，要求智能体根据参考图编写Blender生成器，交付可重建且可编辑的三维资产。评测从参考一致性和参数可控性两大维度出发，结合视觉语言模型与人工评审，对模型与执行框架的组合进行排名，旨在推动AI三维生成从静态相似迈向程序可编辑。",
+      "category": "行业动态",
+      "importance": 78,
+      "why": "该基准首次系统评测编程智能体生成可编辑三维资产的能力，填补了现有评测只关注静态外观的空白，对游戏、设计、仿真等领域的AI三维内容生产具有指导意义。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "近日，北京大学、清华大学、同济大学、新南威尔士大学、厦门大学和中科院自动化所联合发布Param3DBench，这是首个面向编程智能体的参数化三维资产生成评测基准与榜单。该基准包含200项三维资产生成任务，每项任务提供参考图和制作规范，要求参评系统编写可在Blender中运行的建模程序，并交付可通过该程序重建的三维模型。评测围绕参考一致性与参数可控性展开，设置四项独立评测，并通过Rubric将部件、数量、位置与外观要求转化为可逐项核验的条件。评测时，视觉语言模型对比参考图与生成模型多角度截图，从整体结构、颜色、材质、穿模和比例五方面评分；同时引入人工评审，通过多角度图片和旋转视频判断整体真实感。每项任务设置5项参数修改，检验改动后相关部件能否联动调整。榜单按“模型×执行框架”分别排名，并保留建模程序与参数设置以便复现。目前尚不确定该基准的长期维护机制及是否开放第三方提交。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "简单说，以前AI生成3D模型，就像拍了一张好看的照片，但照片里的货架不能真的加一层，罐子也不会跟着动。Param3DBench要考的是：AI能不能交出一套“活的”建模程序，改个数字，整个模型就跟着合理变化。这对普通人意味着，未来游戏、装修设计、虚拟仿真里的3D内容可能不再是一次性死模型，而是能按需调整、反复编辑的资产。比如你想把房间层高改一下，家具会自动重新摆放，而不是悬在半空。这个榜单就像给AI三维建模能力设了一套“驾照考试”，既看像不像，更看改得对不对。对行业来说，它提供了可追溯的评分标准，帮助开发者定位问题；对普通用户，则意味着更省事、更可靠的三维内容生成工具正在路上。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "六校联合发布Param3DBench评测基准相关图片",
+      "selectedOn": "2026-12-16"
+    },
+    {
+      "id": "cd87ee94e4fbf9",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming/"
+        }
+      ],
+      "publishedAt": "2026-12-15",
+      "source": "OpenAI",
+      "title": "OpenAI披露AI动态漏洞利用技术，NGINX漏洞可稳定利用",
+      "summary": "OpenAI于2026年12月15日发布研究，披露一种名为“动态怪异机器编程”的AI漏洞利用技术。该技术让推理模型在漏洞利用过程中实时分析目标堆内存状态并动态调整攻击载荷。在针对NGINX HTTP/2漏洞（CVE-2026-123007）的测试中，GPT-6 Cyber在传统利用脚本全部失败的条件下，每次试验均实现代码执行。OpenAI建议防御方将AI辅助测试纳入漏洞评估，并重新评估CVSS评分。F5已发布修复版本1.31.9和1.30.7。",
+      "category": "行业动态",
+      "importance": 88,
+      "why": "该研究首次展示AI模型在漏洞利用运行时动态决策，可能改变漏洞可利用性评估标准，对安全防御和补丁优先级产生深远影响。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "OpenAI研究团队披露了一种名为“动态怪异机器编程”的新技术，利用推理模型在漏洞利用过程中实时读取目标堆内存，并根据反馈动态调整攻击路径。在针对NGINX HTTP/2漏洞（CVE-2026-123007）的测试中，传统硬编码利用脚本在Rocky Linux高负载服务器上全部失败，而基于GPT-6 Cyber的智能体利用在相同条件下每次均成功实现代码执行，且无需预先知道操作系统版本。该漏洞由日本安全公司Ikotas Labs发现，F5已发布NGINX开源版1.31.9和1.30.7修复。OpenAI建议防御方将AI辅助测试纳入漏洞评估，并重新评估CVSS评分。目前该技术细节及更广泛影响仍在评估中。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "过去写漏洞利用代码像提前写好一套固定剧本，遇到不同服务器环境就可能演砸。现在AI能像现场即兴演员，边观察目标内存边调整动作，让原本认为“太难利用”的漏洞变得稳定可攻。这意味着一些被低估的漏洞可能比想象中更危险，防御方需要更快打补丁。对普通人来说，你使用的网络服务如果存在此类漏洞，被攻击的风险可能上升，及时更新软件更重要。OpenAI也强调，他们正帮助开源维护者提前修复，并研究用内存安全语言重写旧代码，从根源减少这类问题。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Dynamic Weird Machine Programming",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "OpenAI披露AI动态漏洞利用技术，NGINX漏洞可稳定利用相关图片",
+      "selectedOn": "2026-12-16"
+    },
+    {
+      "id": "694d603f1aae50",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+      "sources": [
+        {
+          "name": "AWS AI",
+          "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/"
+        }
+      ],
+      "publishedAt": "2026-12-14",
+      "source": "AWS AI",
+      "title": "AWS发布AI成本治理与智能体管控新工具",
+      "summary": "在re:Invent 2026大会上，AWS围绕AI成本失控与智能体治理难题，推出Amazon Bedrock Gateway、智能路由、AgentCore成本可观测性、AWS Agent Registry等系列工具。这些工具旨在帮助企业统一管控AI推理支出，实现从单个智能体到整个智能体舰队的成本可见性与安全策略执行。目前多项功能处于预览阶段，早期数据显示智能路由可降低40%-50%推理成本。",
+      "category": "产品动态",
+      "importance": 85,
+      "why": "AWS集中发布成本治理与智能体管控工具，直击企业AI落地中预算超支和安全失控两大痛点，可能推动智能体从试点走向规模化生产，对行业有示范意义。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "AWS在re:Invent 2026上发布多项针对AI成本与智能体治理的新功能。Amazon Bedrock Gateway（受限预览）提供统一请求治理，支持按用户或应用设置美元预算，超支即拦截；智能路由（受限预览）根据任务复杂度自动选择模型，早期结果显示推理成本降低40%-50%，Monday.com内部测试成本降低57%。AgentCore可观测性（预览）可估算每次会话和智能体的美元成本，并支持CloudWatch告警。AWS Agent Registry（预览）提供跨账户的智能体舰队成本视图，并集成IAM for agents（预览）显示智能体身份。治理方面，AgentCore策略支持第三方护栏，Strands Box提供微VM隔离，Bedrock Guardrails新增有状态护栏（受限预览）。此外，Amazon Ergo开放权重模型正式可用，Strands Stash开源工作区可减少重复token消耗。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把这次发布理解成给AI智能体装上了“电表”和“总闸”。以前企业用AI就像家里电器随便开，月底账单吓一跳，还不知道哪台最耗电。现在Bedrock Gateway能按人按部门设预算，超了自动断电；智能路由像智能电表，简单任务用便宜模型，复杂任务才用贵的，省下四到五成电费。AgentCore可观测性让你看清每个智能体每次会话花了多少钱，Agent Registry则像物业总表，一眼看到全公司哪些智能体在烧钱、谁负责的。安全方面，Strands Box把每个智能体关进独立小房间，防止它乱动文件或乱调工具；有状态护栏能识别跨多轮对话的隐蔽攻击。对普通人来说，未来企业部署AI助手会更放心，成本可控、行为可管，智能体真正干活而不是只聊天的那天可能更近了。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "AWS发布AI成本治理与智能体管控新工具相关图片",
+      "selectedOn": "2026-12-16"
+    },
     {
       "id": "a70ebebad4f48c",
       "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
@@ -25587,13 +25756,13 @@
       "accessNote": "原始报告页面目前访问受限；此条作为历史档案保留，暂无可靠的替代公开入口。"
     }
   ],
-  "editionDate": "2026-12-15",
+  "editionDate": "2026-12-16",
   "dailyIds": [
+    "cd87ee94e4fbf9",
+    "694d603f1aae50",
     "af3a85be1b2c1c",
     "319eda35164f60",
-    "a70ebebad4f48c",
-    "fc644635ec00bf",
-    "34b8e9b2d1b3fd"
+    "ff4dc0dbc26a26"
   ],
-  "editionUpdatedAt": "2026-12-15T10:33:35.001251+00:00"
+  "editionUpdatedAt": "2026-12-16T06:20:08.561587+00:00"
 }
