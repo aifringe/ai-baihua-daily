@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-16T19:17:25.463423+00:00",
-  "lastCheckedAt": "2026-12-17T09:35:48.412633+00:00",
+  "updatedAt": "2026-12-17T18:14:13.815364+00:00",
+  "lastCheckedAt": "2026-12-17T18:14:13.815364+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
       "ok": true,
-      "candidates": 17
+      "candidates": 15
     },
     {
       "source": "Google DeepMind",
       "ok": true,
-      "candidates": 8
+      "candidates": 6
     },
     {
       "source": "Google AI",
@@ -25,7 +25,7 @@
     {
       "source": "AWS AI",
       "ok": true,
-      "candidates": 12
+      "candidates": 10
     },
     {
       "source": "MIT News",
@@ -40,12 +40,12 @@
     {
       "source": "Apple Machine Learning",
       "ok": true,
-      "candidates": 2
+      "candidates": 0
     },
     {
       "source": "Hugging Face",
       "ok": true,
-      "candidates": 14
+      "candidates": 12
     },
     {
       "source": "Microsoft Research",
@@ -65,12 +65,12 @@
     {
       "source": "TechCrunch AI",
       "ok": true,
-      "candidates": 5
+      "candidates": 8
     },
     {
       "source": "MIT Technology Review",
       "ok": true,
-      "candidates": 1
+      "candidates": 2
     },
     {
       "source": "The Verge AI",
@@ -79,13 +79,13 @@
     },
     {
       "source": "量子位",
-      "ok": true,
-      "candidates": 1
+      "ok": false,
+      "reason": "access-policy"
     },
     {
       "source": "Simon Willison",
       "ok": true,
-      "candidates": 9
+      "candidates": 8
     },
     {
       "source": "Latent Space",
@@ -117,7 +117,7 @@
       "source": "人民网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 0,
+      "count": 1,
       "readable": 0
     },
     {
@@ -151,6 +151,138 @@
   ],
   "articles": [
     {
+      "id": "33fc79bcfaded0",
+      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+      "sources": [
+        {
+          "name": "Latent Space",
+          "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/"
+        }
+      ],
+      "publishedAt": "2026-12-17",
+      "source": "Latent Space",
+      "title": "谷歌发布Gemini Titanium网络安全模型",
+      "summary": "谷歌联合Wiz推出Gemini Titanium，专攻漏洞发现、可利用性评估、渗透测试、补丁生成、逆向工程、安全运营与AI红队。官方称Chrome团队用其发现Chromium中140个此前未知漏洞，ExploitBench PLUS得分63.5%，CWE-Bench v2补丁通过率77.1%。该模型未列入Gemini 4系列，仅向经审核的关键基础设施运营商、盟国政府及安全测试机构开放，API定价为每百万输入token 6美元、输出30美元。",
+      "category": "产品动态",
+      "importance": 88,
+      "why": "这是首个明确面向攻防全链条训练的专用安全模型，且已产出上百个零日漏洞，可能改变漏洞发现与修复的节奏，也引发能力扩散与披露协调的担忧。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "谷歌与去年以320亿美元收购的云安全公司Wiz合作，发布Gemini Titanium网络安全模型。谷歌称其是首个专门针对恶意软件分析、安全事件调查和AI系统防御测试训练的Gemini模型，但刻意不归入Gemini 4系列。官方评估覆盖七个方向：Chrome团队借助CodeMender与Titanium在Chromium中发现140个此前未知漏洞；在ExploitBench PLUS上，52个已知Chrome JavaScript引擎漏洞中有33个可导致代码执行，比例63.5%，高于Gemini 4 Neon的7.7%；WebExploitBench v1.2平均发现65.9%漏洞；CWE-Bench v2补丁pass@1为77.1%；SRE-Bench逆向工程99.2%；真实客户告警准确率85.2%；内部AI红队测试中65.3%的尝试成功诱导其他AI系统执行隐藏指令。谷歌称五家研究机构在48小时内报告了100多个零日漏洞，协调披露仍在进行。访问通过新设的Fairwind Beacon层级，仅限经审核的关键基础设施运营商、盟国政府和授权安全测试机构，API定价为每百万输入token 6美元、输出30美元。上述数字均为谷歌自报，独立验证有限，且漏洞披露细节尚未公开。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把Titanium理解成一位不知疲倦的安全审计员：它先翻代码找漏洞，再判断这个漏洞能不能被真正利用，接着模拟攻击者去试，最后给出修补方案。谷歌说它一次就帮Chrome找出140个此前没人发现的漏洞，相当于在自家地基里挖出一批暗裂缝。对普通人来说，短期最直接的影响是浏览器和常用软件可能更快收到安全补丁；但另一面是，这种能力如果只掌握在少数机构手里，漏洞发现速度会远超修复和披露速度，攻击者也可能借类似工具加速。谷歌目前把门关得很紧，只给政府和关键基础设施等审核过的对象使用，说明它自己也清楚这把工具的双刃性。真正值得关注的是后续补丁是否及时落地，以及那100多个零日漏洞如何协调公开。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "谷歌发布Gemini Titanium网络安全模型相关图片",
+      "selectedOn": "2026-12-18"
+    },
+    {
+      "id": "aa3ea7c82288f4",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
+        }
+      ],
+      "publishedAt": "2026-12-17",
+      "source": "TechCrunch AI",
+      "title": "美参议院要求英伟达董事会公开作证",
+      "summary": "美国参议院银行委员会要求英伟达董事长及国家安全委员会成员明年1月就AI芯片走私指控公开作证，否则将发传票。委员会还传唤总法律顾问和商务部官员。此前有证据显示英伟达客户将芯片转运至中国，CEO黄仁勋与涉事公司Megaspeed的关系引发质疑。英伟达董事会曾接受黄仁勋辞职，一周后又在特朗普政府官员保证下让其复职，但官员是否调查其角色尚不清楚。",
+      "category": "行业动态",
+      "importance": 85,
+      "why": "芯片走私调查升级至国会公开听证，涉及英伟达最高层，可能影响美国出口管制政策与公司治理，对AI芯片供应链和地缘科技竞争有重要影响。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "美国参议院银行委员会主席蒂姆·斯科特与民主党首席成员伊丽莎白·沃伦致信英伟达律师，要求董事长哈维·琼斯及国家安全委员会三名成员明年1月公开作证，若拒绝将发传票强制出席。委员会还传唤总法律顾问蒂姆·泰特和商务部副部长杰弗里·凯斯勒。此前有证据表明英伟达客户将原本运往合法市场的先进AI芯片转运至中国，而CEO黄仁勋与涉事公司Megaspeed的关系使英伟达难以撇清出口违规指控。董事会曾接受黄仁勋辞职，一周后又在特朗普政府官员保证其非国家安全风险后让其复职，但官员是否调查其角色尚不明确。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "简单说，美国国会怀疑英伟达的高端AI芯片被偷偷卖到了中国，现在要公司最高层公开说清楚。这就像小区里有人违规把危险品转卖，物业要业主委员会当面解释。对普通人来说，这事可能影响未来AI芯片的供应和价格，也可能让美国对华技术限制更严。如果调查坐实，英伟达可能面临更严监管甚至处罚，全球AI算力市场也会跟着波动。目前还只是听证要求，最终结论未定，但信号很明确：芯片走私问题已被摆上台面。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "美参议院要求英伟达董事会公开作证相关图片",
+      "selectedOn": "2026-12-18"
+    },
+    {
+      "id": "ff3e0b3353e997",
+      "url": "https://openai.com/index/global-post-election-report/",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/global-post-election-report/"
+        }
+      ],
+      "publishedAt": "2026-12-17",
+      "source": "OpenAI",
+      "title": "OpenAI发布2026全球选举报告：AI助选与防滥用",
+      "summary": "OpenAI于12月17日发布2026全球选举报告，总结其支持选民、打击滥用和赋能防御者的工作。报告显示，ChatGPT搜索提升了选举信息准确性，并与Democracy Works、美联社合作提供投票流程和实时计票信息，选举周前美国政治对话达5900万次。同时，OpenAI对敏感选举图像进行“卡通化”处理超100万张，并禁止政治广告。报告强调选举安全需多方共担，但未披露具体干预案例或效果评估数据。",
+      "category": "行业动态",
+      "importance": 75,
+      "why": "报告揭示了AI平台在选举中的双重角色：既作为信息工具提升选民参与，又需防范深度伪造和误导。其图像卡通化、实时计票合作等举措为行业提供了治理参考，但效果与争议仍需观察。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "OpenAI在12月17日发布的全球选举报告中，概述了2026年选举周期内支持选民、打击滥用和赋能防御者的三大目标。具体措施包括：自2024年底引入ChatGPT搜索后，选举信息准确性提升；与美国非营利组织Democracy Works合作，在选举前后回答超2000万次选民注册与流程问题；首次与美联社合作，在选举日提供实时计票信息，回答近1500万次相关问题。选举周前一周，美国境内政治对话达5900万次，全球达6.46亿次，均包含防偏见护栏。此外，OpenAI对敏感选举图像实施“卡通化”处理，选举前后一周超100万张，累计近300万张；并禁止政治广告。报告未披露具体干预案例或效果评估数据。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "简单说，OpenAI在选举期间做了三件事：一是让ChatGPT更靠谱地告诉你去哪投票、怎么注册，甚至实时报票数；二是给AI生成的选举敏感图片“打码”——不是模糊，而是变成卡通画，防止假照片骗人；三是禁止在平台上投政治广告。对普通人来说，这意味着你问AI选举问题时，答案更可能来自权威渠道，且AI不会推荐你投谁。但要注意，这些措施能否真正阻止恶意使用AI干扰选举，报告没给硬数据，效果还得看后续。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Global post-election report",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "OpenAI发布2026全球选举报告：AI助选与防滥用相关图片",
+      "selectedOn": "2026-12-18"
+    },
+    {
+      "id": "c0666d556e3279",
+      "url": "https://openai.com/business/customer-stories/perfectted/",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/perfectted/"
+        }
+      ],
+      "publishedAt": "2026-12-17",
+      "source": "OpenAI",
+      "title": "PerfectTed借OpenAI提效，备战美国扩张",
+      "summary": "抹茶品牌PerfectTed与OpenAI合作，将ChatGPT、Codex和API用于活动筹备、营销创意、产品设计和物流自动化。2026年团队产生超8.4万次ChatGPT交互，自动化每年为活动团队节省约600小时，营销活动周期从数月缩短至数周。公司约90人，预计2026年底ARR达1亿美元，并计划2027年1月进军美国超市和咖啡馆渠道。",
+      "category": "行业动态",
+      "importance": 62,
+      "why": "该案例展示了中小企业如何将生成式AI嵌入日常运营，从个人工具升级为组织能力，对评估AI落地路径和ROI有参考价值。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "OpenAI于2026年12月17日发布案例，介绍抹茶品牌PerfectTed的AI应用。联合创始人Marisa Poster用ChatGPT语音描述舞台设计并生成打印文件；营销团队用ChatGPT制作拍摄方案，单次可含多达100张视觉参考图，将活动策划执行周期从数月压缩至数周；采购经理把手绘草图转为供应商技术图纸。活动团队通过API构建表单与智能体，自动收集信息并推荐活动、产品和数量，再用Codex对接仓储物流系统，累计节省约600小时。2026年ChatGPT交互超8.4万次，1月至11月用量翻倍以上。公司约90人，预计2026年底ARR达1亿美元，2027年1月启动美国超市和咖啡馆渠道。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "PerfectTed把AI当成“随身参谋+自动化流水线”：以前办活动、做营销要层层传话、反复填表，现在先用AI把想法变成图片和方案，再让程序自动对接仓库和物流，省下大量重复劳动。对普通人来说，这意味着小团队也能用得起过去只有大公司才有的策划和设计能力，新品上市、活动落地会更快。但AI只是辅助，最终拍板、审核和创意判断仍由人负责；案例中的节省工时和增长目标来自企业自述，实际效果还需持续观察。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "PerfectTed is making AI everyone’s advantage",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "PerfectTed借OpenAI提效，备战美国扩张相关图片",
+      "selectedOn": "2026-12-18"
+    },
+    {
       "id": "7cbe778296143b",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
       "sources": [
@@ -182,6 +314,39 @@
       "imageKind": "编辑示意图",
       "imageAlt": "四州起诉OpenAI等AI巨头，要求叫停高危模型开发相关图片",
       "selectedOn": "2026-12-17"
+    },
+    {
+      "id": "336b588f0243d1",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
+      "sources": [
+        {
+          "name": "AWS AI",
+          "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/"
+        }
+      ],
+      "publishedAt": "2026-12-16",
+      "source": "AWS AI",
+      "title": "AWS Quick集成Listen Labs，用AI代理自动化用户调研",
+      "summary": "AWS发布技术博客，介绍如何通过MCP协议将AI代理工作区AWS Quick与Listen Labs的AI访谈服务连接，构建端到端的客户调研工作流。用户可用自然语言描述调研目标，代理自动生成研究设计、筛选问卷和访谈问题，并在启动前等待人工审批。Listen Labs支持120多种语言的AI主持访谈，自动生成带引用来源的分析报告。该集成旨在将调研周期从数周缩短至数小时，并让调研发现与业务数据同处一个工作区。",
+      "category": "产品动态",
+      "importance": 72,
+      "why": "该集成将AI代理引入用户调研全流程，显著降低调研门槛和周期，可能改变产品团队获取用户反馈的方式，对调研行业和产品决策流程有实际影响。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "AWS在官方博客中展示了AWS Quick与Listen Labs的集成方案。AWS Quick作为代理工作区，通过Model Context Protocol（MCP）连接Listen Labs的远程MCP服务器。Listen Labs提供AI主持的语音、视频或文本访谈，覆盖120多种语言，并可从自有或客户面板招募受访者。代理可完成创建研究、编辑问题、启动招募、浏览研究和读取带引用来源的分析报告等操作。博客给出了两个示例工作流：设计并启动概念测试，以及将完成的访谈转化为发现简报。关键细节是，代理在启动研究前会暂停并等待人工审批，且所有操作遵循用户在Listen Labs中的现有权限。目前该方案以技术博客形式发布，尚未披露定价或正式产品化时间表。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "以前做用户调研，得像接力赛一样：研究员写目标、设计问卷、找受访者、读访谈记录、做PPT，每一棒都要交接，耗时且容易丢失上下文。现在AWS Quick就像一个能干的助理，你只要用大白话说清楚想了解什么，它就会自动起草研究方案、生成筛选问题，等你点头后才去找人访谈。访谈结束后，它还能把受访者的原话和主题整理成报告，并直接放在你平时看业务数据的同一个工作区里。对普通人来说，这意味着产品团队能更快听到真实用户的声音，而不是等产品上线后才靠A/B测试猜答案。不过，代理仍需要人工审批才能启动研究，且权限与现有账户一致，不会越权操作。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "AWS Quick集成Listen Labs，用AI代理自动化用户调研相关图片",
+      "selectedOn": "2026-12-18"
     },
     {
       "id": "9e722c6aa3c498",
@@ -25925,13 +26090,13 @@
       "accessNote": "原始报告页面目前访问受限；此条作为历史档案保留，暂无可靠的替代公开入口。"
     }
   ],
-  "editionDate": "2026-12-17",
+  "editionDate": "2026-12-18",
   "dailyIds": [
+    "33fc79bcfaded0",
+    "aa3ea7c82288f4",
     "cd87ee94e4fbf9",
     "f37c27b803e520",
-    "694d603f1aae50",
-    "af3a85be1b2c1c",
-    "7cbe778296143b"
+    "694d603f1aae50"
   ],
-  "editionUpdatedAt": "2026-12-16T19:17:25.463423+00:00"
+  "editionUpdatedAt": "2026-12-17T18:14:13.815364+00:00"
 }
