@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T18:14:13.815364+00:00",
-  "lastCheckedAt": "2026-12-18T09:08:56.516205+00:00",
+  "updatedAt": "2026-12-18T17:59:19.002428+00:00",
+  "lastCheckedAt": "2026-12-18T17:59:19.002428+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
@@ -10,7 +10,7 @@
     {
       "source": "Google DeepMind",
       "ok": true,
-      "candidates": 6
+      "candidates": 5
     },
     {
       "source": "Google AI",
@@ -25,7 +25,7 @@
     {
       "source": "AWS AI",
       "ok": true,
-      "candidates": 11
+      "candidates": 10
     },
     {
       "source": "MIT News",
@@ -40,12 +40,12 @@
     {
       "source": "Apple Machine Learning",
       "ok": true,
-      "candidates": 1
+      "candidates": 2
     },
     {
       "source": "Hugging Face",
       "ok": true,
-      "candidates": 13
+      "candidates": 12
     },
     {
       "source": "Microsoft Research",
@@ -65,7 +65,7 @@
     {
       "source": "TechCrunch AI",
       "ok": true,
-      "candidates": 8
+      "candidates": 7
     },
     {
       "source": "MIT Technology Review",
@@ -80,12 +80,12 @@
     {
       "source": "量子位",
       "ok": true,
-      "candidates": 4
+      "candidates": 2
     },
     {
       "source": "Simon Willison",
       "ok": true,
-      "candidates": 13
+      "candidates": 11
     },
     {
       "source": "Latent Space",
@@ -117,7 +117,7 @@
       "source": "人民网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 1,
+      "count": 0,
       "readable": 0
     },
     {
@@ -138,7 +138,7 @@
       "source": "机器之心",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 3,
+      "count": 4,
       "readable": 0
     },
     {
@@ -146,10 +146,142 @@
       "ok": true,
       "stage": "search-responded, public-index-readable",
       "count": 6,
-      "readable": 1
+      "readable": 2
     }
   ],
   "articles": [
+    {
+      "id": "bd70d6a829ce37",
+      "url": "https://openai.com/index/market-beyond-your-means/",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/market-beyond-your-means/"
+        }
+      ],
+      "publishedAt": "2026-12-18",
+      "source": "OpenAI",
+      "title": "OpenAI推出ChatGPT营销插件，打通多款工具",
+      "summary": "OpenAI于2026年12月18日发布ChatGPT for Marketing及Marketing插件，可将ChatGPT接入Dropbox、Notion、Slack、Canva、Figma、HubSpot、Salesforce Marketing Cloud等既有工具，读取品牌规范、客户调研与历史活动，辅助完成调研简报、广告、视频与效果衡量。官方称Taboola等客户将活动搭建从1-2小时压缩至10分钟内。插件可用性因套餐、地区和工作区设置而异，具体权限与定价未披露。",
+      "category": "产品动态",
+      "importance": 78,
+      "why": "这是OpenAI把ChatGPT从对话工具推向营销工作流入口的关键一步，通过插件生态绑定企业既有工具链，可能改变中小团队的内容生产与投放方式，但实际效果与权限限制仍待验证。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "OpenAI发布ChatGPT for Marketing，核心是Marketing插件：用户先指定品牌指南、模板、设计系统和历史活动所在位置，插件每次调用时自动拉取相关上下文，保证产出与品牌一致。插件通过合作方接入多类工具，覆盖调研（Slack访谈记录、SurveyMonkey、Ahrefs）、规划（Asana、Airtable、monday.com）、设计（Canva、Figma、Adobe Creative Cloud）、视频音频（CapCut、Suno、Higgsfield）以及投放与衡量（HubSpot、Salesforce Marketing Cloud、Adobe Customer Journey Analytics、Supermetrics）。官方引用Taboola、TheStreet、Showpass等案例，称活动搭建由约1-2小时降至10分钟内。OpenAI同时说明，示例仅为演示，应用访问取决于用户配置与权限，可用性因套餐、地区和工作区设置而异，管理员控制见帮助中心；具体定价、支持地区与数据留存规则未在文中给出。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "过去做一场营销活动，得在调研表、设计稿、剪辑软件和投放后台之间来回切换，小团队常常因为人手不够而砍掉想法。现在相当于给ChatGPT配了一串“转接头”，让它直接读你公司现成的品牌手册、客户访谈和过往素材，再顺手调用你已经在用的设计、剪辑和投放工具，把想法一路推到成品。对普通人来说，最直接的变化是营销门槛降低：三五人的团队也能做出过去需要外包的物料，重复性的整理和改稿时间被压缩。但要注意，它更像一个调度员而非全能创作者，产出质量仍取决于你喂给它的资料是否准确，品牌规范、客户数据权限和最终审核仍得由人来把关，别把“十分钟出稿”当成“十分钟出好稿”。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Market beyond your means",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "OpenAI推出ChatGPT营销插件，打通多款工具相关图片",
+      "selectedOn": "2026-12-19"
+    },
+    {
+      "id": "93a2f522ecf6d4",
+      "url": "https://latent.space/p/ainews-claude-conjectures/",
+      "sources": [
+        {
+          "name": "Latent Space",
+          "url": "https://latent.space/p/ainews-claude-conjectures/"
+        }
+      ],
+      "publishedAt": "2026-12-18",
+      "source": "Latent Space",
+      "title": "Anthropic启动Claude Conjectures：AI生成270个生物学猜想，悬赏1亿美元验证",
+      "summary": "Anthropic宣布启动Claude Conjectures项目，利用Claude智能体从公开基因组和蛋白质数据中生成230万条研究线索，经多轮筛选后人工整理出270个生物学猜想，并公布其中4个已有初步实验证据。项目将提供总额最高1亿美元的资助，每项猜想最高12万美元现金加10万美元Claude额度，鼓励全球研究者验证。Anthropic同时披露未发布的Model 7在生成高质量线索上远超现有模型，但整体实验成功率仍未知。",
+      "category": "行业动态",
+      "importance": 85,
+      "why": "这是AI从辅助科研走向大规模生成可验证科学假设的标志性尝试，以众包资助方式解决实验验证瓶颈，可能重塑生物学研究流程，也引发对AI生成内容质量与科研范式的讨论。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "Anthropic于12月17日发布Claude Conjectures项目，技术论文描述了一场为期11周的研究活动：Claude智能体从公开基因组和蛋白质数据中生成约230万条独特研究线索，经智能体初筛、论坛人工评审和17位科学家复核，最终人工整理出270个猜想，仅占原始线索的0.012%。项目公布了4个早期猜想的实验证据，包括海洋原生生物可能用四碱基密码子编码85%的线粒体脯氨酸，以及土壤细菌中可能存在第23种遗传编码氨基酸，但后者仍属开放猜想。Anthropic将提供最高1亿美元资助，每项猜想最高12万美元现金加10万美元Claude额度，2027年1月起滚动评审，要求受资助者在六个月内公开结果。论文还显示，未发布的Model 7单个智能体24小时内生成的高评级线索超过100个Opus 5.5智能体，但整体实验成功率尚未可知。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把这件事理解成：Anthropic让AI当了一回“科研点子工厂”，从海量生物数据里撒网捞出几百万个可能的研究方向，再请人类科学家挑出几百个最值得试的，然后掏钱请全球实验室去验证真假。好处是可能大幅加快新发现的速度，就像给科学家发了一张藏宝图；风险是图上的标记未必都靠谱，最终还得靠实验说话。对普通人来说，短期不会直接改变生活，但长期看，如果这些猜想里真能验证出新的氨基酸或遗传机制，可能影响未来的药物研发和生物技术。Anthropic也留了后手：结果必须公开，机构保留知识产权，他们不干预发表。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "Anthropic启动Claude Conjectures：AI生成270个生物学猜想，悬赏1亿美元验证相关图片",
+      "selectedOn": "2026-12-19"
+    },
+    {
+      "id": "d801b737820d09",
+      "url": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
+      "sources": [
+        {
+          "name": "Apple Machine Learning",
+          "url": "https://machinelearning.apple.com/research/scaling-laws-speech-models"
+        }
+      ],
+      "publishedAt": "2026-12-18",
+      "source": "Apple Machine Learning",
+      "title": "苹果发布纯语音语言模型缩放定律研究",
+      "summary": "苹果机器学习团队联合剑桥大学、Anthropic等机构发布论文，基于700万小时语音语料、50余种模型配置，从零训练纯语音语言模型，提出其缩放定律：验证损失可可靠反映语言、发声与声学特性，模型容量需求随算力增长更快（N*∝C^0.70，D*∝C^0.34），规模越大越数据高效。团队训练至70亿参数验证外推，损失预测误差在0.25%以内，性能匹配或超过文本初始化的语音模型；但与同语料转写文本训练的文本模型相比，语音模型达到相当语言准确度需多出数个数量级的算力。",
+      "category": "报告解读",
+      "importance": 72,
+      "why": "首次系统给出纯语音语言模型的缩放定律，量化其与文本模型在算力效率上的差距，为语音原生大模型的训练预算与数据配比提供可外推依据，对语音AI研发路线有参考价值。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "苹果机器学习团队在论文中研究纯语音语言模型（spoken LM）的缩放规律。研究采用IsoFLOP方法，在来自700万小时语料的语音上从零训练超过50种模型配置，发现验证损失可作为核心语言、发声和声学特性的可靠代理指标。据此推导出损失随模型容量N和数据D改善的神经缩放定律，显示语音模型处于“容量饥渴”区间：最优容量随算力增长为N*∝C^0.70，最优数据为D*∝C^0.34，意味着规模越大越数据高效。团队进一步训练至70亿参数的算力最优语音模型验证外推，损失预测误差在0.25%以内，性能匹配或超过文本初始化的语音模型。与同语料转写文本训练的文本模型对比，两者缩放轨迹不同，语音模型达到可比语言准确度需多出数个数量级算力。论文未披露具体训练成本与语料构成细节。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把这理解为给“只听声音、不看文字”的AI画了一张成长路线图。过去大家知道文字模型越大越聪明，但语音模型该长多大、喂多少数据一直没谱。苹果这次用海量语音做实验，发现语音模型特别“吃容量”：算力增加时，主要该把模型做大，而不是一味堆数据，而且越大越省数据。好消息是，按这套规律训练到70亿参数，效果能追上甚至超过用文字打底的语音模型；坏消息是，要让它听懂语言的程度赶上文字模型，得烧掉多出好几个数量级的算力。对普通人来说，这意味着未来语音助手可能更懂语气和情绪，但短期内纯语音大模型仍难全面替代文字模型，成本是主要门槛。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Scaling Laws for Speech-Only Language Models",
+      "image": "./illustrations/report.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "苹果发布纯语音语言模型缩放定律研究相关图片",
+      "selectedOn": "2026-12-19"
+    },
+    {
+      "id": "283c380ffbc44b",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui/",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/how-we-built-intelligent-ui/"
+        }
+      ],
+      "publishedAt": "2026-12-18",
+      "source": "OpenAI",
+      "title": "OpenAI推出Intelligent UI，ChatGPT回答可生成交互界面",
+      "summary": "OpenAI于2026年12月18日发布技术博客，宣布ChatGPT推出Intelligent UI系统，使模型能根据问题生成定制化交互界面，而非仅返回文本。该系统采用Markdown、JavaScript和JSX混合格式，并配套服务端编译器、客户端运行时和平台原生渲染器。此前尝试的HTML方案因生成慢、移动端性能差被弃用，预置卡片则灵活性不足。新系统旨在兼顾表达力、速度与原生体验，目前处于工程实现阶段，具体上线时间未公布。",
+      "category": "产品动态",
+      "importance": 85,
+      "why": "这是ChatGPT响应系统自发布以来最大更新之一，标志着AI输出从纯文本向交互界面演进，可能重塑人机交互方式，对产品生态和用户体验有深远影响。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "OpenAI工程团队详细介绍了Intelligent UI的构建过程。此前ChatGPT主要依赖Markdown格式，但文本限制了对复杂信息的表达。团队曾尝试让模型直接写HTML，虽灵活但生成慢、移动端WebView性能差且体验割裂；预置答案卡片虽快且美观，但无法应对多样化需求。最终，Intelligent UI采用Markdown、JavaScript和JSX组合的新响应格式，模型可生成图表、交互组件等定制界面。为此，OpenAI重建了响应栈，包括服务端编译器、客户端运行时和平台原生渲染器。博客展示了星轨图、食谱缩放、时区对比、跑步数据图表等示例，但未说明该功能何时向用户开放，也未披露性能数据。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "以前ChatGPT回答基本是文字，顶多加点表格。现在它像个小设计师，能根据你的问题现场画图、做交互小工具，比如对比两城市天气时直接并排展示，而不是甩两段文字。这背后是OpenAI换了套新引擎，让界面生成又快又顺滑，不像网页那样卡顿。对普通人来说，以后问问题可能得到更直观的答案，比如学打拍子能看到节奏动画，查跑步成绩能看趋势图。不过目前还是技术预览，啥时候能用上、会不会收费都没说，咱们先观望。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "How we built Intelligent UI in ChatGPT",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "OpenAI推出Intelligent UI，ChatGPT回答可生成交互界面相关图片",
+      "selectedOn": "2026-12-19"
+    },
     {
       "id": "33fc79bcfaded0",
       "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
@@ -182,6 +314,39 @@
       "imageKind": "编辑示意图",
       "imageAlt": "谷歌发布Gemini Titanium网络安全模型相关图片",
       "selectedOn": "2026-12-18"
+    },
+    {
+      "id": "9ad839d5f9dba2",
+      "url": "https://www.qbitai.com/2026/12/517805.html",
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2026/12/517805.html"
+        }
+      ],
+      "publishedAt": "2026-12-17",
+      "source": "量子位",
+      "title": "无问芯穹开源EvoInf社区，Agent自动优化国产芯片",
+      "summary": "12月初DeepSeek开源昇腾推理代码后，国产大模型与国产芯片的协同优化成为焦点。IDC数据显示，国产AI芯片在中国市场出货份额从2025年的约41%升至2026年上半年的63.9%，英伟达降至约34%。但芯片架构增多、模型迭代加快，使算子开发与推理适配高度依赖专家经验。无问芯穹发布开源社区EvoInf，首批开源EvoKernel、EvoInfer、EvoEngine三个Agent项目，覆盖算子优化、端到端推理优化和专属推理引擎构建，并称在NVIDIA SOL-ExecBench四大赛道登顶、完成四大国产芯片平台Day 0适配。",
+      "category": "行业动态",
+      "importance": 78,
+      "why": "国产芯片份额快速提升，但软件生态和算子优化仍是短板。用Agent自动完成底层优化，可能降低国产算力适配门槛，影响模型厂商和芯片厂商的工程投入方式。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "无问芯穹发布开源社区EvoInf，首批开源EvoKernel、EvoInfer与EvoEngine三个Agent项目，分别面向底层算子优化、端到端推理优化和专属推理引擎构建。其思路是让Agent自主编写代码、调用编译工具、分析性能瓶颈，并根据实验反馈持续调整优化策略，把过去依赖专家经验的算子开发转为可自动迭代的工程过程。公司称，相关方案在NVIDIA SOL-ExecBench四大赛道先后登顶，235道任务中获得88项单题第一，并完成四大国产芯片平台Day 0适配；在Jetson AGX Orin上把Pi0.5模型推理延迟从333.9ms降至190.3ms。上述成绩来自企业自述，尚缺第三方复现；Agent优化能否稳定覆盖更多模型和芯片组合，也仍待观察。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把芯片想成发动机，模型想成要跑的车。发动机造出来了，但每款车怎么调校、怎么省油、怎么跑得快，过去要靠老师傅一台台试。国产芯片种类越来越多，模型也越出越快，老师傅不够用，很多长尾模型就没人调。EvoInf相当于让AI自己当调校工：写代码、跑测试、看哪里慢、再改，反复试出更好的方案，并把经验留下来给下次用。对普通人来说，这意味着国产芯片可能更快适配更多模型，推理延迟更低、同样算力能扛更多请求，最终影响的是AI应用的价格和响应速度。不过，自动调校是否真能替代专家、效果能否长期稳定，还需要更多实际验证。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "无问芯穹开源EvoInf社区，Agent自动优化国产芯片相关图片",
+      "selectedOn": "2026-12-19"
     },
     {
       "id": "aa3ea7c82288f4",
@@ -26090,13 +26255,13 @@
       "accessNote": "原始报告页面目前访问受限；此条作为历史档案保留，暂无可靠的替代公开入口。"
     }
   ],
-  "editionDate": "2026-12-18",
+  "editionDate": "2026-12-19",
   "dailyIds": [
+    "93a2f522ecf6d4",
+    "283c380ffbc44b",
     "33fc79bcfaded0",
     "aa3ea7c82288f4",
-    "cd87ee94e4fbf9",
-    "f37c27b803e520",
-    "694d603f1aae50"
+    "cd87ee94e4fbf9"
   ],
-  "editionUpdatedAt": "2026-12-17T18:14:13.815364+00:00"
+  "editionUpdatedAt": "2026-12-18T17:59:19.002428+00:00"
 }
