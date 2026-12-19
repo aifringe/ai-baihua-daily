@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-18T17:59:19.002428+00:00",
-  "lastCheckedAt": "2026-12-19T08:53:41.538894+00:00",
+  "lastCheckedAt": "2026-12-19T14:52:16.504775+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
@@ -9,8 +9,7 @@
     },
     {
       "source": "Google DeepMind",
-      "ok": true,
-      "candidates": 5
+      "ok": false
     },
     {
       "source": "Google AI",
@@ -75,7 +74,7 @@
     {
       "source": "The Verge AI",
       "ok": true,
-      "candidates": 3
+      "candidates": 4
     },
     {
       "source": "量子位",
@@ -117,7 +116,7 @@
       "source": "人民网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 0,
+      "count": 2,
       "readable": 0
     },
     {
