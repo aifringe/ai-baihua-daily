@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-18T17:59:19.002428+00:00",
-  "lastCheckedAt": "2026-12-19T01:58:42.099101+00:00",
+  "lastCheckedAt": "2026-12-19T08:53:41.538894+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
@@ -90,7 +90,7 @@
     {
       "source": "Latent Space",
       "ok": true,
-      "candidates": 10
+      "candidates": 11
     },
     {
       "source": "腾讯新闻",
@@ -117,7 +117,7 @@
       "source": "人民网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 1,
+      "count": 0,
       "readable": 0
     },
     {
