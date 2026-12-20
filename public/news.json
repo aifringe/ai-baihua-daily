@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-20T01:40:55.824004+00:00",
-  "lastCheckedAt": "2026-12-20T01:40:55.824004+00:00",
+  "lastCheckedAt": "2026-12-20T08:59:29.096054+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
@@ -9,7 +9,8 @@
     },
     {
       "source": "Google DeepMind",
-      "ok": false
+      "ok": true,
+      "candidates": 5
     },
     {
       "source": "Google AI",
@@ -116,7 +117,7 @@
       "source": "人民网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 1,
+      "count": 0,
       "readable": 0
     },
     {
