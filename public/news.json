@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T01:40:55.824004+00:00",
-  "lastCheckedAt": "2026-12-20T15:11:18.834618+00:00",
+  "updatedAt": "2026-12-21T01:49:36.181430+00:00",
+  "lastCheckedAt": "2026-12-21T01:49:36.181430+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
@@ -9,7 +9,8 @@
     },
     {
       "source": "Google DeepMind",
-      "ok": false
+      "ok": true,
+      "candidates": 5
     },
     {
       "source": "Google AI",
@@ -34,7 +35,7 @@
     {
       "source": "Berkeley AI Research",
       "ok": true,
-      "candidates": 2
+      "candidates": 1
     },
     {
       "source": "Apple Machine Learning",
@@ -64,7 +65,7 @@
     {
       "source": "TechCrunch AI",
       "ok": true,
-      "candidates": 9
+      "candidates": 6
     },
     {
       "source": "MIT Technology Review",
@@ -78,8 +79,8 @@
     },
     {
       "source": "量子位",
-      "ok": true,
-      "candidates": 1
+      "ok": false,
+      "reason": "access-policy"
     },
     {
       "source": "Simon Willison",
@@ -116,8 +117,8 @@
       "source": "人民网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 0,
-      "readable": 0
+      "count": 1,
+      "readable": 1
     },
     {
       "source": "新华网",
@@ -249,6 +250,39 @@
       "selectedOn": "2026-12-20"
     },
     {
+      "id": "5600f3c41c060f",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+        }
+      ],
+      "publishedAt": "2026-12-18",
+      "source": "TechCrunch AI",
+      "title": "EFF推浏览器扩展，呼吁谷歌允许关闭搜索AI",
+      "summary": "数字权利组织EFF本周呼吁谷歌允许所有用户关闭搜索中的AI功能，并推出浏览器扩展Just the Links，可在谷歌和必应搜索中屏蔽AI摘要。此前谷歌在与美国联邦贸易委员会达成的10亿美元和解中同意让学校关闭AI功能而不影响搜索访问，EFF认为这削弱了谷歌“AI与搜索深度整合无法拆分”的说法。该扩展覆盖主流浏览器，不收集用户数据，但EFF承认这只是权宜之计，内置设置才能覆盖更广。",
+      "category": "行业动态",
+      "importance": 62,
+      "why": "事件反映AI搜索整合引发的用户控制权争议，也显示监管和解正被用来倒逼平台开放关闭选项，对搜索产品设计和数字权利讨论有参考价值。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "数字权利非营利组织EFF公开呼吁谷歌允许所有用户自行关闭搜索中的AI功能，并推出名为Just the Links的浏览器扩展，用于屏蔽谷歌和必应搜索中的AI摘要。该扩展支持Chrome、Safari、Firefox、Edge及Brave、Vivaldi等浏览器，移动端支持Firefox和Safari，EFF称其不收集或分享用户数据。EFF批评谷歌将AI整合进搜索属于“垄断者的自我优待”，并指出谷歌此前称AI与搜索“深度整合”无法单独关闭，但谷歌本周在与美国联邦贸易委员会达成的10亿美元和解中同意让学校关闭AI功能且保留搜索访问，EFF认为这削弱了谷歌的说法。EFF承认扩展只是权宜之计，只有对AI不满的用户才会主动安装，内置浏览器设置覆盖更广。谷歌尚未回应EFF的最新呼吁。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "简单说，谷歌把AI摘要塞进搜索结果，很多人只想看链接、不想看AI生成的答案，但谷歌没给普通用户关闭开关。EFF就自己做了一个小工具，装上后AI摘要会消失，只留普通搜索结果。这像餐厅强制每桌送一道你不点的菜，EFF先帮你把菜端走，但更希望餐厅自己允许顾客点“不要”。对普通人来说，如果你嫌AI摘要占地方、挡链接，可以试试这个扩展；但更根本的问题是，平台该不该把关闭权做成默认设置。谷歌刚同意让学校关，却不让其他人关，这种差别待遇正是争议焦点。后续要看谷歌是否回应，以及监管是否会推动更普遍的用户控制选项。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "EFF推浏览器扩展，呼吁谷歌允许关闭搜索AI相关图片",
+      "selectedOn": "2026-12-21"
+    },
+    {
       "id": "bd70d6a829ce37",
       "url": "https://openai.com/index/market-beyond-your-means/",
       "sources": [
@@ -313,6 +347,105 @@
       "imageKind": "编辑示意图",
       "imageAlt": "Anthropic启动Claude Conjectures：AI生成270个生物学猜想，悬赏1亿美元验证相关图片",
       "selectedOn": "2026-12-19"
+    },
+    {
+      "id": "c42093e44f560e",
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+      "sources": [
+        {
+          "name": "Google Research",
+          "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/"
+        }
+      ],
+      "publishedAt": "2026-12-18",
+      "source": "Google Research",
+      "title": "谷歌Gemini多智能体系统Cogentic攻克多项数学难题",
+      "summary": "2026年12月18日，谷歌研究团队发布博客，介绍其基于Gemini模型构建的多智能体系统Cogentic在数学研究中的突破。该系统在数论、博弈论、组合数学、学习理论等领域取得多项进展，包括证明Cohen-Lenstra启发式首个新精确情形、将整数分解可证明时间复杂度从L_N[1/2]提升至L_N[1/3]、将近似纳什均衡保证从1/3改进至1/5、打破对数秩猜想的平方根障碍等。部分结果经人类专家验证或Lean 4形式化检查，但实际计算效率仍远低于现有方法。",
+      "category": "报告解读",
+      "importance": 85,
+      "why": "该进展展示了AI在多智能体协作下解决长期开放数学问题的潜力，涉及多个理论计算机科学核心难题，且强调形式化验证与人类专家审核，对AI辅助科研范式具有标志性意义。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "谷歌研究团队利用基于Gemini 4系列模型的多智能体系统Cogentic，在多个数学领域取得理论突破。数论方面，与专家合作证明了Cohen-Lenstra启发式自1971年以来首个新精确情形（5-挠部分均值为2），并给出首个匹配L_N[1/3]指数的可证明整数分解算法（实际慢于现有方法），以及小特征有限域离散对数的首个亚指数确定性算法。博弈论中，提出多项式时间计算1/5近似纳什均衡的算法，为近20年最大改进；并证明虚拟博弈收敛速度随博弈规模指数级恶化。组合与学习理论方面，独立证明了Erdős-Hajnal猜想对所有路径成立，将图边重构的密度下界从Ω(n log n)降至1000n，打破对数秩猜想的√r障碍至r^{1/2-ε}，并将VC类样本压缩上界改进至O(d^2 log^2 d)。部分结果与人类同期工作重合，已明确致谢。所有结果经专家验证或Lean 4形式化，但部分算法仅为理论存在，实用性有限。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "这就像给数学家配了一支AI研究小队：有的负责出主意，有的负责挑毛病，有的负责把证明写成机器能检查的格式。它们一起啃下了几块几十年没啃动的硬骨头，比如让“拆数字”的理论速度终于追上了大家猜了几十年的水平，让博弈论里找“差不多最优策略”的保证从“三分之一好”提升到“五分之一好”，还证明了某些图只要边数够少就能被唯一还原。对普通人来说，这些成果短期内不会变成新App，但它们意味着未来AI可能帮科学家更快验证猜想、减少试错，让基础研究提速。当然，有些算法只是理论上成立，实际跑起来还很慢，离真正好用还有距离。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Mathematical proof discovery with Gemini",
+      "image": "./illustrations/report.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "谷歌Gemini多智能体系统Cogentic攻克多项数学难题相关图片",
+      "selectedOn": "2026-12-21"
+    },
+    {
+      "id": "6f199a33904490",
+      "url": "https://latent.space/p/databricks-unity-ontology/",
+      "sources": [
+        {
+          "name": "Latent Space",
+          "url": "https://latent.space/p/databricks-unity-ontology/"
+        }
+      ],
+      "publishedAt": "2026-12-18",
+      "source": "Latent Space",
+      "title": "Databricks开源Unity Ontology，争夺企业AI上下文层",
+      "summary": "Databricks本周宣布开源Unity Ontology（原Genie Ontology），这是其企业AI代理Genie的上下文层。此前公司刚完成40亿美元融资，估值达2360亿美元，年化收入超80亿美元。Unity Ontology作为开放治理的上下文层，已通过Unity Catalog OSS分支发布，并配套Ontology Manager、MCP和API，支持RDF、OWL等格式导入导出。CTO Zaharia称上下文层正成为企业AI瓶颈，需开放可扩展。此举意在应对Snowflake、Palantir等竞争，抢占企业AI数据枢纽地位。",
+      "category": "产品动态",
+      "importance": 85,
+      "why": "Databricks开源上下文层，直击企业AI落地中数据与代理脱节的痛点，可能重塑企业AI基础设施竞争格局，对数据治理和代理生态有深远影响。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "Databricks宣布开源Unity Ontology，即其企业代理Genie的上下文层，此前名为Genie Ontology。该组件已通过Unity Catalog OSS分支发布，并配套Ontology Manager控制平面、Unity Ontology MCP及多种API，计划支持RDF、OWL、OKF和Apache Ossie等格式的导入导出。Databricks CTO Matei Zaharia表示，上下文层正成为企业AI的瓶颈，需要开放且易于扩展。Genie产品负责人Ken Wong介绍，Unity Ontology类似自更新的知识库，通过OntoRank算法自动学习组织知识并排序权威性，同时支持手动管理领域和页面。任何代理均可通过MCP连接，不再局限于Genie。目前尚不确定开源版本的功能完整度及社区采纳速度。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把Unity Ontology理解成企业AI的“共享大脑地图”：它把公司里的数据、人员关系和业务知识整理成一张不断更新的地图，让各种AI助手都能看懂并安全使用。以前每个AI助手可能各自为政，现在Databricks把这张地图公开出来，谁都能接入。对普通人来说，未来公司里的AI助手可能更懂业务、更少答非所问，但前提是企业愿意采用这套开放标准。这就像把内部导航系统开放给所有地图App，方便了大家，但最终哪家地图成为主流还得看生态竞争。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "Databricks开源Unity Ontology，争夺企业AI上下文层相关图片",
+      "selectedOn": "2026-12-21"
+    },
+    {
+      "id": "f7a0e2eee2b39c",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+        }
+      ],
+      "publishedAt": "2026-12-18",
+      "source": "TechCrunch AI",
+      "title": "华尔街看涨Anthropic，与其安全减速承诺相悖",
+      "summary": "摩根大通与富国银行本周首次覆盖Anthropic并给予增持评级，预测其2031年营收或超1万亿美元，前提是持续投入巨额算力并依赖AI加速自身研发。这与Anthropic自身放缓前沿AI的警告相悖。公司近期将下一代模型预训练推迟至少六周，并试行14天等待期。加州SB 27法案拟限制前沿AI算力，四州总检察长亦起诉要求暂停新系统训练与发布。",
+      "category": "行业动态",
+      "importance": 85,
+      "why": "事件揭示AI商业加速逻辑与安全减速诉求的正面冲突，涉及万亿级营收预测、监管立法与诉讼，对行业走向和投资判断有重要参考价值。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "摩根大通和富国银行本周首次覆盖Anthropic，均给予增持评级，目标价分别为175美元和150美元，预测其2031年营收可能超过1万亿美元。两家投行的增长假设依赖Anthropic持续投入数百亿美元算力，并越来越多地利用AI加速自身研发，形成“研究飞轮”。富国银行预计其2031年每年在训练和研发上投入4000亿美元算力，五年增长十倍；摩根大通预计今年约80%算力用于训练。但Anthropic CEO达里奥·阿莫代伊一直呼吁监管以放缓AI发展，公司近期将下一代前沿模型预训练推迟至少六周，并试行14天等待期。加州SB 27法案拟限制前沿AI算力并强制安全投入，四州总检察长周三起诉Anthropic等公司，要求暂停新系统训练与发布直至安全获独立验证。投行未回应置评请求。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "华尔街把Anthropic当成一台“越跑越快”的印钞机：投钱买算力，训练更强的AI，再用AI帮自己造下一代AI，如此循环就能甩开对手。可Anthropic自己却反复说这辆车太快可能出事，主动踩了刹车，监管和诉讼也在逼它减速。对普通人来说，这意味着最先进的AI可能不会像投行预测那样快速迭代，企业用到的模型更新节奏或放缓；但若安全限制落地，AI产品可能更稳、更可信。反过来，如果竞争对手不减速，Anthropic的领先优势也可能被追平，最终影响你选择哪家AI服务以及价格。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "华尔街看涨Anthropic，与其安全减速承诺相悖相关图片",
+      "selectedOn": "2026-12-21"
     },
     {
       "id": "d801b737820d09",
@@ -478,6 +611,39 @@
       "imageKind": "编辑示意图",
       "imageAlt": "谷歌发布Gemini Titanium网络安全模型相关图片",
       "selectedOn": "2026-12-18"
+    },
+    {
+      "id": "9f85da13e9371d",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+        }
+      ],
+      "publishedAt": "2026-12-17",
+      "source": "The Verge AI",
+      "title": "Meta数据中心供电获批，新法首考引争议",
+      "summary": "路易斯安那州公共事业委员会批准Entergy为Meta里奇兰教区数据中心新建七座燃气电厂，成为国会新通过的《两党美国可负担性与就业法案》生效后首个大型数据中心审批案例。Meta承诺承担20年基础设施成本，Entergy称可为用户带来40亿美元收益、年均降电费约100美元。但塞拉俱乐部与唯一投反对票的委员认为该方案未符合新法“数据中心成本不得转嫁居民”的要求，预计将面临法律挑战；20年合同到期后的成本分摊及超支风险亦存争议。",
+      "category": "行业动态",
+      "importance": 78,
+      "why": "AI算力扩张正把电力成本与监管责任推上台面，此案是新法首次落地检验，结果将影响全美数据中心与居民电费的分摊规则。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "路易斯安那州公共事业委员会周三批准Entergy为Meta里奇兰教区Hyperion数据中心新建七座燃气电厂。Meta最初同意承担首批三座电厂资本成本，今年宣布数据中心容量翻倍以上，Entergy遂追加七座，十座电厂总供电规模约为新奥尔良市峰值用电需求的四倍。Meta称将支付电力与基础设施费用，并每年出资300万美元援助其他用户；Entergy称20年合同可带来40亿美元用户收益。但塞拉俱乐部称该批准违反本月签署的《两党美国可负担性与就业法案》，已提交动议要求重审；唯一反对委员刘易斯认为证据尚不支持合规，并预计将遭诉讼。争议焦点是20年合同到期后未还清的基础设施成本由谁承担，以及成本超支3.5%即可能抵消全部预期节省。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把这看成“大客户包场、邻居怕被摊账”。Meta要建一个吃电巨兽，电力公司为它专门盖十座燃气电厂，Meta承诺先掏钱，还顺带补贴其他用户电费。听起来皆大欢喜，但问题在于合同只签20年：电厂还没还完贷款，Meta若不再续约，剩下的账单可能落到普通家庭头上。新法本意就是不让数据中心把成本甩给居民，可这次审批被批评为“算总账”式合规，而不是严格逐项隔离成本。对普通人来说，短期电费可能略降，长期却要盯紧合同到期、项目超支和新增燃气排放带来的环境与账单风险。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "Meta数据中心供电获批，新法首考引争议相关图片",
+      "selectedOn": "2026-12-21"
     },
     {
       "id": "9ad839d5f9dba2",
@@ -26419,13 +26585,13 @@
       "accessNote": "原始报告页面目前访问受限；此条作为历史档案保留，暂无可靠的替代公开入口。"
     }
   ],
-  "editionDate": "2026-12-20",
+  "editionDate": "2026-12-21",
   "dailyIds": [
     "34e35f141d9f4f",
     "5deaeedc4f145d",
     "93a2f522ecf6d4",
-    "55ec1bd4e6a6cc",
-    "283c380ffbc44b"
+    "c42093e44f560e",
+    "f7a0e2eee2b39c"
   ],
-  "editionUpdatedAt": "2026-12-20T01:40:55.824004+00:00"
+  "editionUpdatedAt": "2026-12-21T01:49:36.181430+00:00"
 }
