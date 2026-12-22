@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-21T21:26:45.871727+00:00",
-  "lastCheckedAt": "2026-12-21T21:26:45.871727+00:00",
+  "lastCheckedAt": "2026-12-22T03:41:17.034638+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
@@ -35,7 +35,7 @@
     {
       "source": "Berkeley AI Research",
       "ok": true,
-      "candidates": 0
+      "candidates": 2
     },
     {
       "source": "Apple Machine Learning",
@@ -65,7 +65,7 @@
     {
       "source": "TechCrunch AI",
       "ok": true,
-      "candidates": 8
+      "candidates": 9
     },
     {
       "source": "MIT Technology Review",
@@ -75,7 +75,7 @@
     {
       "source": "The Verge AI",
       "ok": true,
-      "candidates": 5
+      "candidates": 6
     },
     {
       "source": "量子位",
@@ -85,12 +85,12 @@
     {
       "source": "Simon Willison",
       "ok": true,
-      "candidates": 12
+      "candidates": 14
     },
     {
       "source": "Latent Space",
       "ok": true,
-      "candidates": 12
+      "candidates": 13
     },
     {
       "source": "腾讯新闻",
@@ -117,8 +117,8 @@
       "source": "人民网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 1,
-      "readable": 1
+      "count": 2,
+      "readable": 2
     },
     {
       "source": "新华网",
