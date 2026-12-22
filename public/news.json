@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-21T21:26:45.871727+00:00",
-  "lastCheckedAt": "2026-12-22T03:41:17.034638+00:00",
+  "updatedAt": "2026-12-22T16:29:33.174709+00:00",
+  "lastCheckedAt": "2026-12-22T16:29:33.174709+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
       "ok": true,
-      "candidates": 15
+      "candidates": 13
     },
     {
       "source": "Google DeepMind",
       "ok": true,
-      "candidates": 5
+      "candidates": 3
     },
     {
       "source": "Google AI",
       "ok": true,
-      "candidates": 10
+      "candidates": 6
     },
     {
       "source": "Google Research",
@@ -25,12 +25,12 @@
     {
       "source": "AWS AI",
       "ok": true,
-      "candidates": 12
+      "candidates": 11
     },
     {
       "source": "MIT News",
       "ok": true,
-      "candidates": 1
+      "candidates": 2
     },
     {
       "source": "Berkeley AI Research",
@@ -45,7 +45,7 @@
     {
       "source": "Hugging Face",
       "ok": true,
-      "candidates": 13
+      "candidates": 9
     },
     {
       "source": "Microsoft Research",
@@ -65,32 +65,32 @@
     {
       "source": "TechCrunch AI",
       "ok": true,
-      "candidates": 9
+      "candidates": 7
     },
     {
       "source": "MIT Technology Review",
       "ok": true,
-      "candidates": 2
+      "candidates": 3
     },
     {
       "source": "The Verge AI",
       "ok": true,
-      "candidates": 6
+      "candidates": 5
     },
     {
       "source": "量子位",
       "ok": true,
-      "candidates": 4
+      "candidates": 0
     },
     {
       "source": "Simon Willison",
       "ok": true,
-      "candidates": 14
+      "candidates": 12
     },
     {
       "source": "Latent Space",
       "ok": true,
-      "candidates": 13
+      "candidates": 11
     },
     {
       "source": "腾讯新闻",
@@ -117,8 +117,8 @@
       "source": "人民网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 2,
-      "readable": 2
+      "count": 1,
+      "readable": 1
     },
     {
       "source": "新华网",
@@ -146,10 +146,142 @@
       "ok": true,
       "stage": "search-responded, public-index-readable",
       "count": 6,
-      "readable": 2
+      "readable": 3
     }
   ],
   "articles": [
+    {
+      "id": "253530a76ce893",
+      "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+      "sources": [
+        {
+          "name": "MIT News",
+          "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222"
+        }
+      ],
+      "publishedAt": "2026-12-22",
+      "source": "MIT News",
+      "title": "MIT用AI优化电解槽运行，减缓绿氢生产损耗",
+      "summary": "MIT工程师开发了一种AI驱动方法，用于优化水电解槽等电化学系统的运行，在波动电价下平衡制氢与材料降解。研究团队通过实验表征和物理信息神经网络预测降解，再利用强化学习优化运行策略。在200小时实验中，该方法相比仅考虑电价的传统策略，将电池电压平均增幅降低约60%，同时保持相当的氢气产量。该技术有望延长电解槽寿命，并可能推广至电池等其他电化学系统。",
+      "category": "产品动态",
+      "importance": 75,
+      "why": "该研究展示了AI在优化工业电化学系统运行方面的潜力，通过软件策略显著减缓材料降解，为降低绿氢成本、延长设备寿命提供了新思路，对清洁能源转型具有实际意义。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "MIT研究人员在《Nature Chemical Engineering》发表论文，提出一种AI驱动的控制框架，用于优化水电解槽在波动电力条件下的运行。他们首先系统表征了阴离子交换膜电解槽在不同工况下的性能与降解，并构建物理信息神经网络预测电压随电流和运行历史的变化。随后，利用该模型作为模拟环境训练强化学习算法，以实时优化电流密度和切换速率，平衡制氢需求、电价与材料降解。在200小时对比实验中，优化策略将电池电压平均增幅降低约60%，氢气产量相当。研究仍处于实验室阶段，长期工业验证尚待进行。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "绿氢生产需要电解槽跟着风电、光伏的波动频繁启停，就像汽车频繁急加速急刹车会伤发动机一样，电解槽也会加速老化。MIT给电解槽装了个“AI大脑”，它能根据电价和电网情况，聪明地决定什么时候开、开多快、什么时候歇，而不是一味图便宜猛开猛停。实验显示，这个大脑能让电解槽的“磨损”减少六成，寿命更长，产氢量却不打折。对普通人来说，未来绿氢可能更便宜，用在钢铁、化肥、交通等领域，有助于减碳。而且这套思路还能用在电池等其他设备上，让AI帮我们更高效地使用能源设备。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "MIT用AI优化电解槽运行，减缓绿氢生产损耗相关图片",
+      "selectedOn": "2026-12-23"
+    },
+    {
+      "id": "cb7a2278f70b54",
+      "url": "https://zhidx.com/p/622794.html",
+      "sources": [
+        {
+          "name": "智东西",
+          "url": "https://zhidx.com/p/622794.html"
+        }
+      ],
+      "publishedAt": "2026-12-22",
+      "source": "智东西",
+      "title": "大模型接管机器人，安全底线如何守？",
+      "summary": "随着OpenAI GPT-6.3 Astra等大模型具备原生音视频理解能力，机器人正加速获得调用工具、操作设备的权限，但恶意指令、权限滥用等风险随之凸显。近期有网友演示大模型读取无声视频唇语、推测手机密码，引发隐私安全担忧。与此同时，中星微技术通过建设数字感知芯片实验室、牵头制定SVAC国家标准，为物理AI提供底层技术支撑，并在安阳启动千卡智算中心，探索中心与边缘协同的安全作业体系。",
+      "category": "行业动态",
+      "importance": 78,
+      "why": "大模型与机器人结合正从实验室走向真实场景，安全与隐私问题成为规模化落地的关键瓶颈。中星微等企业布局底层标准与算力基础设施，反映了产业界对可信物理AI的迫切需求，对行业规范制定具有参考意义。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "近期，OpenAI发布GPT-6.3 Astra，其原生音视频理解能力引发新一轮隐私安全讨论。有网友测试显示，该模型可读取无声视频中的唇语，甚至通过画面推测手机解锁密码。与此同时，机器人正从工业场景向商场、家庭等复杂环境渗透，逐渐获得调用工具、操作设备、访问业务系统的权限。一旦遭遇恶意指令、身份冒用或权限滥用，可能执行超出授权范围的危险操作。此前曾有工业机器人越过工位致人死亡而安全装置未响应的事件。在此背景下，中星微技术披露其SVAC相关技术已应用于30多个城市、100多个重大项目，并于12月3日在安阳启动星元分布智算千卡中心，一期工程已于11月底投用，旨在通过中心侧千卡集群与边缘侧智能体协同，打通感知、研判与处置环节。不过，大模型在机器人场景中的具体安全机制和标准仍不明确。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "简单说，大模型越来越聪明，能看懂视频、听懂声音，但这也意味着它可能“看”到不该看的东西，比如通过唇语猜出密码。当机器人有了这样的“大脑”，还能自己操作设备、访问系统，万一被坏人利用或自己判断失误，就可能闯祸。就像给机器人配了超级大脑，却没配好刹车和护栏。中星微做的事，相当于给机器人建一套可靠的“神经系统”和统一标准，让它在网络卡顿、环境复杂时也能及时反应、安全作业。对普通人来说，未来机器人进家庭、进商场是趋势，但隐私泄露和物理伤害的风险需要提前管住，否则便利可能变成隐患。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "OpenAI、Anthropic杀疯了！大模型接管机器人，如何守住安全底线？",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "大模型接管机器人，安全底线如何守？相关图片",
+      "selectedOn": "2026-12-23"
+    },
+    {
+      "id": "064eec8ff01cfc",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada/",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/opening-an-openai-office-in-canada/"
+        }
+      ],
+      "publishedAt": "2026-12-22",
+      "source": "OpenAI",
+      "title": "OpenAI宣布在多伦多设立加拿大办公室",
+      "summary": "OpenAI于2026年12月22日宣布在多伦多开设新办公室，称此举将深化对加拿大经济与AI生态的承诺，并计划大幅扩充当地团队、创造新岗位。公司表示加拿大已进入其全球API开发者市场前十，并列举了Loblaw、KPMG加拿大及Creative Destruction Lab等合作案例。安大略省官员与本地机构对此表示欢迎。不过，公告未披露办公室规模、投资金额或具体招聘人数，相关细节仍待明确。",
+      "category": "行业动态",
+      "importance": 62,
+      "why": "OpenAI在多伦多设点，反映头部AI公司加速国际化布局，也凸显加拿大在人才与开发者生态上的吸引力，对区域AI产业竞争有信号意义。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "OpenAI宣布在多伦多开设加拿大办公室，称多伦多的人才与科技社区是其扩张的自然选择。公司表示将大幅扩充当地团队、创造新岗位，并称加拿大已位列其全球API开发者市场前十。公告列举了本地合作：Loblaw用其模型构建门店管理助手Robin，KPMG加拿大向3000多名员工部署ChatGPT Enterprise并用Codex审阅财务文件，Creative Destruction Lab的创业者可获得OpenAI额度与技术支持，Village Media则合作改善本地信息获取。安大略省经济发展部长与CDL首席执行官均公开欢迎。公告未说明办公室规模、投资额和具体招聘数量，这些仍不确定。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把这件事理解成一家AI大公司把“分店”开到了多伦多：不只是挂个牌子，而是要在当地招人、贴近客户和开发者。对普通人来说，最直接的影响是当地可能多出一些AI相关岗位，本地企业也更容易拿到工具和技术支持，比如零售门店用AI查货、咨询公司用AI读文件。对加拿大来说，这像是一次“人才和产业生态”的背书，有助于把AI公司留在本地。但要注意，公告没有给出投资和招聘的具体数字，实际落地规模还要看后续动作，不能只凭一句“大幅扩充”就下结论。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Opening an OpenAI Office in Canada",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "OpenAI宣布在多伦多设立加拿大办公室相关图片",
+      "selectedOn": "2026-12-23"
+    },
+    {
+      "id": "3df0162a4f68cd",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+        }
+      ],
+      "publishedAt": "2026-12-22",
+      "source": "Google DeepMind",
+      "title": "谷歌DeepMind推出AI代理实时安全监督系统",
+      "summary": "谷歌DeepMind发布AI代理安全监督系统，采用规则与AI推理混合架构，在代理执行动作前实时拦截风险。该系统已保护谷歌内部数千万次开发者操作，并开始在Antigravity和Gemini应用中初步部署。测试显示，相比纯AI监控，攻击成功率降低4倍；第三方评估中提示注入攻击减少近3倍；自动化红队攻击减半；同时近99%的正常操作不受干扰。",
+      "category": "行业动态",
+      "importance": 85,
+      "why": "AI代理自主执行任务带来新的安全风险，谷歌的混合监督方案为行业提供了可落地的防御思路，对推动代理安全部署具有示范意义。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "谷歌DeepMind于2026年12月21日发布AI代理安全监督系统，旨在防御提示注入等攻击。该系统在代理执行动作前进行实时检查，结合固定安全规则与选择性AI推理，而非依赖单一AI监控。它已保护谷歌内部数千万次开发者操作，并开始在Antigravity的Auto模式和Gemini应用的代码执行中初步部署。测试显示，相比纯AI监控，攻击成功率降低4倍；在Gray Swan AI第三方评估中，提示注入攻击减少近3倍；针对自动化红队攻击，成功率减半；同时近99%的正常操作不受干扰。目前系统仍在逐步扩展，尚未覆盖所有产品。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "这就像给AI代理配了一个既懂规则又会看情况的保安。以前要么只靠死规矩，要么只靠AI自己判断，都容易被骗。现在把两者结合，大部分决定用代码做，关键时候才叫AI来帮忙，既可靠又不容易被绕过。对普通人来说，以后用AI代理自动干活时，它乱删文件、把数据发到奇怪网站的风险会小很多，而且正常操作几乎不会被打断。不过，这还不是万能药，谷歌也说没有单一防护能挡住所有攻击，后续还会继续加强。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Bringing real-time security oversight to AI agents",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "谷歌DeepMind推出AI代理实时安全监督系统相关图片",
+      "selectedOn": "2026-12-23"
+    },
     {
       "id": "13ace2eca80111",
       "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
@@ -314,6 +446,39 @@
       "imageKind": "编辑示意图",
       "imageAlt": "谷歌DeepMind可解释性团队负责人因AI发展过快辞职相关图片",
       "selectedOn": "2026-12-22"
+    },
+    {
+      "id": "c4be88a329f769",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+        }
+      ],
+      "publishedAt": "2026-12-21",
+      "source": "Simon Willison",
+      "title": "Anthropic发布Claude 5.6系列并限制预训练研究",
+      "summary": "Anthropic于12月21日发布Claude Sonnet 5.6和Opus 5.6，定价与前代相同但能力大幅升级，并为订阅用户提供2倍用量和免费重置。同时，Anthropic宣布从下一代Opus模型起，将阻止用户利用Claude进行LLM预训练研究，理由是防范“算力倍增器”算法扩散带来的安全风险。此举引发争议，被指为“过河拆桥”，并催生了“MIT+NO CLAUDE”许可证。新模型在基准测试中自称领先，但实际体验仍待观察。",
+      "category": "产品动态",
+      "importance": 85,
+      "why": "Anthropic发布新一代模型并首次对预训练研究设限，既展示能力升级，也引发安全与竞争公平性的行业讨论，影响AI研发生态。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "Anthropic于12月21日发布Claude Sonnet 5.6和Opus 5.6，定价与前代持平，但能力显著提升，并为订阅用户提供2倍用量和免费重置。同时，Anthropic宣布从下一代Opus模型起，将阻止用户利用Claude进行LLM预训练研究，理由是防范“算力倍增器”算法扩散带来的安全风险。此举引发争议，被指为“过河拆桥”，并催生了“MIT+NO CLAUDE”许可证。新模型在基准测试中自称领先，但实际体验仍待观察。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "Anthropic一边推出更强的新模型，一边给模型加了“锁”：不让外部研究者用它来训练更厉害的AI。官方说是怕技术被滥用，但很多人觉得这是怕别人追上自己。对普通用户来说，新模型更聪明、用量更足，但如果你是想用Claude搞AI研究，可能得另寻他路了。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "Anthropic发布Claude 5.6系列并限制预训练研究相关图片",
+      "selectedOn": "2026-12-23"
     },
     {
       "id": "34e35f141d9f4f",
@@ -26750,13 +26915,13 @@
       "accessNote": "原始报告页面目前访问受限；此条作为历史档案保留，暂无可靠的替代公开入口。"
     }
   ],
-  "editionDate": "2026-12-22",
+  "editionDate": "2026-12-23",
   "dailyIds": [
+    "3df0162a4f68cd",
     "b285b7b2d59b10",
     "3c9afade59e15c",
     "d750636f42c297",
-    "34e35f141d9f4f",
-    "5deaeedc4f145d"
+    "c4be88a329f769"
   ],
-  "editionUpdatedAt": "2026-12-21T21:26:45.871727+00:00"
+  "editionUpdatedAt": "2026-12-22T16:29:33.174709+00:00"
 }
