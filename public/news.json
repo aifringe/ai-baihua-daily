@@ -1,11 +1,11 @@
 {
   "updatedAt": "2026-12-22T16:29:33.174709+00:00",
-  "lastCheckedAt": "2026-12-22T16:29:33.174709+00:00",
+  "lastCheckedAt": "2026-12-23T03:03:57.782377+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
       "ok": true,
-      "candidates": 13
+      "candidates": 15
     },
     {
       "source": "Google DeepMind",
@@ -25,7 +25,7 @@
     {
       "source": "AWS AI",
       "ok": true,
-      "candidates": 11
+      "candidates": 12
     },
     {
       "source": "MIT News",
@@ -75,17 +75,17 @@
     {
       "source": "The Verge AI",
       "ok": true,
-      "candidates": 5
+      "candidates": 6
     },
     {
       "source": "量子位",
       "ok": true,
-      "candidates": 0
+      "candidates": 1
     },
     {
       "source": "Simon Willison",
       "ok": true,
-      "candidates": 12
+      "candidates": 15
     },
     {
       "source": "Latent Space",
@@ -117,15 +117,15 @@
       "source": "人民网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 1,
-      "readable": 1
+      "count": 0,
+      "readable": 0
     },
     {
       "source": "新华网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 5,
-      "readable": 4
+      "count": 3,
+      "readable": 2
     },
     {
       "source": "温州网",
