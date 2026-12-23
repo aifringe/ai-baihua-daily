@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T03:04:11.747339+00:00",
+  "checkedAt": "2026-12-23T16:17:28.879638+00:00",
   "sources": [
     {
       "source": "腾讯新闻",
@@ -26,7 +26,7 @@
       "source": "人民网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 1,
+      "count": 2,
       "readable": 0
     },
     {
@@ -65,7 +65,7 @@
       "source": "腾讯新闻",
       "weight": 4,
       "feedExcerpt": "",
-      "discoveredAt": "2026-12-23T03:04:04.920849+00:00",
+      "discoveredAt": "2026-12-23T16:17:22.129952+00:00",
       "discoveryUrl": "https://news.qq.com/rain/a/20260511A05SDP00",
       "topic": "business",
       "state": "历史线索",
@@ -81,7 +81,7 @@
       "source": "微博",
       "weight": 4,
       "feedExcerpt": "",
-      "discoveredAt": "2026-12-23T03:04:04.932069+00:00",
+      "discoveredAt": "2026-12-23T16:17:21.860825+00:00",
       "discoveryUrl": "https://www.weibo.com/ttarticle/p/show?id=2309405313423797256285",
       "topic": "business",
       "state": "待人工核验",
@@ -93,7 +93,7 @@
       "source": "36氪",
       "weight": 4,
       "feedExcerpt": "",
-      "discoveredAt": "2026-12-23T03:04:04.939192+00:00",
+      "discoveredAt": "2026-12-23T16:17:21.879082+00:00",
       "discoveryUrl": "https://www.36kr.com/p/3868498998449415",
       "topic": "business",
       "state": "待人工核验",
@@ -105,7 +105,7 @@
       "source": "36氪",
       "weight": 4,
       "feedExcerpt": "",
-      "discoveredAt": "2026-12-23T03:04:07.337190+00:00",
+      "discoveredAt": "2026-12-23T16:17:23.591878+00:00",
       "discoveryUrl": "https://www.36kr.com/p/3747947088003588",
       "topic": "business",
       "state": "待人工核验",
@@ -117,7 +117,7 @@
       "source": "36氪",
       "weight": 4,
       "feedExcerpt": "",
-      "discoveredAt": "2026-12-23T03:04:08.365472+00:00",
+      "discoveredAt": "2026-12-23T16:17:24.589237+00:00",
       "discoveryUrl": "https://www.36kr.com/newsflashes/4045152038458502",
       "topic": "business",
       "state": "待人工核验",
@@ -288,7 +288,7 @@
       "source": "温州网",
       "weight": 4,
       "feedExcerpt": "",
-      "discoveredAt": "2026-12-23T03:04:09.698555+00:00",
+      "discoveredAt": "2026-12-23T16:17:26.556381+00:00",
       "discoveryUrl": "https://finance.66wz.com/system/2026/09/08/105835921.shtml",
       "topic": "business",
       "state": "待人工核验",
@@ -300,7 +300,7 @@
       "source": "人民网",
       "weight": 4,
       "feedExcerpt": "",
-      "discoveredAt": "2026-12-23T03:04:05.182169+00:00",
+      "discoveredAt": "2026-12-23T16:17:23.290847+00:00",
       "discoveryUrl": "https://zj.people.com.cn/n2/2026/0323/c228592-41531254.html",
       "topic": "business",
       "state": "待人工核验",
@@ -312,7 +312,7 @@
       "source": "新华网",
       "weight": 4,
       "feedExcerpt": "",
-      "discoveredAt": "2026-12-23T03:04:07.140058+00:00",
+      "discoveredAt": "2026-12-23T16:17:23.775393+00:00",
       "discoveryUrl": "https://www1.xinhuanet.com/fortune/20260321/943f6293dbe14f918ef29a481d12a6d0/c.html",
       "topic": "business",
       "state": "历史线索",
@@ -599,7 +599,7 @@
       "source": "新华网",
       "weight": 4,
       "feedExcerpt": "",
-      "discoveredAt": "2026-12-23T03:04:06.527390+00:00",
+      "discoveredAt": "2026-12-23T16:17:23.073207+00:00",
       "discoveryUrl": "https://www.news.cn/tech/",
       "topic": "business",
       "publishedAt": "2026-12-14",
@@ -708,6 +708,18 @@
       "bodyExcerpt": "中餐馆早已遍布世界，但在不少海外消费者眼中，中餐仍常与唐人街餐馆、外卖炒饭和廉价快餐联系在一起。中国菜不缺丰富的味道，缺的是把味道转化为国际消费者熟悉、认可并愿意持续消费的品牌体系。 法餐的发展提供了一个值得观察的样本。它走向世界，并非只靠几道名菜，而是逐步把烹饪技艺发展为专业标准和完整的用餐体验。19世纪末，法国厨师奥古斯特·埃斯科菲耶推动厨房分工和餐饮服务规范化，并于1903年出版《烹饪指南》",
       "textLength": 1015,
       "contentHash": "52dfd79275d5e5106769ac017dc142b12f4c0cb71f9e0a6c28f06ddbc9b75c1f"
+    },
+    {
+      "originalTitle": "建设全球OPC创业首选地，上海发布OPC“沪十条”",
+      "url": "https://sh.people.com.cn/n2/2026/1223/c134768-41787734.html",
+      "source": "人民网",
+      "weight": 4,
+      "feedExcerpt": "",
+      "discoveredAt": "2026-12-23T16:17:22.232386+00:00",
+      "discoveryUrl": "https://www.people.com.cn/",
+      "topic": "business",
+      "state": "待人工核验",
+      "reason": "访问规则未确认或不允许自动读取"
     }
   ]
 }
