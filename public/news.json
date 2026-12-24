@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-23T16:17:14.414391+00:00",
-  "lastCheckedAt": "2026-12-24T03:00:39.109964+00:00",
+  "lastCheckedAt": "2026-12-24T10:05:08.668734+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
@@ -9,7 +9,8 @@
     },
     {
       "source": "Google DeepMind",
-      "ok": false
+      "ok": true,
+      "candidates": 1
     },
     {
       "source": "Google AI",
@@ -79,7 +80,7 @@
     {
       "source": "量子位",
       "ok": true,
-      "candidates": 2
+      "candidates": 3
     },
     {
       "source": "Simon Willison",
@@ -89,7 +90,7 @@
     {
       "source": "Latent Space",
       "ok": true,
-      "candidates": 11
+      "candidates": 12
     },
     {
       "source": "腾讯新闻",
@@ -116,8 +117,8 @@
       "source": "人民网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 3,
-      "readable": 2
+      "count": 2,
+      "readable": 1
     },
     {
       "source": "新华网",
