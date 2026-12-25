@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-24T19:23:46.083196+00:00",
-  "lastCheckedAt": "2026-12-25T09:52:59.350153+00:00",
+  "updatedAt": "2026-12-25T19:11:46.708513+00:00",
+  "lastCheckedAt": "2026-12-25T19:11:46.708513+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
       "ok": true,
-      "candidates": 14
+      "candidates": 9
     },
     {
       "source": "Google DeepMind",
@@ -14,17 +14,17 @@
     {
       "source": "Google AI",
       "ok": true,
-      "candidates": 2
+      "candidates": 1
     },
     {
       "source": "Google Research",
       "ok": true,
-      "candidates": 2
+      "candidates": 0
     },
     {
       "source": "AWS AI",
       "ok": true,
-      "candidates": 13
+      "candidates": 12
     },
     {
       "source": "MIT News",
@@ -39,12 +39,12 @@
     {
       "source": "Apple Machine Learning",
       "ok": true,
-      "candidates": 1
+      "candidates": 0
     },
     {
       "source": "Hugging Face",
       "ok": true,
-      "candidates": 3
+      "candidates": 2
     },
     {
       "source": "Microsoft Research",
@@ -74,7 +74,7 @@
     {
       "source": "The Verge AI",
       "ok": true,
-      "candidates": 5
+      "candidates": 4
     },
     {
       "source": "量子位",
@@ -84,12 +84,12 @@
     {
       "source": "Simon Willison",
       "ok": true,
-      "candidates": 12
+      "candidates": 11
     },
     {
       "source": "Latent Space",
       "ok": true,
-      "candidates": 8
+      "candidates": 6
     },
     {
       "source": "腾讯新闻",
@@ -282,6 +282,39 @@
       "selectedOn": "2026-12-24"
     },
     {
+      "id": "51a741208226a7",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+        }
+      ],
+      "publishedAt": "2026-12-23",
+      "source": "The Verge AI",
+      "title": "Claude 5.6数学能力遭过度限制引争议",
+      "summary": "Anthropic发布Claude Opus 5.6与Sonnet 5.6后，以防范破解加密为由对密码学、数论、复杂度理论等数学领域设置保守安全限制。数学家反馈，Opus 5.6频繁拒绝正常数学问题，有人被降级至旧模型，MathArena基准测试中约半数问题遭拒答。Anthropic承认限制偏严，称宁可先严格再逐步收窄，但未给出时间表。",
+      "category": "产品动态",
+      "importance": 78,
+      "why": "事件反映前沿AI模型在安全与可用性之间的张力：厂商为防加密风险大范围限制数学能力，却误伤正常科研，可能影响AI在数学研究中的信任与采用。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "Anthropic在发布Claude Opus 5.6和Sonnet 5.6时，对密码学、数论、复杂度理论、量子算法及部分代数几何、组合数学研究设置了“保守”安全限制，并阻止模型协助预训练新AI模型。多伦多大学Daniel Litt称询问算术几何问题后被降级至Opus 5.5；MIT的Ryan Williams称20多个旧对话均无法通过Opus 5.6；波兰学者Bartosz Naskręcki称基础数论问题即被拦截。苏黎世联邦理工的Jasper Dekoninck在MathArena基准初步测试中发现约半数问题被拒答，认为分类器可能过宽。Anthropic承认限制会妨碍有价值工作，称宁可先严格再减少误报，但未说明收窄时间表。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "这就像给一把万能钥匙装上过于灵敏的警报器：为了防止有人拿它撬保险柜，结果连正常开门都被拦下。Anthropic担心AI在数学上取得突破后可能帮助破解互联网加密，所以先给最强模型套上大范围限制。但数学研究里很多题目与加密并无直接关系，研究者却被频繁拒答，等于花高价买了把“半残”工具。对普通人来说，短期看是科研效率受损；长期看，如果安全限制长期过宽，可能拖慢数学和密码学进步，也会让用户对AI厂商的安全策略产生不信任。厂商承诺以后会放宽，但何时放宽、放宽多少仍不确定。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Claude is refusing to do a ton of math now",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "Claude 5.6数学能力遭过度限制引争议相关图片",
+      "selectedOn": "2026-12-26"
+    },
+    {
       "id": "a7b3b58dee710d",
       "url": "https://www.qbitai.com/2026/12/519067.html",
       "sources": [
@@ -348,6 +381,43 @@
       "selectedOn": "2026-12-25"
     },
     {
+      "id": "8c6187c1440573",
+      "url": "https://openai.com/index/animating-worlds/",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/animating-worlds/"
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/voyager/"
+        }
+      ],
+      "publishedAt": "2026-12-23",
+      "source": "OpenAI",
+      "title": "OpenAI预览Voyager动画模型GPT-Ada",
+      "summary": "OpenAI发布Voyager计划下的动画能力预览，展示艺术家如何用AI创建并精修可编辑动画。首批模型GPT-Ada可编写代码并调用专业3D工具，生成角色、环境与镜头运动，且各元素可独立编辑。官方演示了布料物理、水下气泡、露珠表面张力、光线追踪等场景，并称可将动画世界转为可玩游戏。目前仅向部分企业和研究机构开放早期访问，未公布定价与全面开放时间。",
+      "category": "产品动态",
+      "importance": 78,
+      "why": "这是OpenAI首次系统展示生成式AI进入专业3D动画生产流程，强调可编辑性与物理模拟，可能改变动画和游戏制作方式，但尚处早期受限访问阶段。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "OpenAI公布Voyager项目下的动画能力预览，核心模型GPT-Ada能写代码并操作专业3D工具，生成角色、环境、材质和镜头运动。官方展示多段研究短片：红围巾飘向山羊角、冰下城市、露珠拉远至云中城市、锈蚀机器中的鸟巢、空间站坠入木星云层等，并给出代码片段说明艺术家可逐项修改。OpenAI称模型可模拟布料、流体、表面张力和光线路径，还能把动画场景改造成可玩游戏。该能力目前仅向部分企业和研究机构开放早期访问，未披露价格、完整模型列表或公开上线时间。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把GPT-Ada理解成一个会写代码的动画助手：你说“给山谷加场雨”或“让恐龙变成机械的”，它就去改场景、材质和镜头，而且改完还能继续手动调整，不是一次性生成死视频。对普通人来说，短期还摸不到，因为只给少数机构试用；但长期看，做动画、做游戏场景的门槛可能降低，小团队也能更快试错。不过演示片不等于成品工具，物理模拟是否稳定、版权和制作流程怎么接，都还要看后续开放情况。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Animating worlds",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "OpenAI预览Voyager动画模型GPT-Ada相关图片",
+      "selectedOn": "2026-12-26"
+    },
+    {
       "id": "05a303217c9ef2",
       "url": "https://openai.com/index/openai-safety-cases-update/",
       "sources": [
@@ -412,6 +482,39 @@
       "imageKind": "编辑示意图",
       "imageAlt": "AWS Quick集成Harvey法律AI连接器相关图片",
       "selectedOn": "2026-12-25"
+    },
+    {
+      "id": "fd11a2c641581e",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+        }
+      ],
+      "publishedAt": "2026-12-22",
+      "source": "TechCrunch AI",
+      "title": "印度非营利组织请求CCI阻止WhatsApp上的Muse",
+      "summary": "印度非营利组织“共同战斗协会”向印度竞争委员会（CCI）投诉，要求阻止Meta在WhatsApp上推广其AI助手Muse，除非Meta恢复第三方AI助手的访问权限。投诉称Meta利用WhatsApp在印度超5亿用户的支配地位，为自家AI提供不公平优势。Meta上周推出Muse，此前两天切断了第三方AI代理通过WhatsApp Business API的服务。CCI已确认收到投诉但尚未要求补充信息。Meta和CCI未回应置评请求。",
+      "category": "行业动态",
+      "importance": 75,
+      "why": "此案涉及全球对Meta限制第三方AI助手政策的监管审查，印度作为WhatsApp最大市场，其裁决可能影响AI助手竞争格局和平台开放政策。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "印度非营利组织“共同战斗协会”向印度竞争委员会（CCI）提交505页投诉，要求若Meta不恢复第三方AI助手对WhatsApp的访问，则应阻止Meta在印度推广其AI助手Muse。投诉称Meta利用WhatsApp在印度即时通讯市场的支配地位，为Muse在AI代理新兴市场提供不公平优势。Meta上周在印度推出Muse，而两天前刚切断第三方AI代理通过WhatsApp Business API服务客户。CCI已确认收到投诉，但尚未要求补充信息。Meta和CCI未回应置评请求。此前，英国CMA、欧盟委员会和巴西监管机构已就类似限制采取行动或展开调查。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "简单说，Meta在WhatsApp上只让自己的AI助手Muse服务用户，却把其他公司的AI助手挡在门外。印度一个消费者组织认为这不公平，要求监管机构要么让Meta重新开放平台，要么就别在印度推广Muse。这就像一家商场只允许自家店铺营业，却把其他品牌赶出去。对普通人来说，如果监管机构支持投诉，未来可能在WhatsApp上用到更多不同公司的AI助手；如果Meta胜出，用户的选择可能变少。目前印度监管机构刚收到投诉，尚未决定是否介入。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "印度非营利组织请求CCI阻止WhatsApp上的Muse相关图片",
+      "selectedOn": "2026-12-26"
     },
     {
       "id": "253530a76ce893",
@@ -546,6 +649,43 @@
       "selectedOn": "2026-12-23"
     },
     {
+      "id": "66b63f25964e89",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
+        }
+      ],
+      "publishedAt": "2026-12-21",
+      "source": "TechCrunch AI",
+      "title": "OpenAI放宽安全模型限制，推出GPT-6.2 Cyber",
+      "summary": "OpenAI于12月21日发布面向网络安全专业人员的GPT-6.2 Cyber模型，并放宽部分护栏限制，以帮助防御者应对LLM加剧的攻击浪潮。该模型在ExploitBench Plus测试中得分高于GPT-6.3 Astra、谷歌Gemini Titanium和Anthropic Claude Mythos 5.2，且能发现重大漏洞。OpenAI还计划扩大Daybreak Blue合作并启动密码学研究试点。但模型定价、补贴使用情况未披露，业界担忧AI安全成本转嫁。",
+      "category": "行业动态",
+      "importance": 85,
+      "why": "OpenAI首次为安全专业人员定制模型并放宽限制，直接回应LLM加剧攻击的行业痛点，同时引发AI安全成本与责任分配的讨论，对网络安全生态影响深远。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "OpenAI周一发布GPT-6.2 Cyber，专供Daybreak Red计划中经过审核的防御团队使用，并放宽了此前限制安全专家有效使用其模型的护栏。OpenAI评估显示，该模型在ExploitBench Plus测试中得分高于GPT-6.3 Astra、谷歌Gemini Titanium和Anthropic Claude Mythos 5.2；该测试考察模型能否将已知软件漏洞转化为针对Chrome浏览器的有效攻击。OpenAI称新模型可在极少人工指导下运行，其早期前身发现了“某主流移动操作系统的多个漏洞”，GPT-6.2 Cyber与GPT-6.3 Astra各自发现了Windows内核漏洞，在DeepBinary上估计赏金均超100万美元。OpenAI还计划扩大Daybreak Blue合作，并启动Daybreak for Cryptography试点，向精选研究人员开放高级模型。但公司未回应定价问题，也未说明9月承诺的10亿美元补贴使用情况。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "这就像消防队终于拿到了和纵火犯同款的工具，但得先通过背景审查。OpenAI给安全专家开了“后门”，让他们能用更少限制的AI去模拟攻击、找漏洞，而不是被护栏捆住手脚。好处是防御方不再赤手空拳对抗用开源模型搞破坏的黑客；隐忧是，AI公司既卖“火”又卖“灭火器”，安全成本可能变成普通企业的新税。微软CEO纳德拉就警告，别让企业每次模型升级都得额外付钱才能维持原有安全水平。对普通人来说，关键基础设施可能更安全，但最终账单或许会转嫁到服务价格上。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "OpenAI放宽安全模型限制，推出GPT-6.2 Cyber相关图片",
+      "selectedOn": "2026-12-26"
+    },
+    {
       "id": "13ace2eca80111",
       "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
       "sources": [
@@ -579,37 +719,37 @@
       "selectedOn": "2026-12-22"
     },
     {
-      "id": "b285b7b2d59b10",
-      "url": "https://openai.com/index/voyager/",
+      "id": "d6a857fefe9d04",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
       "sources": [
         {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/voyager/"
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
         }
       ],
       "publishedAt": "2026-12-21",
-      "source": "OpenAI",
-      "title": "OpenAI推出Voyager计划，GPT-Ada芯片设计能力突破",
-      "summary": "OpenAI于2026年12月21日宣布推出Voyager计划，旨在让企业和研究机构更早接触前沿AI能力，首个开放模型为GPT-Ada。该模型在芯片设计、GPU内核优化、3D内容生成和机器人等领域展现出显著进步：从零设计64位RISC-V CPU核心，90%的设计通过验证，平均吞吐量达参考核心的5倍；在GDPx基准测试中得分37.1，是Claude Fable 5.2的两倍多；优化Kimi K3.1-Pro内核，据SemiAnalysis验证，可将1亿美元硬件账单降至2800万美元。OpenAI表示将基于迭代部署原则，把合作中的学习成果尽快安全地推广给所有人。",
-      "category": "产品动态",
+      "source": "TechCrunch AI",
+      "title": "微软CEO批AI实验室制造网安危机再牟利",
+      "summary": "微软CEO萨提亚·纳德拉近日撰文批评前沿AI实验室，指责它们制造网络安全危机后又从中获利，并将此比作“从纵火犯手中买灭火器”。他呼吁实验室将更多精力投入防御性技术，如“设计即验证”，而非寻找漏洞。纳德拉还提出基础设施提供商应合作检测攻击，并设想以计算成本而非高利润令牌定价向防御者提供模型，但承认需行业标准与市场激励。此举与微软自身从OpenAI获得巨额收入形成反差，引发关注。",
+      "category": "行业动态",
       "importance": 85,
-      "why": "GPT-Ada在芯片设计、内核优化等硬核工程任务上实现代际跃升，可能大幅降低AI研发成本并加速硬件创新，对科技行业竞争格局产生深远影响。",
+      "why": "微软CEO公开批评AI实验室制造安全危机并牟利，直指行业核心矛盾，且微软自身深度绑定OpenAI，表态具有风向标意义，可能推动AI安全监管与行业自律讨论。",
       "sections": [
         {
           "heading": "发生了什么",
-          "text": "OpenAI推出Voyager计划，向合作企业开放前沿模型GPT-Ada。该模型在多项任务中表现突出：芯片设计方面，GPT-Ada从零设计64位RISC-V CPU核心，90%的设计在模拟中通过验证，平均吞吐量达参考核心的5倍；在GDPx芯片设计基准中得分37.1，远超Claude Fable 5.2的15.6。GPU内核优化方面，GPT-Ada帮助将GPT-6.3 Astra在Codex中的吞吐量提升超30%，并优化Kimi K3.1-Pro内核，据SemiAnalysis验证，可将1亿美元硬件账单降至2800万美元。此外，GPT-Ada还能生成可编辑的3D场景和游戏内容，并在机器人任务中展现泛化能力。OpenAI表示将基于迭代部署原则，把合作中的学习成果尽快安全地推广给所有人。"
+          "text": "微软CEO萨提亚·纳德拉在个人博客发文，批评前沿AI实验室制造网络安全危机后又从中获利，引用摩根大通CEO杰米·戴蒙“从纵火犯手中买灭火器”的比喻，称这反映了他最大的担忧：AI进步是否在破坏多于建设。他呼吁实验室将更多精力投入防御性技术，如“设计即验证”，而非寻找二进制漏洞，并警告若每次新模型发布都迫使企业增加安全支出，世界将陷入被动。纳德拉还提出基础设施提供商应合作检测和阻断源自其设施的攻击，并设想以计算成本而非高利润令牌定价向防御者提供前沿模型，但承认需行业标准与市场激励。文章未给出具体实施路径，且微软自身从OpenAI获得巨额收入，其商业 backlog 约45%来自OpenAI，立场存在内在张力。"
         },
         {
           "heading": "换成人话",
-          "text": "简单说，OpenAI新推出的GPT-Ada就像一个超级工程师，能自己设计芯片、优化软件，甚至做3D动画和游戏。以前需要团队花几天甚至几个月的工作，它几小时就能搞定，而且效果更好。比如它设计的芯片核心，性能是参考设计的5倍；它优化的软件能让1亿美元的硬件开销降到2800万。对普通人来说，这意味着未来AI产品可能更便宜、更强大，游戏和影视制作成本降低，创意门槛下降。但这也可能加剧科技巨头之间的竞争，小公司需要更快跟上。OpenAI通过Voyager计划先让部分企业试用，再逐步推广，确保安全可控。"
+          "text": "打个比方，AI实验室就像一边卖锁一边教人撬锁，然后告诉你必须买更贵的锁才安全。纳德拉看不下去了，说你们不能这么玩，得把心思多花在造更结实的锁上，而不是天天研究怎么撬锁。他还提议，卖锁的人应该联手抓小偷，并且锁的价格别定太高，让大家都买得起。这对普通人的影响是：如果AI安全只靠事后补救，我们每个人用的软件、银行账户、个人数据都可能越来越危险，而且安全成本最终会转嫁到消费者头上。纳德拉的喊话能否变成实际行动，还得看行业愿不愿意放弃这块“危机财”。"
         }
       ],
       "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
-      "originalTitle": "Introducing OpenAI Voyager",
-      "image": "./illustrations/product.svg",
+      "originalTitle": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "image": "./illustrations/industry.svg",
       "imageKind": "编辑示意图",
-      "imageAlt": "OpenAI推出Voyager计划，GPT-Ada芯片设计能力突破相关图片",
-      "selectedOn": "2026-12-22"
+      "imageAlt": "微软CEO批AI实验室制造网安危机再牟利相关图片",
+      "selectedOn": "2026-12-26"
     },
     {
       "id": "a6604a8e376976",
@@ -642,39 +782,6 @@
       "image": "./illustrations/industry.svg",
       "imageKind": "编辑示意图",
       "imageAlt": "TrendAI与AWS合作优化网络安全LLM训练与长上下文推理相关图片",
-      "selectedOn": "2026-12-22"
-    },
-    {
-      "id": "3c9afade59e15c",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
-        }
-      ],
-      "publishedAt": "2026-12-21",
-      "source": "OpenAI",
-      "title": "OpenAI发布GPT-6.2 Cyber，自主挖洞修漏洞",
-      "summary": "OpenAI于2026年12月21日发布GPT-6.2 Cyber，专攻自主网络安全研究，能发现漏洞、编写补丁并自我红队测试，甚至无需源代码即可分析二进制固件。在ExploitBench Plus测试中，其任意代码执行成功率达82.7%，远超Gemini Titanium的63.5%。该模型已用于发现操作系统、路由器、手机等设备的高危漏洞，并直接修补路由器固件。OpenAI通过Daybreak计划向部分客户开放，同时收紧账户安全与滥用监控。",
-      "category": "产品动态",
-      "importance": 85,
-      "why": "GPT-6.2 Cyber展示了AI在漏洞挖掘与自动修补上的突破，可能改变网络安全攻防格局，降低防御门槛，但也引发对AI被滥用的担忧。",
-      "sections": [
-        {
-          "heading": "发生了什么",
-          "text": "OpenAI发布GPT-6.2 Cyber，定位为最强网络安全模型，可自主发现漏洞、生成补丁并测试自身补丁的鲁棒性。在ExploitBench Plus上，其任意代码执行成功率达82.7%，高于Gemini Titanium的63.5%和Mythos 5.2的36.5%，且输出token数少五倍以上。模型在二进制分析和固件修补上表现突出，曾直接修补路由器固件，并在无源代码情况下发现操作系统、硬件安全设备、企业防火墙等漏洞。OpenAI通过Daybreak计划向Red客户开放GPT-6.2 Cyber，向Blue客户开放GPT-6 Astra和GPT-6.1 Sol的测试。同时，公司加强了账户安全、滥用监控和高风险活动拦截。目前部分漏洞细节已脱敏，与厂商的修复协调仍在进行中。"
-        },
-        {
-          "heading": "换成人话",
-          "text": "可以把GPT-6.2 Cyber想象成一个不知疲倦的安全专家，能自己翻看软件和固件的“黑盒”，找出隐藏的后门和漏洞，还能顺手把补丁打好，甚至自己模拟攻击来验证补丁是否牢靠。以前这类工作要靠安全研究员花几周甚至几个月，现在AI几小时就能完成。对普通人来说，这意味着未来手机、路由器、企业网络可能更快得到安全更新，被黑客攻破的风险降低。但另一方面，这种能力如果被坏人利用，也可能加速攻击。OpenAI因此只向经过审核的防御方开放，并加强监控，试图在攻防之间保持平衡。"
-        }
-      ],
-      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
-      "originalTitle": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "image": "./illustrations/product.svg",
-      "imageKind": "编辑示意图",
-      "imageAlt": "OpenAI发布GPT-6.2 Cyber，自主挖洞修漏洞相关图片",
       "selectedOn": "2026-12-22"
     },
     {
@@ -27244,7 +27351,7 @@
       "accessNote": "原始报告页面目前访问受限；此条作为历史档案保留，暂无可靠的替代公开入口。"
     }
   ],
-  "editionDate": "2026-12-25",
+  "editionDate": "2026-12-26",
   "dailyIds": [
     "3ff2213f55d0af",
     "05a303217c9ef2",
@@ -27252,5 +27359,5 @@
     "99bfe6a1aca0fd",
     "82d3a79dd2bc06"
   ],
-  "editionUpdatedAt": "2026-12-24T19:23:46.083196+00:00"
+  "editionUpdatedAt": "2026-12-25T19:11:46.708513+00:00"
 }
