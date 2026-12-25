@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-24T19:23:46.083196+00:00",
-  "lastCheckedAt": "2026-12-25T02:53:55.023069+00:00",
+  "lastCheckedAt": "2026-12-25T09:52:59.350153+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
@@ -9,8 +9,7 @@
     },
     {
       "source": "Google DeepMind",
-      "ok": true,
-      "candidates": 1
+      "ok": false
     },
     {
       "source": "Google AI",
@@ -80,7 +79,7 @@
     {
       "source": "量子位",
       "ok": true,
-      "candidates": 3
+      "candidates": 2
     },
     {
       "source": "Simon Willison",
