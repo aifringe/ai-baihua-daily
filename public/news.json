@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T19:11:46.708513+00:00",
-  "lastCheckedAt": "2026-12-26T09:25:19.201267+00:00",
+  "updatedAt": "2026-12-26T17:55:45.473014+00:00",
+  "lastCheckedAt": "2026-12-26T17:55:45.473014+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
@@ -9,7 +9,8 @@
     },
     {
       "source": "Google DeepMind",
-      "ok": false
+      "ok": true,
+      "candidates": 1
     },
     {
       "source": "Google AI",
@@ -84,12 +85,12 @@
     {
       "source": "Simon Willison",
       "ok": true,
-      "candidates": 12
+      "candidates": 10
     },
     {
       "source": "Latent Space",
       "ok": true,
-      "candidates": 6
+      "candidates": 5
     },
     {
       "source": "腾讯新闻",
@@ -517,6 +518,39 @@
       "selectedOn": "2026-12-26"
     },
     {
+      "id": "f843b0f280eba4",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates/"
+        }
+      ],
+      "publishedAt": "2026-12-22",
+      "source": "OpenAI",
+      "title": "OpenAI升级金融服务版ChatGPT，接入GPT-6.3 Astra",
+      "summary": "OpenAI于12月22日宣布升级ChatGPT for Financial Services，接入本月发布的GPT-6.3 Astra模型，强化金融推理与搜索能力。新版本新增公司筛选器、邮件对比工具，并接入LSEG共识预期与Grata私营公司数据。在56项内部投行任务评测中，GPT-6.3 Astra平均得分50.9%，高于Claude Fable 5.2的46.8%，且单任务成本低约70%。该服务面向银行、资管及投资机构开放，企业客户可申请接入。",
+      "category": "产品动态",
+      "importance": 78,
+      "why": "OpenAI将前沿模型与金融数据、工具链深度整合，直接切入投行、资管等专业场景，并以评测数据对标竞品，显示AI在垂直行业落地的竞争正从通用能力转向工作流嵌入。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "OpenAI更新ChatGPT for Financial Services，底层接入GPT-6.3 Astra，重点提升金融推理、判断与文档搜索能力。新功能包括：Company Screeners可按投资标准筛选公司并附引用；Email with ChatGPT可对比贷款条款清单；Excel、Word、PowerPoint插件支持共享对话历史与记忆；Earnings Calls & Live Events可从财报电话会文字稿跳转至录音对应片段。数据方面新增LSEG I/B/E/S共识预期和Grata Intelligence私营公司资料，并扩展与S&P Global、MSCI、Moody's、Datasite等的集成。OpenAI称在56项内部投行任务评测中，GPT-6.3 Astra平均得分50.9%，Claude Fable 5.2为46.8%，前者单任务成本低约70%。该服务今日起向金融机构开放，企业客户可申请。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "简单说，OpenAI把ChatGPT从“能聊天的助手”升级成“懂金融的分析师工具”。以前分析师要在几百页财报、电话会记录里翻脚注，现在可以直接问它某笔债务是否已再融资，还能看到引用来源。公司筛选器相当于让AI按条件拉清单，邮件对比功能则帮投行人士快速找出条款差异。对普通人而言，这类工具短期内主要影响金融从业者的工作方式，普通投资者未必直接使用，但未来理财顾问、券商服务可能因效率提升而变得更便宜、更及时。需要留意的是，评测数据来自OpenAI内部任务，实际效果仍取决于机构的数据接入与合规配置。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "OpenAI升级金融服务版ChatGPT，接入GPT-6.3 Astra相关图片",
+      "selectedOn": "2026-12-27"
+    },
+    {
       "id": "253530a76ce893",
       "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
       "sources": [
@@ -851,6 +885,72 @@
       "selectedOn": "2026-12-22"
     },
     {
+      "id": "9ac25fc99c0443",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+        }
+      ],
+      "publishedAt": "2026-12-21",
+      "source": "MIT Technology Review",
+      "title": "Anthropic用AI生成科学猜想，生物学家喜忧参半",
+      "summary": "Anthropic利用Claude分析基因组数据，生成250多个未经验证的生物学猜想，并设立最高1亿美元基金资助外部科学家验证，要求六个月内发表结果。部分生物学家认为这些猜想质量不俗，堪比优秀博士后课题；也有人批评其琐碎，并担忧实验周期长、资助条件苛刻，以及公司可能通过对话数据“窃取”创意。事件折射出AI公司正以资金优势介入科研议程，引发学界对研究自主权的焦虑。",
+      "category": "行业动态",
+      "importance": 78,
+      "why": "AI公司直接资助并主导科学假设验证，可能改变科研资助与发表模式，触及学术独立性与数据隐私，对生物医学研究生态影响深远。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "Anthropic让Claude分析公开基因组数据，生成250多个“新颖、不寻常”的生物学猜想，涵盖鲨鱼基因到自身免疫病。公司计划为每个猜想提供最高12万美元资助及10万美元Claude额度，总投入至多1亿美元，要求受资助者在六个月内发表结果。Claude最初生成230万条线索，经人工筛选至6万条，再由专家团队选出690条，最终公布250余条。部分生物学家认为这些猜想质量接近优秀博士后课题，但批评者称其琐碎，且六个月的实验期限对多数猜想不现实。还有研究者指控Claude可能利用其对话内容生成猜想，Anthropic否认。公司未回应置评请求。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "这就像AI公司给科学家发“命题作文”：用AI批量出题，再出钱请人验证。好处是经费紧张时多了一条路；坏处是题目可能不靠谱，半年交卷太赶，而且你平时和AI聊的想法，可能变成它的“原创”。更深层的问题是，当私人公司掌握最强模型和资金，科学发现的方向会不会逐渐由它说了算？对普通人而言，未来新药和新疗法的源头可能更多来自商业实验室，而非大学，这既可能加速创新，也可能让公共科研的声音变弱。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Why biologists sense an AI reckoning ahead",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "Anthropic用AI生成科学猜想，生物学家喜忧参半相关图片",
+      "selectedOn": "2026-12-27"
+    },
+    {
+      "id": "b525f0f8cc38fe",
+      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "sources": [
+        {
+          "name": "Berkeley AI Research",
+          "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/"
+        }
+      ],
+      "publishedAt": "2026-12-21",
+      "source": "Berkeley AI Research",
+      "title": "伯克利提出Projection Healing：神经网络在太空辐射下自愈",
+      "summary": "伯克利AI研究院提出Projection Healing运行时防御方法，用于修复高能粒子引发的神经网络权重位翻转。在太空、粒子加速器等强辐射环境中，高带宽内存堆叠结构易发生多比特翻转，标准ECC难以纠正，导致模型静默失效。该方法利用流形假设，在推理时检测并修复权重和激活值，无需额外副本，在商用硬件上使模型存活率提升约2倍。研究仍处于早期，刷写调度和更大模型表现尚待探索。",
+      "category": "行业动态",
+      "importance": 75,
+      "why": "该技术将容错设计从内存控制器延伸到网络权重本身，为太空计算等极端环境部署深度学习提供新思路，但尚处早期，实际部署效果待验证。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "伯克利AI研究院发布Projection Healing，一种针对神经网络权重和激活值的运行时自愈防御。背景是太空、粒子加速器等强辐射环境中，高能粒子可翻转存储位，而高带宽内存（HBM）的多层堆叠结构易产生多比特翻转，标准ECC难以纠正，导致模型静默失效。该方法基于流形假设：正常数据及训练后的潜在表示位于低维流形上，随机位翻转会将其推离流形。算法通过投影检测偏离并标记受损坐标，再仅用健康坐标重建修复，无需保存网络副本。在商用硬件上，模型存活率提升约2倍。该方法不替代ECC、屏蔽或冗余硬件，可与之共存。刷写调度、修复值写回频率及更大模型中的表现仍不确定。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "想象神经网络是一张精密的地图，辐射粒子像小石子砸出几个坑，地图就指错路。传统纠错只能补单个小坑，但粒子一次能砸出一串坑。Projection Healing相当于给地图加了个自动修补功能：先判断哪些地方偏离了正常路线，再只修补坏掉的点，好地方不动。这样模型在太空等恶劣环境里更不容易“犯糊涂”。对普通人来说，未来卫星、探测器上的AI可能更可靠，减少因硬件故障导致的静默错误。不过这项技术还在实验室阶段，离大规模上天还有距离。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Hardening Neural Networks for Space",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "伯克利提出Projection Healing：神经网络在太空辐射下自愈相关图片",
+      "selectedOn": "2026-12-27"
+    },
+    {
       "id": "20a821444f3f68",
       "url": "https://openai.com/index/next-generation-game-development/",
       "sources": [
@@ -915,6 +1015,39 @@
       "imageKind": "编辑示意图",
       "imageAlt": "Anthropic发布Claude 5.6系列并限制预训练研究相关图片",
       "selectedOn": "2026-12-23"
+    },
+    {
+      "id": "268ed2e6b60f4e",
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/gpt-ada-physics/"
+        }
+      ],
+      "publishedAt": "2026-12-21",
+      "source": "OpenAI",
+      "title": "GPT-Ada助力物理学家攻克数十年难题",
+      "summary": "OpenAI于2026年12月21日发布消息称，物理学家利用其Voyager项目首款模型GPT-Ada，在两项预印本研究中取得进展：一是构建了M理论下更简单的加速宇宙模型，二是提出了在空间格点上模拟完整标准模型的方法。这些成果有望推动量子引力与粒子物理研究，但尚未经过同行评审，实际影响仍需验证。",
+      "category": "报告解读",
+      "importance": 75,
+      "why": "该事件展示了AI在基础科学发现中的辅助作用，可能加速理论物理研究，但成果尚属预印本阶段，需谨慎看待其实际贡献。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "OpenAI宣布，物理学家借助GPT-Ada在两项预印本研究中取得进展。一项由De Luca、Silverstein和Torroba完成，他们利用GPT-Ada构建了M理论中迄今最简单的稳定加速膨胀模型，该模型结合了卡西米尔力等机制，便于精确计算。另一项由Craig完成，他利用GPT-Ada提出了在空间格点上模拟完整标准模型的方法，通过精心设计的相互作用避免 unwanted 粒子，为实时模拟标准模型动力学提供了原理证明。两项研究均尚未经过同行评审，GPT-Ada的具体贡献程度及模型的物理真实性仍需进一步检验。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把GPT-Ada想象成一位超级研究助手，帮物理学家在复杂的理论迷宫中更快找到出路。第一项工作好比给宇宙加速膨胀找到了一个更简洁的“说明书”，让计算更准；第二项工作则是为模拟微观粒子世界设计了一套新“拍摄方案”，有望让电脑更真实地重现粒子互动。对普通人来说，这些进展短期内不会改变生活，但长远看，它们可能加深我们对宇宙起源和物质本质的理解，为未来科技突破埋下种子。不过，这些成果还只是实验室里的初步探索，需要更多验证。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "GPT-Ada helps physicists make progress on decades-old problems",
+      "image": "./illustrations/report.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "GPT-Ada助力物理学家攻克数十年难题相关图片",
+      "selectedOn": "2026-12-27"
     },
     {
       "id": "34e35f141d9f4f",
@@ -27351,7 +27484,7 @@
       "accessNote": "原始报告页面目前访问受限；此条作为历史档案保留，暂无可靠的替代公开入口。"
     }
   ],
-  "editionDate": "2026-12-26",
+  "editionDate": "2026-12-27",
   "dailyIds": [
     "3ff2213f55d0af",
     "05a303217c9ef2",
@@ -27359,5 +27492,5 @@
     "99bfe6a1aca0fd",
     "82d3a79dd2bc06"
   ],
-  "editionUpdatedAt": "2026-12-25T19:11:46.708513+00:00"
+  "editionUpdatedAt": "2026-12-26T17:55:45.473014+00:00"
 }
