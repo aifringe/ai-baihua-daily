@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T17:55:45.473014+00:00",
-  "lastCheckedAt": "2026-12-26T17:55:45.473014+00:00",
+  "updatedAt": "2026-12-27T02:14:48.045138+00:00",
+  "lastCheckedAt": "2026-12-27T02:14:48.045138+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
@@ -9,8 +9,7 @@
     },
     {
       "source": "Google DeepMind",
-      "ok": true,
-      "candidates": 1
+      "ok": false
     },
     {
       "source": "Google AI",
@@ -65,7 +64,7 @@
     {
       "source": "TechCrunch AI",
       "ok": true,
-      "candidates": 10
+      "candidates": 8
     },
     {
       "source": "MIT Technology Review",
@@ -90,7 +89,7 @@
     {
       "source": "Latent Space",
       "ok": true,
-      "candidates": 5
+      "candidates": 6
     },
     {
       "source": "腾讯新闻",
@@ -117,8 +116,8 @@
       "source": "人民网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 2,
-      "readable": 1
+      "count": 0,
+      "readable": 0
     },
     {
       "source": "新华网",
@@ -27492,5 +27491,5 @@
     "99bfe6a1aca0fd",
     "82d3a79dd2bc06"
   ],
-  "editionUpdatedAt": "2026-12-26T17:55:45.473014+00:00"
+  "editionUpdatedAt": "2026-12-27T02:14:48.045138+00:00"
 }
