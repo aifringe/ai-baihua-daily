@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T02:14:48.045138+00:00",
-  "lastCheckedAt": "2026-12-27T02:14:48.045138+00:00",
+  "updatedAt": "2026-12-27T09:48:01.045212+00:00",
+  "lastCheckedAt": "2026-12-27T09:48:01.045212+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
@@ -9,7 +9,8 @@
     },
     {
       "source": "Google DeepMind",
-      "ok": false
+      "ok": true,
+      "candidates": 1
     },
     {
       "source": "Google AI",
@@ -79,7 +80,7 @@
     {
       "source": "量子位",
       "ok": true,
-      "candidates": 2
+      "candidates": 1
     },
     {
       "source": "Simon Willison",
@@ -27491,5 +27492,5 @@
     "99bfe6a1aca0fd",
     "82d3a79dd2bc06"
   ],
-  "editionUpdatedAt": "2026-12-27T02:14:48.045138+00:00"
+  "editionUpdatedAt": "2026-12-27T09:48:01.045212+00:00"
 }
