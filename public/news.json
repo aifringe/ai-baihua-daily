@@ -1,15 +1,16 @@
 {
-  "updatedAt": "2026-12-28T10:50:39.043692+00:00",
-  "lastCheckedAt": "2026-12-28T10:50:39.043692+00:00",
+  "updatedAt": "2026-12-28T23:12:13.533986+00:00",
+  "lastCheckedAt": "2026-12-28T23:12:13.533986+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
       "ok": true,
-      "candidates": 9
+      "candidates": 5
     },
     {
       "source": "Google DeepMind",
-      "ok": false
+      "ok": true,
+      "candidates": 2
     },
     {
       "source": "Google AI",
@@ -24,7 +25,7 @@
     {
       "source": "AWS AI",
       "ok": true,
-      "candidates": 12
+      "candidates": 9
     },
     {
       "source": "MIT News",
@@ -34,7 +35,7 @@
     {
       "source": "Berkeley AI Research",
       "ok": true,
-      "candidates": 2
+      "candidates": 0
     },
     {
       "source": "Apple Machine Learning",
@@ -44,7 +45,7 @@
     {
       "source": "Hugging Face",
       "ok": true,
-      "candidates": 2
+      "candidates": 0
     },
     {
       "source": "Microsoft Research",
@@ -64,17 +65,17 @@
     {
       "source": "TechCrunch AI",
       "ok": true,
-      "candidates": 9
+      "candidates": 8
     },
     {
       "source": "MIT Technology Review",
       "ok": true,
-      "candidates": 2
+      "candidates": 1
     },
     {
       "source": "The Verge AI",
       "ok": true,
-      "candidates": 4
+      "candidates": 5
     },
     {
       "source": "量子位",
@@ -84,12 +85,12 @@
     {
       "source": "Simon Willison",
       "ok": true,
-      "candidates": 11
+      "candidates": 8
     },
     {
       "source": "Latent Space",
       "ok": true,
-      "candidates": 6
+      "candidates": 5
     },
     {
       "source": "腾讯新闻",
@@ -116,7 +117,7 @@
       "source": "人民网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 1,
+      "count": 0,
       "readable": 0
     },
     {
@@ -150,6 +151,105 @@
   ],
   "articles": [
     {
+      "id": "bb655b0433d72e",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "sources": [
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+        }
+      ],
+      "publishedAt": "2026-12-28",
+      "source": "Google AI",
+      "title": "谷歌搜索AI模式新增新年目标管理工具",
+      "summary": "谷歌在2026年12月28日发布博客，介绍Google Search和AI Mode帮助用户坚持2027年新年决心的六种方式。用户可通过AI Mode连接Google Wallet、Calendar、YouTube Music等工具，制定健身计划、生成预算餐单、追踪旅行价格、管理个人财务，并利用Google Translate练习语言、Search Live获取实时烹饪指导。这些功能旨在将新年计划转化为可执行行动，但部分功能仅限美国地区，且依赖用户主动授权连接账户。",
+      "category": "产品动态",
+      "importance": 65,
+      "why": "谷歌将AI搜索从信息查询延伸至个人目标管理，整合支付、日历、翻译等生态工具，反映AI助手向生活场景渗透的趋势，对用户习惯和行业竞争有参考意义。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "谷歌于2026年12月28日发布官方博客，宣布在Google Search的AI Mode中推出一系列新工具，帮助用户落实2027年新年决心。具体包括：在美国地区，用户可选择将Google Wallet连接至AI Mode中的Personal Intelligence（可选通过Plaid关联账户），以规划财务里程碑、审计订阅并优化信用卡奖励；使用AI Mode中的Canvas创建定制健身计划，并连接YouTube Music生成锻炼歌单；通过AI Mode查找本地课程（如网球或烹饪课）并连接Google Calendar安排时间；在Google Translate中创建听说练习；利用Google Flights的AI航班优惠和AI Mode追踪机票价格、查询积分里程或直接预订酒店；在AI Mode中输入提示生成膳食计划和购物清单，或使用Search Live通过摄像头获取实时厨房指导。博客未说明这些功能的全球可用性、数据隐私细节及具体上线时间，部分功能明确标注仅限美国。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "简单说，谷歌想让搜索框变成你的新年计划管家。以前你搜“怎么减肥”只能得到一堆文章，现在AI Mode能直接帮你排训练表、列购物清单、盯机票价格，甚至提醒你哪些订阅在乱扣钱。这就像请了个免费助理，把“我想省钱、想运动、想旅行”这些空话变成具体步骤。对普通人来说，好处是省事，不用在多个App间来回切换；但前提是你得愿意把钱包、日历等数据授权给谷歌，而且部分功能目前只有美国用户能用。另外，AI生成的计划是否靠谱、隐私如何保护，仍是需要留意的问号。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "6 ways to stick to your 2027 resolutions with Search",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "谷歌搜索AI模式新增新年目标管理工具相关图片",
+      "selectedOn": "2026-12-29"
+    },
+    {
+      "id": "e866f46456a6f4",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "sources": [
+        {
+          "name": "AWS AI",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/"
+        }
+      ],
+      "publishedAt": "2026-12-28",
+      "source": "AWS AI",
+      "title": "AWS推出Bedrock托管OpenAI智能体预览",
+      "summary": "AWS发布Amazon Bedrock Managed Agents for OpenAI预览版，旨在简化基于OpenAI模型的长时运行智能体构建。该服务托管智能体循环（基于OpenAI Codex harness），推理与会话状态保留在Bedrock，工具执行在用户可控环境，并集成IAM与CloudTrail审计。用户只需提供指令、工具和环境，即可处理多步骤任务，如发票核对。目前为预览阶段，具体定价与区域可用性未公布。",
+      "category": "产品动态",
+      "importance": 75,
+      "why": "AWS将OpenAI智能体循环作为托管服务提供，降低企业构建长时运行智能体的运维门槛，同时保持工具与数据控制权，可能加速智能体在财务、合同等场景的落地。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "AWS于2026年12月28日推出Amazon Bedrock Managed Agents for OpenAI（BMA）预览版。该服务在Bedrock上托管OpenAI的Codex harness，即智能体循环，负责调用模型、执行工具、维护会话状态和压缩上下文。用户通过API创建智能体，配置指令、MCP工具和IAM角色，并可选配执行环境（自托管或AgentCore运行时）来运行本地命令。推理和会话状态留在Bedrock，命令在用户控制的环境执行，请求经SigV4签名并可用CloudTrail审计。官方以发票核对为例：智能体发现发票超采购订单15%后挂起付款，供应商更正后在同一会话中复核并解除挂起。目前为预览版，定价、区域可用性及正式发布时间未公布。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "以前企业想让AI自动处理多步骤任务，得自己搭一套“循环系统”：反复问模型、调工具、记状态、防中断，费时费力。现在AWS把这套脏活累活包了，你只需告诉AI做什么、能用哪些工具、在哪儿跑，剩下的它来管。就像请了个外包项目经理，你定目标和权限，它负责盯流程。对普通人来说，未来财务对账、合同审查这类繁琐工作可能更快被AI辅助完成，但最终拍板仍需人工。由于是预览版，企业尝鲜需评估稳定性和成本，且数据与工具控制权仍在用户手中，适合对合规有要求的大公司。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "AWS推出Bedrock托管OpenAI智能体预览相关图片",
+      "selectedOn": "2026-12-29"
+    },
+    {
+      "id": "107c36ddee9dc6",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+        }
+      ],
+      "publishedAt": "2026-12-28",
+      "source": "TechCrunch AI",
+      "title": "AI催生安全漏洞激增，网络安全岗位成新机会",
+      "summary": "2026年美国科技业裁员约17.8万人，但并非全因AI；MIT与微软研究显示，使用AI工具的公司大幅减少初级程序员招聘，资深岗位相对稳定。与此同时，AI加速漏洞发现：Epoch AI称仅12月已识别近1.9万个安全缺陷，远高于去年同期约5400个；美国国家漏洞数据库1至11月收录超10.7万条软件缺陷，是2025年全年两倍多。安全团队面临“恐慌式打补丁”，但美国劳工统计局预计未来十年信息安全分析师就业增长21%。",
+      "category": "行业动态",
+      "importance": 72,
+      "why": "AI既压缩初级编程岗位，又放大软件漏洞发现速度，安全修复需求上升，直接影响科技就业结构与普通人的账户隐私安全。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "TechCrunch回顾2026年科技就业：美国科技雇主前11个月宣布裁员178,450人，同比增16%，但并非都归因于AI。MIT与微软研究发现，使用AI工具的公司招聘初级程序员明显减少，资深及高学历者招聘相对稳定，服务器和网络维护等编码较少岗位未受明显影响。另一面，Epoch AI称仅12月已识别近1.9万个安全漏洞，去年同期约5400个；美国国家漏洞数据库1至11月发布超10.7万条软件缺陷记录，是2025年全年两倍多。漏洞发现只是开始，安全团队还需判断优先级并修复，攻击者也在用AI加速。美国劳工统计局8月预测，未来十年信息安全分析师就业增长21%，远高于所有职业3%的增速。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把AI想成一台不知疲倦的“找茬机器”：它让写代码的初级岗位变少，也让软件里的毛病被更快翻出来。毛病多了，总得有人判断哪些要马上修、哪些可以缓一缓，所以修漏洞、守系统的安全岗位反而更吃香。对普通人来说，这意味着未来几年银行、购物、社交账号背后的安全维护需求会上升，但短期内“恐慌式打补丁”也可能更常见，系统出问题的窗口未必更少。对求职者，纯初级编程竞争更激烈，安全运维、漏洞管理等方向机会相对更多；对企业，不能只靠AI找漏洞，还要有足够人手和流程把漏洞真正修好。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "AI催生安全漏洞激增，网络安全岗位成新机会相关图片",
+      "selectedOn": "2026-12-29"
+    },
+    {
       "id": "a696edd28276d6",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
       "sources": [
@@ -181,6 +281,39 @@
       "imageKind": "编辑示意图",
       "imageAlt": "谷歌为Gemini加装密码分析安全护栏相关图片",
       "selectedOn": "2026-12-28"
+    },
+    {
+      "id": "5677e413727ce4",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+        }
+      ],
+      "publishedAt": "2026-12-27",
+      "source": "TechCrunch AI",
+      "title": "谷歌为Gemini加护栏：禁止削弱加密",
+      "summary": "近期，美国国家安全局等机构发布声明，加上Anthropic和OpenAI披露加密弱点，引发对网络加密安全的担忧，并导致加密货币市场抛售。作为回应，谷歌宣布更新生成式AI政策，明确禁止使用其模型削弱广泛使用的加密方案，并率先对Carbon和Neon等最新Gemini模型添加技术护栏，防止其被用于破坏加密方案、削弱加密硬度假设或缩小计算复杂度差距。谷歌称新限制仅影响极少数特定请求，但仍可能产生误拒，将持续优化。此举引发关于AI安全限制是否过度干预科研的讨论。",
+      "category": "行业动态",
+      "importance": 75,
+      "why": "谷歌主动为AI模型设置加密安全护栏，回应政府与行业对加密威胁的担忧，可能影响AI在密码学研究中的使用边界，并引发安全与科研自由的平衡讨论。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "谷歌宣布更新生成式AI政策，明确禁止使用其模型削弱广泛使用的加密方案，并率先对Carbon和Neon等最新Gemini模型添加技术护栏，防止其被用于破坏加密方案、削弱加密硬度假设或缩小计算复杂度差距。谷歌称此举源于与美国政府的广泛讨论及与防御者的交流。此前，美国国家安全局等机构发布声明，Anthropic和OpenAI也披露加密弱点，引发市场恐慌和加密货币抛售。谷歌表示新限制仅影响极少数特定请求，开发者仍可将代码迁移至后量子加密或使用加密库，但承认可能出现误拒，将持续优化。目前尚不清楚具体技术实现及误拒率。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "简单说，谷歌给自家AI模型上了把锁，防止它被用来破解或削弱常用的网络加密技术。这就像给万能钥匙加了个限制，不让它去开保险箱。背景是最近政府和AI公司都担心加密技术可能被AI攻破，搞得市场有点慌。谷歌说这把锁只挡极少数危险请求，正常写代码、做安全研究不受影响，但偶尔可能误伤。对普通人来说，日常上网加密暂时不受影响，但未来AI在密码学上的能力可能被收紧，安全与科研的平衡会是个长期话题。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "谷歌为Gemini加护栏：禁止削弱加密相关图片",
+      "selectedOn": "2026-12-29"
     },
     {
       "id": "99bfe6a1aca0fd",
@@ -515,6 +648,39 @@
       "imageKind": "编辑示意图",
       "imageAlt": "OpenAI预览Voyager动画模型GPT-Ada相关图片",
       "selectedOn": "2026-12-26"
+    },
+    {
+      "id": "e702e41132f076",
+      "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+      "sources": [
+        {
+          "name": "AWS AI",
+          "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/"
+        }
+      ],
+      "publishedAt": "2026-12-22",
+      "source": "AWS AI",
+      "title": "Zuora用生产轨迹闭环优化AI代理，P2召回率升至93.3%",
+      "summary": "Zuora的CRE代理原本基于Claude Sonnet 4.5，用于监控数千租户的遥测异常。为满足模型定制需求，Zuora希望将其迁移到开源模型Qwen3.6-27B，但基础模型P2事件召回率仅45.3%。团队利用Amazon Bedrock AgentCore和SageMaker AI，从生产轨迹构建可回放模拟环境，先自动优化系统提示，再进行多轮强化学习微调。离线测试召回率从55.6%提升至95.7%，在线生产影子测试从45.3%提升至93.3%。数据保留在AWS边界内，未与模型提供商共享。",
+      "category": "产品动态",
+      "importance": 75,
+      "why": "该案例展示了如何利用生产轨迹闭环优化AI代理，无需人工标注即可显著提升关键事件召回率，为AI代理的持续改进提供了可复用的工程范式。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "Zuora内部的多代理平台Ananta中，CRE代理负责调查租户服务的遥测异常，每天处理80-100个告警，每次会话约6-9轮、20-30次工具调用。该代理原使用Claude Sonnet 4.5，Zuora希望迁移到开源模型Qwen3.6-27B以支持定制。但基础模型在影子测试中P2事件召回率仅45.3%。团队分三步解决：首先从约6000条生产轨迹构建可回放模拟环境，保留约85%的P2事件模式；其次用AgentCore优化建议自动改进系统提示，无需训练；最后在SageMaker AI中进行多轮强化学习，用3098个训练任务和Lambda奖励函数微调模型。离线测试中，仅提示优化将召回率提至74.2%，仅RL提至92.5%，两者结合达95.7%；在线影子测试中，结合方案召回率达93.3%。数据始终留在AWS边界内。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "这就像给一个值班工程师配了个AI助手，原来用闭源模型，现在想换成开源模型省钱又灵活，但新助手一开始漏报严重。Zuora的做法是：先把过去几千次真实值班记录做成“录像回放”，让新助手在模拟环境里反复练习；再自动帮它改工作手册（系统提示），最后用强化学习奖励它“宁可多报也别漏报”。结果新助手抓重大故障的能力从不到一半提升到九成以上。对普通人来说，这意味着未来你用的云服务出问题时，AI能更快更准地发现并通知工程师，减少故障持续时间。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "Zuora用生产轨迹闭环优化AI代理，P2召回率升至93.3%相关图片",
+      "selectedOn": "2026-12-29"
     },
     {
       "id": "05a303217c9ef2",
@@ -27615,13 +27781,13 @@
       "accessNote": "原始报告页面目前访问受限；此条作为历史档案保留，暂无可靠的替代公开入口。"
     }
   ],
-  "editionDate": "2026-12-28",
+  "editionDate": "2026-12-29",
   "dailyIds": [
     "596f56aa1ad51f",
+    "e866f46456a6f4",
     "a696edd28276d6",
-    "11948973777a4f",
-    "3ff2213f55d0af",
-    "05a303217c9ef2"
+    "107c36ddee9dc6",
+    "5677e413727ce4"
   ],
-  "editionUpdatedAt": "2026-12-28T10:50:39.043692+00:00"
+  "editionUpdatedAt": "2026-12-28T23:12:13.533986+00:00"
 }
