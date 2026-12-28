@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T18:21:20.838363+00:00",
-  "lastCheckedAt": "2026-12-27T18:21:20.838363+00:00",
+  "updatedAt": "2026-12-28T02:39:25.074423+00:00",
+  "lastCheckedAt": "2026-12-28T02:39:25.074423+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
@@ -9,8 +9,7 @@
     },
     {
       "source": "Google DeepMind",
-      "ok": true,
-      "candidates": 2
+      "ok": false
     },
     {
       "source": "Google AI",
@@ -117,15 +116,15 @@
       "source": "人民网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 0,
+      "count": 1,
       "readable": 0
     },
     {
       "source": "新华网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 5,
-      "readable": 4
+      "count": 3,
+      "readable": 2
     },
     {
       "source": "温州网",
@@ -27624,5 +27623,5 @@
     "3ff2213f55d0af",
     "05a303217c9ef2"
   ],
-  "editionUpdatedAt": "2026-12-27T18:21:20.838363+00:00"
+  "editionUpdatedAt": "2026-12-28T02:39:25.074423+00:00"
 }
