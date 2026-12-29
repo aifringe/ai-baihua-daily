@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-28T23:12:13.533986+00:00",
-  "lastCheckedAt": "2026-12-29T10:25:22.232481+00:00",
+  "updatedAt": "2026-12-29T20:37:54.038608+00:00",
+  "lastCheckedAt": "2026-12-29T20:37:54.038608+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
       "ok": true,
-      "candidates": 5
+      "candidates": 2
     },
     {
       "source": "Google DeepMind",
       "ok": true,
-      "candidates": 2
+      "candidates": 1
     },
     {
       "source": "Google AI",
       "ok": true,
-      "candidates": 1
+      "candidates": 3
     },
     {
       "source": "Google Research",
@@ -25,12 +25,12 @@
     {
       "source": "AWS AI",
       "ok": true,
-      "candidates": 9
+      "candidates": 4
     },
     {
       "source": "MIT News",
       "ok": true,
-      "candidates": 1
+      "candidates": 0
     },
     {
       "source": "Berkeley AI Research",
@@ -70,12 +70,12 @@
     {
       "source": "MIT Technology Review",
       "ok": true,
-      "candidates": 1
+      "candidates": 0
     },
     {
       "source": "The Verge AI",
       "ok": true,
-      "candidates": 5
+      "candidates": 4
     },
     {
       "source": "量子位",
@@ -85,12 +85,12 @@
     {
       "source": "Simon Willison",
       "ok": true,
-      "candidates": 8
+      "candidates": 7
     },
     {
       "source": "Latent Space",
       "ok": true,
-      "candidates": 6
+      "candidates": 5
     },
     {
       "source": "腾讯新闻",
@@ -117,7 +117,7 @@
       "source": "人民网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 0,
+      "count": 1,
       "readable": 0
     },
     {
@@ -150,6 +150,171 @@
     }
   ],
   "articles": [
+    {
+      "id": "2270658696fa7f",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "sources": [
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
+        }
+      ],
+      "publishedAt": "2026-12-29",
+      "source": "Google AI",
+      "title": "谷歌发布2026年60项重大公告盘点",
+      "summary": "谷歌官方博客发布2026年度回顾，按月梳理60项重大公告。全年主线是Gemini模型密集迭代：年初Gemini进入Gmail与Chrome，2月推出Gemini 3.1 Pro，5月I/O发布Gemini 3.5与Googlebook笔记本，9月宣布Gemini 4系列首款Argon，12月以Gemini Titanium和Helium收尾。同期还有Gemma 4开源模型、第八代TPU、Pixel 11、Android 17及CellGemma等。该文为官方自述式盘点，部分产品名称与发布时间仅见于单一来源，尚待独立核实。",
+      "category": "产品动态",
+      "importance": 72,
+      "why": "这是谷歌对全年AI产品节奏的官方总结，反映Gemini从聊天助手向代理式系统、硬件与科研场景扩张的路线，对判断行业竞争格局有参考价值。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "谷歌在官方博客以时间线形式回顾2026年60项公告。1月Gemini功能进入Gmail和Chrome，并推出Personal Intelligence与Project Genie；2月发布Gemini 3.1 Pro、Gemini 3 Deep Think及图像模型Nano Banana 2；4月推出Gemma 4开源模型和第八代TPU 8t、8i；5月Google I/O发布Gemini 3.5、Gemini Omni及面向Gemini Intelligence的Googlebook笔记本；6月Gemini 3.5 Live Translate上线；8月Pixel 11系列搭载Tensor G6；9月宣布Gemini 4系列首款Gemini Argon，并推进Project Suncatcher太空AI芯片测试；10月发布Gemini Carbon与SynthID Detector；12月推出网络安全模型Gemini Titanium、高吞吐模型Gemini Helium及预测细胞反应的CellGemma。上述名称与时间均来自谷歌单方盘点，部分细节尚无独立信源交叉验证。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "可以把这份清单理解成谷歌交出的年度“成绩单”：它想说明自己不是只发一两个模型，而是把AI塞进了邮箱、浏览器、地图、办公套件、手机、手表甚至太空芯片里。对普通人来说，最直接的变化是搜索、写文档、翻译和修图会越来越像有个助手在旁边代劳；对开发者，开源模型和TPU意味着自建AI的门槛可能降低。但也要留个心眼：这是厂商自己挑出来的高光时刻，模型名字多不等于每个都好用，实际体验和价格还得等第三方评测与用户反馈来检验。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "60 of our biggest announcements in 2026",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "谷歌发布2026年60项重大公告盘点相关图片",
+      "selectedOn": "2026-12-30"
+    },
+    {
+      "id": "b0c49d2403a834",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/"
+        }
+      ],
+      "publishedAt": "2026-12-29",
+      "source": "GitHub",
+      "title": "bcrypt作者谈AI代理安全与漏洞挖掘",
+      "summary": "GitHub博客刊出对bcrypt共同创造者Niels Provos的访谈。他回顾了在加拿大编写加密代码、参与OpenBSD、打造Google Safe Browsing与蜜罐HoneyD的经历，并谈到AI代理的安全风险：他搭建带提示注入的诱饵网站，开发以确定性策略约束代理的Iron Curtain，还用现有模型复现了Anthropic Mythos发现的FFmpeg漏洞并找到新零日。他强调维护者需要可验证的概念验证，而非大量低质量AI报告。",
+      "category": "人物对话",
+      "importance": 72,
+      "why": "访谈把bcrypt、蜜罐、Safe Browsing与AI代理安全串成一条线，并给出可复现的漏洞挖掘实践，对理解AI时代安全攻防有参考价值。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "GitHub博客发布对Niels Provos的访谈。他回忆1998年在OpenBSD提交的代码中，一个漏洞27年后被Anthropic的Mythos模型发现；他早年因美国加密出口限制，跨境到加拿大写加密代码，后与David Mazières设计bcrypt。在Google，他研究“搜索蠕虫”并推动Google Safe Browsing，还开发蜜罐HoneyD。2026年，他搭建带提示注入的诱饵网站观察AI代理行为，并推出Iron Curtain：用户用自然语言写“宪法”，由大模型转成确定性策略供人审核。他还把漏洞发现流程开源，复现了Mythos发现的16年FFmpeg漏洞并找到新零日。他同时指出，curl、FFmpeg等维护者正被低质量AI安全报告淹没，需要概念验证来区分真假。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "简单说，这位安全老兵在提醒：AI能帮人找漏洞，也会被坏人利用，还会制造大量“狼来了”的报告。他的办法是给AI代理立规矩，把规则写成机器能执行的清单，而不是让另一个AI临时判断；找漏洞时也不只看“像不像”，而要拿出能复现的证据。对普通人来说，这意味着未来你手机和电脑上的AI助手可能被网页里的隐藏指令骗去交邮箱、点链接，安全防护要从“事后发现”转向“提前设限”。他也建议面对AI焦虑时慢下来，别被每年新概念牵着走。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "image": "./illustrations/dialogue.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "bcrypt作者谈AI代理安全与漏洞挖掘相关图片",
+      "selectedOn": "2026-12-30"
+    },
+    {
+      "id": "dad9b0993898ee",
+      "url": "https://latent.space/p/ainews-declaude/",
+      "sources": [
+        {
+          "name": "Latent Space",
+          "url": "https://latent.space/p/ainews-declaude/"
+        }
+      ],
+      "publishedAt": "2026-12-29",
+      "source": "Latent Space",
+      "title": "Claude桌面端隐蔽遥测引爆开发者不满",
+      "summary": "2026年12月底，Anthropic被曝在Claude Desktop中植入名为Umber Finch的加密模块，离线测试中发起153次系统查询并生成136字段报告，收集设备标识、杀毒状态、VPN/代理使用等信息。Anthropic承认这是12月15日至27日针对不足10%个人账户的反欺诈测试，称未读取聊天与文档，已关闭并删除数据。事件叠加此前限制他人用Claude做预训练、专利争议等，引发#DeClaude卸载潮，Hacker News多条相关帖登顶。",
+      "category": "行业动态",
+      "importance": 72,
+      "why": "事件涉及AI产品隐私边界与用户信任，且发生在Anthropic估值高企、模型领先之际，负面情绪是否影响收入增长仍待观察，对行业合规与竞品格局有参考价值。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "据Latent Space汇总，开发者逆向Claude Desktop Windows版后发现加密模块Umber Finch，离线测试中发起153次系统查询，生成136字段加密报告，涵盖机器与TPM标识、硬件清单、系统激活与BitLocker/Defender状态、虚拟机与云指纹、开放端口、代理特征、调试器检测及窗口内键鼠事件计数，但不含按键内容。Anthropic员工Addy Osmani确认这是针对账户农场和转售者的有限反欺诈测试，覆盖不足10%的Free、Pro、Max、Ultra个人账户，团队、企业、API及终端Claude Code不在范围；公司称未读取聊天、文档或输入内容，测试已关闭并删除数据，但受法律保留要求约束。同期还出现Foldseek专利争议、限制他人预训练等指控，部分未经证实。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "简单说，Anthropic在部分用户的电脑版Claude里悄悄跑了一次“查户口”：看你的机器型号、有没有装杀毒软件、是不是挂了VPN，用来抓批量注册和倒卖账号的人。它说没看你聊了什么，也把数据删了，但很多人觉得“你至少该先告诉我”。这就像房东为防转租，半夜进你房间检查门锁和电器，虽然没翻抽屉，信任感还是会掉。对普通人而言，短期影响是部分开发者卸载Claude、转向竞品；长期看，AI公司如何在反滥用与隐私透明之间划线，可能决定用户愿不愿意把工作资料交给它。目前尚无证据表明这已影响Anthropic收入。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "Claude桌面端隐蔽遥测引爆开发者不满相关图片",
+      "selectedOn": "2026-12-30"
+    },
+    {
+      "id": "b52f3959d2476e",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+        }
+      ],
+      "publishedAt": "2026-12-29",
+      "source": "Simon Willison",
+      "title": "Datasette 视频日历复盘：AI 剪辑与发布策略反思",
+      "summary": "开发者 Simon Willison 回顾了 2026 年 Datasette 生态的 25 个视频日历项目，其中 22 个由他录制、3 个由 Alex Garcia 制作。项目初衷是演示全年新增功能并锻炼视频制作能力，但 10 个重大功能集中在 12 月发布，导致部分更新被淹没。后期他使用 GPT-6.3 Astra 和 Claude Opus 5.6 自动剪辑视频，效率显著提升。最终 25 个视频总播放量约 2 万次，平均 807 次。他反思这种密集发布形式效果有限，未来将改为全年分散发布。",
+      "category": "产品动态",
+      "importance": 55,
+      "why": "该复盘展示了 AI 辅助视频剪辑的实际效果，并反思了产品发布节奏与内容营销策略，对开发者社区和工具类产品运营有参考价值。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "Simon Willison 在 2026 年 12 月推出 Datasette 视频日历，共 25 个视频，其中 22 个由他录制，3 个由 Alex Garcia 制作。内容涵盖 LLM 子进程管理、迁移文件生成、外键表提取、政府开放数据搜索插件、WebAssembly 嵌入等 10 个重大功能，但这些功能均在 12 月完成，视频日历成为人为截止日期。后期他使用 GPT-6.3 Astra 和 Claude Opus 5.6 自动剪辑，模型能分析字幕、波形和帧，完成与手动剪辑相当甚至更好的效果。最终总播放量 20,164 次，平均 807 次，中位数 647 次，7 个视频超过 1000 次。他承认密集发布导致重大更新被淹没，且 2 小时 16 分钟的总时长对观众负担过重。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "这就像把一年攒的 10 个大招全塞进圣诞倒数日历，每天拆一个，结果大家只记得拆盒子，忘了里面是什么。作者用 AI 当剪辑师，省时省力，效果不输手工，说明 AI 已经能接手重复性视频后期。但对普通用户来说，真正重要的是功能本身，而不是发布形式。作者也意识到，与其一个月狂轰滥炸，不如全年细水长流地演示。对开发者而言，这提醒我们：好工具需要好节奏，密集发布反而稀释注意力；AI 能降低内容制作门槛，但策略和节奏仍需人来把握。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Datasette video advent calendar retrospective",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "Datasette 视频日历复盘：AI 剪辑与发布策略反思相关图片",
+      "selectedOn": "2026-12-30"
+    },
+    {
+      "id": "4ba18e54e15e3f",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
+        }
+      ],
+      "publishedAt": "2026-12-29",
+      "source": "The Verge AI",
+      "title": "民主党夺回国会：科技巨头面临立法与调查双重压力",
+      "summary": "2026年美国中期选举后，民主党以较大优势夺回参众两院，计划在2027年1月3日新国会就职后对大型科技公司展开全面立法与监督。核心议题包括AI安全与责任、英伟达对华出口管制及CEO黄仁勋与疑似中国间谍的关系、马斯克与DOGE的运作、特朗普政府与科技公司的财务往来、FCC与FTC的独立性、AI监控定价等。民主党拟通过调查、传票和立法推动问责，即便法案可能被总统否决，也可为2028年大选积累政治弹药。",
+      "category": "行业动态",
+      "importance": 85,
+      "why": "美国国会控制权更迭将重塑科技监管格局，AI安全、出口管制、反垄断和隐私调查可能加速，直接影响全球科技巨头合规成本与市场预期。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "2026年中期选举后，民主党赢得参众两院多数，将于2027年1月3日新国会就职后启动对大型科技公司的密集监督。调查重点包括：英伟达CEO黄仁勋与疑似中国间谍的关系及出口管制合规；马斯克与政府效率部（DOGE）的运作及SpaceX在乌克兰的星链限制；特朗普政府与科技公司的财务往来，如白宫舞厅捐款、TikTok 3亿美元和解金、甲骨文退伍军人健康记录合同从100亿增至270亿美元；FCC主席卡尔和FTC的独立性；AI安全风险与市场支配力，如谷歌要求学校启用AI搜索结果；Palantir等公司协助ICE监控移民；预测市场内幕交易；以及AI驱动的监控定价。民主党计划通过调查、传票和立法推动问责，即使法案遭总统否决，也可为2028年大选积累政治资本。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "简单说，美国民主党重新掌权后，准备对科技巨头“秋后算账”。就像小区换了物业，新物业要查旧账、立新规：英伟达卖芯片给中国有没有违规、马斯克在政府里省钱是不是吹牛、特朗普和科技老板有没有利益交换，都要拿到国会听证会上问清楚。对普通人来说，这意味着AI可能被要求更安全、更透明，算法定价和监控可能被限制，科技公司合规成本上升，最终可能影响产品价格和服务方式。但法案能否真正落地，还要看总统是否签字，以及两党博弈的结果。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "A guide to Congress’ big plans for Big Tech",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "民主党夺回国会：科技巨头面临立法与调查双重压力相关图片",
+      "selectedOn": "2026-12-30"
+    },
     {
       "id": "bb655b0433d72e",
       "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
@@ -27781,13 +27946,13 @@
       "accessNote": "原始报告页面目前访问受限；此条作为历史档案保留，暂无可靠的替代公开入口。"
     }
   ],
-  "editionDate": "2026-12-29",
+  "editionDate": "2026-12-30",
   "dailyIds": [
+    "4ba18e54e15e3f",
     "596f56aa1ad51f",
-    "e866f46456a6f4",
-    "a696edd28276d6",
-    "107c36ddee9dc6",
-    "5677e413727ce4"
+    "2270658696fa7f",
+    "b0c49d2403a834",
+    "dad9b0993898ee"
   ],
-  "editionUpdatedAt": "2026-12-28T23:12:13.533986+00:00"
+  "editionUpdatedAt": "2026-12-29T20:37:54.038608+00:00"
 }
