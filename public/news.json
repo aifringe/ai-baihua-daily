@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T16:49:07.336621+00:00",
-  "lastCheckedAt": "2026-12-31T03:25:04.850314+00:00",
+  "updatedAt": "2026-12-31T16:58:38.769171+00:00",
+  "lastCheckedAt": "2026-12-31T16:58:38.769171+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
@@ -9,8 +9,7 @@
     },
     {
       "source": "Google DeepMind",
-      "ok": true,
-      "candidates": 1
+      "ok": false
     },
     {
       "source": "Google AI",
@@ -25,12 +24,12 @@
     {
       "source": "AWS AI",
       "ok": true,
-      "candidates": 6
+      "candidates": 5
     },
     {
       "source": "MIT News",
       "ok": true,
-      "candidates": 0
+      "candidates": 1
     },
     {
       "source": "Berkeley AI Research",
@@ -80,7 +79,7 @@
     {
       "source": "量子位",
       "ok": true,
-      "candidates": 2
+      "candidates": 1
     },
     {
       "source": "Simon Willison",
@@ -150,6 +149,138 @@
     }
   ],
   "articles": [
+    {
+      "id": "f1ae40b8f95370",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+        }
+      ],
+      "publishedAt": "2026-12-31",
+      "source": "The Verge AI",
+      "title": "AI数据中心重塑美国能源版图",
+      "summary": "2026年，生成式AI推动美国大规模建设数据中心，科技巨头从电力买家变为能源建设者。Meta在路易斯安那州的项目从270亿美元扩至500亿美元，配套燃气电厂从3座增至10座。谷歌收购能源开发商Intersect，直接持有发电资产；数据中心转向“表后”自建燃气电厂，相关提案一年内增76%。代价是碳排放回升、电价上涨，康奈尔研究称数据中心仅承担其引发基建成本的约38%。中期选举后，多州通过限制数据中心与成本分摊法案。",
+      "category": "行业动态",
+      "importance": 88,
+      "why": "AI算力扩张正把科技公司变成能源巨头，直接改变美国电力结构、气候承诺与居民电费负担，是2026年最具系统性的产业变化之一。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "2026年，生成式AI驱动美国数据中心建设狂潮。Meta在路易斯安那州的数据中心项目从年初预计的270亿美元、配套3座燃气电厂，膨胀至500亿美元、10座燃气电厂，峰值用电达新奥尔良的四倍。科技公司不再只是购电方：谷歌收购数据中心能源开发商Intersect，直接持有并运营发电资产；行业组织数据中心联盟要求成员“自建、自带或自购”电力。表后自建燃气电厂提案从4月到11月增长76%，达130个。SpaceX在孟菲斯122天建成Colossus超算，自装数十台燃气轮机，因无证运行面临《清洁空气法》诉讼，MIT研究首次从太空观测到其氮氧化物排放。Meta承认重新评估净零时间表，碳排放同比增45%。康奈尔研究显示，数据中心仅承担其引发基建成本的约38%，2025年82.5亿美元中仅付31.2亿美元。中期选举后，多项限制数据中心的公投通过，两党通过许可改革法案要求数据中心多付基建费用。加州要求披露能耗的新法2027年生效。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "过去科技公司是电力的“大客户”，现在它们干脆自己盖电厂、买电网资产，等于在公共电网旁边另起一套“影子电网”。好处是AI训练不用排队等并网，坏处是它们多用效率较低、污染较重的燃气轮机，碳排放反弹，还把建电厂的成本摊到普通家庭电费里。康奈尔算过，数据中心只付了约四成账单，剩下六成由居民分担，农村和低收入家庭感受最明显。得州等地居民发现，数据中心带来的不只是电费，还有噪音、污染和土地变化，于是用选票反击。中期选举后多州通过限制措施，联邦也要求数据中心多掏钱。简单说，AI的账单正在从科技公司转回它真正该付的人手里，但转型才刚开始，2027年加州新规和许可改革能否落地，仍是未知数。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "2026’s biggest power play",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "AI数据中心重塑美国能源版图相关图片",
+      "selectedOn": "2027-01-01"
+    },
+    {
+      "id": "50dd9c0c821096",
+      "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+      "sources": [
+        {
+          "name": "MIT News",
+          "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231"
+        }
+      ],
+      "publishedAt": "2026-12-31",
+      "source": "MIT News",
+      "title": "MIT用AI优化超导磁体缺陷设计，电流密度提升15倍",
+      "summary": "MIT研究人员开发了一种基于强化学习的AI方法，用于模拟超导磁体中微观缺陷的排列效果，以提升临界电流密度。该方法结合时间依赖的金兹堡-朗道模拟，在数百轮迭代后找到的缺陷配置使无缺陷材料的电流密度提升近50%，相比随机缺陷配置则提升15倍。研究发表于《Newton》期刊，有望加速聚变反应堆、粒子加速器和医疗成像设备的小型化与降本。目前成果基于模拟，尚需实验验证。",
+      "category": "产品动态",
+      "importance": 78,
+      "why": "该研究将强化学习引入超导材料缺陷设计，显著提升电流密度模拟效率，为聚变能源等前沿领域提供新工具，但尚处模拟阶段，需实验验证。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "MIT团队在《Newton》期刊发表研究，利用强化学习AI模拟超导薄膜中微观缺陷的排列，以优化临界电流密度。他们基于时间依赖的金兹堡-朗道模拟构建环境，让AI在数百轮迭代中调整缺陷位置与浓度，最终找到的配置使电流密度比无缺陷材料提升近50%，比随机缺陷配置提升15倍。AI还发现可在理论极限的60%下维持超导，远超常规的10%。研究负责人李明达表示，该方法可补充实验，加速材料逆向设计。目前结果均来自模拟，尚未进行实验验证，团队计划后续开展实验。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "超导磁体就像聚变反应堆的“磁笼”，能把等离子体牢牢锁住。磁体材料里的微小缺陷好比路上的坑洼，安排得好能挡住磁涡旋乱跑，让电流跑得更顺畅。过去靠试错找最佳坑洼布局，如同大海捞针。MIT用AI当“导航”，在虚拟世界里快速试了成千上万种布局，找到了让电流提升15倍的方案。这意味着未来聚变堆、粒子加速器和医院核磁共振仪可能更小更便宜。不过，这还只是电脑里的模拟，真正造出来好不好用，还得实验室里见分晓。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "AI-powered approach could unlock more powerful magnets for fusion energy",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "MIT用AI优化超导磁体缺陷设计，电流密度提升15倍相关图片",
+      "selectedOn": "2027-01-01"
+    },
+    {
+      "id": "610b8587618090",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+      "sources": [
+        {
+          "name": "AWS AI",
+          "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/"
+        }
+      ],
+      "publishedAt": "2026-12-30",
+      "source": "AWS AI",
+      "title": "SageMaker HyperPod 集群推理推荐功能上线",
+      "summary": "AWS 宣布 Amazon SageMaker Optimized Generative AI inference recommendations 现已在由 Amazon EKS 编排的 SageMaker HyperPod 集群上可用。该功能可自动为 LLM 推理寻找最佳部署配置，支持吞吐量、首 token 延迟或成本优化目标，并自动执行模型优化、基准测试和生成 Kubernetes 部署清单。此前该功能仅支持 SageMaker AI 预置实例，HyperPod 用户需手动转换推荐结果。新功能通过临时添加基准节点、在用户 VPC 内运行负载生成器，并过滤受干扰的测量值，最终将排名推荐和实测清单保存至 S3。设置需为每个集群部署一个 CloudFormation 堆栈。",
+      "category": "产品动态",
+      "importance": 75,
+      "why": "该功能将 LLM 推理调优从手动试错变为自动化基准测试，直接降低 HyperPod 用户的部署成本和延迟优化门槛，对使用 Kubernetes 管理 AI 工作负载的团队有实际价值。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "AWS 为 SageMaker HyperPod 集群推出生成式 AI 推理优化推荐功能。用户通过 CreateAIRecommendationJob API 并指定 ComputeSpec.ClusterConfig，即可在自有 HyperPod 集群上自动寻找最佳 LLM 服务配置。任务会临时添加一个基准节点，在用户 VPC 内运行负载生成器，对候选容器、张量并行度、批大小等组合进行基准测试，并可选执行 EAGLE 3 投机解码或内核调优。测量结果经有效性检查后，生成排名推荐及对应的 Kubernetes Deployment/Service 清单，保存至 S3。该功能目前仅支持 Amazon EKS 编排的 HyperPod 集群，且需一次性部署 CloudFormation 堆栈。仍不确定的是，不同实例类型对优化任务的支持程度以及共享集群中配额竞争对测量稳定性的具体影响。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "以前在 HyperPod 上部署大模型，就像自己调音响：得反复换线、试音量，费时又容易出错。现在 AWS 给你配了个自动调音师：你告诉它想要更响（吞吐量）、更快出声（首 token 延迟）还是更省电（成本），它就在你集群里临时搭个测试台，把各种配置挨个试一遍，最后给你一份排名清单和现成的 Kubernetes 部署文件。测试用的节点是临时加的，不会动你现有的服务，测完就删。对普通用户来说，这意味着用 HyperPod 跑大模型时，部署更快、性能更稳，也能少花冤枉钱。不过，如果你的集群资源紧张，测试期间可能会短暂占用配额，需要留意。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "SageMaker HyperPod 集群推理推荐功能上线相关图片",
+      "selectedOn": "2027-01-01"
+    },
+    {
+      "id": "6df6252a1e14e6",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+      "sources": [
+        {
+          "name": "AWS AI",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/"
+        }
+      ],
+      "publishedAt": "2026-12-30",
+      "source": "AWS AI",
+      "title": "Senpex用AWS AgentCore打造物流MCP服务器，调度查询从小时级缩至60秒",
+      "summary": "美国与加拿大末端配送平台Senpex面临调度团队无法自助查询运营数据的痛点，此前需开发者编写SQL，耗时30-60分钟。New Math Data基于Amazon Bedrock AgentCore为其构建物流智能MCP服务器，集成自然语言转SQL、自动化司机绩效报告等功能。系统自2026年8月投产，日常查询缩短至60秒内，提速约30-60倍，并实现司机绩效报告自动生成，调度团队无需SQL知识即可自助分析。",
+      "category": "产品动态",
+      "importance": 72,
+      "why": "该案例展示了MCP协议与托管Agent平台在企业物流场景的落地，验证了自然语言自助分析对运营效率的显著提升，为同类企业提供可复用的架构参考。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "Senpex是一家覆盖美加的末端配送平台，管理数百名活跃司机和数千日订单。此前调度团队查询SLA风险订单或司机绩效需向数据团队提需求，由开发者编写SQL，耗时30-60分钟。New Math Data基于Amazon Bedrock AgentCore为其构建物流智能MCP服务器，采用FastMCP框架，通过Auth0实现OAuth认证，集成Amazon Bedrock知识库将自然语言转为SQL查询Redshift，并利用EventBridge、Lambda、SQS和Bedrock自动生成司机绩效HTML报告。系统自2026年8月投产，日常查询缩短至60秒内，提速约30-60倍。但报道未披露具体成本节省、SLA合规率提升幅度及司机留存变化等量化ROI数据。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "以前调度员想知道哪些订单快超时，得等程序员写代码查数据库，黄花菜都凉了。现在他们像跟同事聊天一样问系统，一分钟内就能拿到答案，还能自动生成每个司机的绩效报告。这就像把专业翻译换成了随身同传，普通人也能直接和数据库对话。对普通人来说，未来你点的外卖或快递如果快迟到，调度中心可能更早发现并换人补救，准时率有望提高。不过这套系统目前只在Senpex内部使用，普通消费者不会直接接触，但会间接受益于更高效的物流调度。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "Senpex用AWS AgentCore打造物流MCP服务器，调度查询从小时级缩至60秒相关图片",
+      "selectedOn": "2027-01-01"
+    },
     {
       "id": "9fa3ae2fe18665",
       "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
@@ -380,6 +511,39 @@
       "imageKind": "编辑示意图",
       "imageAlt": "Claude桌面端隐蔽遥测引爆开发者不满相关图片",
       "selectedOn": "2026-12-30"
+    },
+    {
+      "id": "2db4cf3b9fa8c8",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
+        }
+      ],
+      "publishedAt": "2026-12-29",
+      "source": "TechCrunch AI",
+      "title": "TechCrunch年度独家盘点：AI芯片、自动驾驶与数据隐私",
+      "summary": "TechCrunch发布2026年度独家报道盘点，涵盖多个领域：AI芯片初创Positron获2.3亿美元B轮融资，估值达10亿美元；自动驾驶公司Waymo的车辆多次被警方和急救人员手动移开；AI初创公司被曝夸大ARR数据；美国多家银行将用户社保号分享给Reddit和X等广告商；Uber游说监管与Waymo冲突；OpenAI因未能阻止骚扰面临诉讼。这些报道揭示了科技行业在资本、监管与隐私方面的深层问题。",
+      "category": "行业动态",
+      "importance": 75,
+      "why": "TechCrunch年度盘点集中反映了2026年科技行业的关键趋势：AI投资狂热、自动驾驶落地挑战、数据隐私漏洞和监管博弈，对理解行业走向具有参考价值。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "TechCrunch在年度盘点中回顾了2026年多项独家报道。AI领域，半导体初创Positron完成2.3亿美元B轮融资，估值10亿美元，半年后估值飙升至50亿美元；多家AI初创公司被指夸大年度经常性收入（ARR）以吸引投资。自动驾驶方面，Waymo的无人出租车多次阻碍应急车辆，警方和消防员至少六次手动移开车辆；Uber则游说华盛顿特区立法，要求Robotaxi接入含人类司机的网约车平台，与其合作伙伴Waymo产生冲突。隐私安全上，多家美国银行将贷款申请人的社保号实时分享给Reddit和X等广告商，仅一家银行移除相关代码。此外，OpenAI因忽视三次警告被跟踪骚扰受害者起诉；Allstate长达一周的系统中断实为网络攻击后的主动关闭。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "这些事说白了就是：AI公司融资像坐火箭，但有些收入数字是吹出来的；无人驾驶出租车虽然酷，却会挡救护车，还得警察叔叔手动挪车；银行把你的社保号随手发给广告商，隐私保护形同虚设；Uber和Waymo表面合作，背地里互相使绊子；OpenAI被告，因为没拦住用户用ChatGPT骚扰别人。对普通人来说，这意味着你用的AI服务可能没那么可靠，你的个人数据可能被滥用，而自动驾驶真正上路前还有一堆麻烦要解决。科技很热闹，但监管和伦理得跟上。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "TechCrunch年度独家盘点：AI芯片、自动驾驶与数据隐私相关图片",
+      "selectedOn": "2027-01-01"
     },
     {
       "id": "b52f3959d2476e",
@@ -28111,13 +28275,13 @@
       "accessNote": "原始报告页面目前访问受限；此条作为历史档案保留，暂无可靠的替代公开入口。"
     }
   ],
-  "editionDate": "2026-12-31",
+  "editionDate": "2027-01-01",
   "dailyIds": [
     "0663f045dc6f90",
-    "8fc32d8966601f",
+    "f1ae40b8f95370",
+    "50dd9c0c821096",
     "99eba0d34fa351",
-    "9fa3ae2fe18665",
-    "596f56aa1ad51f"
+    "610b8587618090"
   ],
-  "editionUpdatedAt": "2026-12-30T16:49:07.336621+00:00"
+  "editionUpdatedAt": "2026-12-31T16:58:38.769171+00:00"
 }
