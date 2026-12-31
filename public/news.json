@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-30T16:49:07.336621+00:00",
-  "lastCheckedAt": "2026-12-30T16:49:07.336621+00:00",
+  "lastCheckedAt": "2026-12-31T03:25:04.850314+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
@@ -9,7 +9,8 @@
     },
     {
       "source": "Google DeepMind",
-      "ok": false
+      "ok": true,
+      "candidates": 1
     },
     {
       "source": "Google AI",
@@ -24,7 +25,7 @@
     {
       "source": "AWS AI",
       "ok": true,
-      "candidates": 4
+      "candidates": 6
     },
     {
       "source": "MIT News",
@@ -89,7 +90,7 @@
     {
       "source": "Latent Space",
       "ok": true,
-      "candidates": 5
+      "candidates": 6
     },
     {
       "source": "腾讯新闻",
@@ -116,7 +117,7 @@
       "source": "人民网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 0,
+      "count": 1,
       "readable": 0
     },
     {
