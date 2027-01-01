@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T16:58:38.769171+00:00",
-  "lastCheckedAt": "2027-01-01T03:31:02.252915+00:00",
+  "updatedAt": "2027-01-01T17:06:47.973886+00:00",
+  "lastCheckedAt": "2027-01-01T17:06:47.973886+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
@@ -64,7 +64,7 @@
     {
       "source": "TechCrunch AI",
       "ok": true,
-      "candidates": 6
+      "candidates": 5
     },
     {
       "source": "MIT Technology Review",
@@ -78,13 +78,12 @@
     },
     {
       "source": "量子位",
-      "ok": true,
-      "candidates": 3
+      "ok": false
     },
     {
       "source": "Simon Willison",
       "ok": true,
-      "candidates": 9
+      "candidates": 7
     },
     {
       "source": "Latent Space",
@@ -116,8 +115,8 @@
       "source": "人民网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 3,
-      "readable": 2
+      "count": 2,
+      "readable": 1
     },
     {
       "source": "新华网",
@@ -149,6 +148,72 @@
     }
   ],
   "articles": [
+    {
+      "id": "739a2bee420242",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+        }
+      ],
+      "publishedAt": "2027-01-01",
+      "source": "The Verge AI",
+      "title": "2027年美国多州AI与社交媒体新法生效",
+      "summary": "2027年1月1日起，美国多州实施新法，限制算法推荐、AI深度伪造、数据中心能耗及AI聊天机器人对未成年人的影响。加州要求平台标注AI内容并推行年龄信号机制；纽约RAISE法案要求前沿AI公司发布安全框架，但处罚力度较初版大幅降低；科罗拉多州修订AI反歧视法，赋予消费者更多权利；弗吉尼亚州为数据中心设立独立电价类别。这些法律在保护用户与促进行业发展间寻求平衡，其效果将为联邦立法提供参考。",
+      "category": "行业动态",
+      "importance": 85,
+      "why": "多州同步立法标志着美国AI与社交媒体监管进入实操阶段，涉及透明度、未成年人保护、能耗成本等关键议题，对科技行业合规和用户权益产生直接影响，并为联邦层面立法提供试验数据。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "2027年1月1日，美国多个州的新法律生效，涵盖AI透明度、社交媒体算法、数据中心能耗和聊天机器人限制。加州要求大型平台不得托管未披露的AI生成内容，并通过《数字年龄保证法案》让操作系统提供商向应用发送年龄范围信号，而非强制人脸或证件验证。纽约州《RAISE法案》要求前沿AI模型开发者发布安全框架并向总检察长报告重大安全事件，但经修订后豁免年收入5亿美元以下公司，首次违规民事罚款上限降至100万美元。科罗拉多州修订2024年AI法，缩小高风险系统范围，但要求企业在30天内向受影响消费者提供通俗解释，并允许请求人工复核。弗吉尼亚州为数据中心等大负荷用户设立独立电价类别，要求其每月支付至少85%的输配电成本。此外，多州对AI聊天机器人施加限制，禁止向未成年人模拟情感依赖或鼓励保密。纽约州禁止18岁以下用户的成瘾性信息流法律将于1月25日生效。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "简单说，各州开始给AI和社交媒体立规矩了。比如，以后在加州刷到的AI合成视频必须打标签，不能偷偷糊弄你；给孩子用的App，系统会告诉应用“这是未成年人”，但不用刷脸或上传身份证。纽约要求AI公司自己定安全规矩并上报事故，不过罚钱比最初想的少了很多，小公司还能豁免。科罗拉多州如果AI在贷款、保险上做了对你不利的决定，公司得在30天内用大白话解释，你还能要求人工重新审核。弗吉尼亚州则让耗电巨大的数据中心自己承担电网升级费用，避免普通家庭电费被拉高。对普通人来说，这些法律意味着上网更透明、孩子受保护更多、电费更公平，但具体效果还得看执行。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Meet the new tech laws of 2027",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "2027年美国多州AI与社交媒体新法生效相关图片",
+      "selectedOn": "2027-01-02"
+    },
+    {
+      "id": "e4def34558283c",
+      "url": "https://latent.space/p/ainews-grok-5/",
+      "sources": [
+        {
+          "name": "Latent Space",
+          "url": "https://latent.space/p/ainews-grok-5/"
+        }
+      ],
+      "publishedAt": "2027-01-01",
+      "source": "Latent Space",
+      "title": "Grok 5 发布：知识工作与AI研究登顶，成本仅对手一半",
+      "summary": "2026年底，SpaceXSI发布Grok 5早期测试版，基于1.8万亿参数循环架构，在多项独立基准中表现突出：FrontierRSI研究任务排名第一，GDPx知识工作排名第三，成本约为GPT-6.3 Astra的一半。官方强调模型未对网络安全、生物医学或AI研究设限，引发关于“反拒绝”定位的讨论。同时，3.6万亿参数版本已进入预训练。",
+      "category": "产品动态",
+      "importance": 85,
+      "why": "Grok 5在知识工作和AI研究任务上登顶，且成本显著低于竞品，可能改变前沿模型竞争格局，并引发对模型安全限制与开放性的行业讨论。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "2026年12月31日，SpaceXSI发布Grok 5早期测试版，采用1.8万亿参数循环架构，支持50万token上下文。独立评测显示，Grok 5在FrontierRSI的24项AI研究任务中得分83.44（满分150），领先GPT-6.3 Astra的80.41；在SemiAnalysis GDPx知识工作基准上从3.9%跃升至29.9%，成本为每任务51美元，低于Astra的118美元。官方称模型在网络安全、生物医学和AI研究方面未设限制，但部分评测优势可能源于Claude对研究任务的拒绝。此外，3.6万亿参数版本已预训练35%。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "Grok 5就像一位新来的学霸，在知识工作和AI研究考试中拿了第一，而且补习费只有对手的一半。它最大的卖点是“不挑题”——别的模型可能因为安全规矩拒绝回答某些敏感研究问题，它却照单全收。这对普通人的影响是：未来用AI做研究、写代码可能更便宜、更少被“抱歉我不能”打断，但也意味着需要更小心地监督它别乱来。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "Grok 5 发布：知识工作与AI研究登顶，成本仅对手一半相关图片",
+      "selectedOn": "2027-01-02"
+    },
     {
       "id": "f1ae40b8f95370",
       "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
@@ -183,6 +248,39 @@
       "selectedOn": "2027-01-01"
     },
     {
+      "id": "6d27551caca933",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+        }
+      ],
+      "publishedAt": "2026-12-31",
+      "source": "TechCrunch AI",
+      "title": "AI创业退潮：2026年多家明星公司关停",
+      "summary": "2026年AI创业退潮加剧，多家明星公司关停或收缩。Character.ai申请破产并出售消费者平台，Mem、Rocket、Sitch等将于年底或明年初关闭，Google Opal、Notion Mail等被整合或停用。S&P报告称42%企业未将多数AI项目推进至生产。原因包括融资不足、技术挑战、竞争激烈和需求疲软。",
+      "category": "行业动态",
+      "importance": 78,
+      "why": "集中反映AI行业从狂热转向理性，创业公司面临商业化与竞争压力，巨头也在调整产品线，对判断行业周期和投资方向有参考价值。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "2026年多家AI公司关停或收缩。Character.ai于10月申请破产，12月获法院批准以超3200万美元出售消费者平台，并与迪士尼达成2000万美元授权协议。OpenAI投资的笔记应用Mem将于2027年1月15日关闭；印度编程初创Rocket因融资失败于12月底停运；约会应用Sitch年底关闭。Google Opal于11月17日停用，功能并入Gemini。OpenAI撤回ChatGPT“超级应用”改版，并关停Atlas浏览器、Operator、Sora等独立产品。S&P报告称42%企业未将多数AI项目推进至生产。部分公司未披露具体原因。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "这波AI退潮就像开饭馆：前两年人人觉得AI是金矿，一窝蜂开店，但很多店没客人、成本高，只能关门。大厂也发现把功能塞进一个App比做一堆独立小工具更划算。对普通人来说，一些好用的AI小工具会消失，但核心功能可能被整合进ChatGPT、Gemini等大平台，使用更方便；同时，创业公司减少意味着选择变少，但也少了一些炒作和隐私风险。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "AI创业退潮：2026年多家明星公司关停相关图片",
+      "selectedOn": "2027-01-02"
+    },
+    {
       "id": "50dd9c0c821096",
       "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
       "sources": [
@@ -214,6 +312,39 @@
       "imageKind": "编辑示意图",
       "imageAlt": "MIT用AI优化超导磁体缺陷设计，电流密度提升15倍相关图片",
       "selectedOn": "2027-01-01"
+    },
+    {
+      "id": "c63b89b5cd01be",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "sources": [
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+        }
+      ],
+      "publishedAt": "2026-12-31",
+      "source": "Simon Willison",
+      "title": "Grok 5发布：1.8万亿参数，训练成本约750万美元",
+      "summary": "2026年底，SpaceXSI（原xAI）发布Grok 5模型，参数规模1.8万亿，训练数据100万亿token，使用22万块NVIDIA GPU训练11天，总消耗约138万GB300 GPU小时，按市场价估算成本约750万美元。官方称其在SpaceX和特斯拉工程基准上超越所有公开模型，但未提供第三方验证。同时，开源模型River-1-Base也获关注，但细节有限。两家实验室罕见公开训练算力细节，提升了行业透明度。",
+      "category": "产品动态",
+      "importance": 85,
+      "why": "Grok 5以1.8万亿参数和约750万美元训练成本亮相，并罕见公开算力细节，对评估大模型成本效益和行业透明度有参考价值，但基准成绩缺乏独立验证。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "2026年12月31日，Simon Willison发文称，SpaceXSI（原xAI）发布Grok 5模型。官方披露其为1.8万亿参数循环Transformer，训练数据100万亿token，使用22万块NVIDIA GPU训练11天，总消耗约138万GB300 GPU小时，按每小时5.45美元市场价估算成本约750万美元。官方称Grok 5在SpaceX和特斯拉真实工程基准上超越所有公开模型，但未提供第三方验证。同时，开源模型River-1-Base也获关注，但细节有限。两家实验室罕见公开训练算力细节，提升了行业透明度。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "Grok 5就像一辆参数堆到极致的超级跑车，官方说它在自家赛道上跑赢了所有对手，但还没上公共赛道接受检验。750万美元的训练成本听起来吓人，但在顶级大模型里算“性价比”路线，说明算力利用效率在提升。对普通人来说，更强的模型可能带来更聪明的AI助手，但实际体验还得等上线后看。开源模型River-1-Base则像公开图纸的改装车，让更多开发者能参与改进。两家实验室公开训练细节，好比餐厅晒出后厨成本，让行业更透明，也方便外界评估AI烧钱是否值得。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Grok 5 and River-1-Base",
+      "image": "./illustrations/product.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "Grok 5发布：1.8万亿参数，训练成本约750万美元相关图片",
+      "selectedOn": "2027-01-02"
     },
     {
       "id": "610b8587618090",
@@ -808,6 +939,39 @@
       "imageKind": "编辑示意图",
       "imageAlt": "谷歌为Gemini加护栏：禁止削弱加密相关图片",
       "selectedOn": "2026-12-29"
+    },
+    {
+      "id": "feac6f0f4d6c1a",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+        }
+      ],
+      "publishedAt": "2026-12-27",
+      "source": "TechCrunch AI",
+      "title": "亚太年末网络安全警报：AI攻击波及多国",
+      "summary": "2026年圣诞周，亚太地区网络安全事件频发。中国超50家第三方支付公司据报遭AI辅助网络攻击，部分损失数十万美元，攻击者疑利用ERP软件与银行直连服务发起未授权交易。日本、韩国、新加坡、澳大利亚同期披露数据泄露，涉及政府、金融、医疗等领域，影响数百万人。各国监管机构呼吁加强防护，但AI是否直接参与攻击及软件漏洞作用仍待确认。",
+      "category": "行业动态",
+      "importance": 85,
+      "why": "事件凸显AI辅助网络攻击对金融基础设施的威胁，波及多国关键行业，影响范围广、潜在损失大，引发监管关注，对企业和个人安全有直接警示意义。",
+      "sections": [
+        {
+          "heading": "发生了什么",
+          "text": "2026年圣诞周，亚太地区网络安全警报升级。据财新报道，中国超50家第三方支付公司遭AI辅助网络攻击，至少一家损失数十万美元。受影响企业多使用金蝶、用友等ERP软件，并通过银行直连服务进行交易。攻击者疑入侵内部业务系统，利用银行连接发起未授权交易。目前尚不清楚软件漏洞是否被利用，或具体使用了哪些AI工具。中国金融监管部门上周呼吁加强网络安全防护。同期，日本数字厅确认Mynaportal平台泄露30万人数据，日本邮政银行国际汇款网站因客户信息泄露下线；韩国海关称约86万旅客个人信息可能遭AI相关攻击泄露，韩国电力公社11月泄露事件涉及460多份文件，延世大学也披露数据泄露；新加坡NHG Health和Synapxe约110万人个人数据被未授权访问；澳大利亚邮政客户信息被挂网出售。"
+        },
+        {
+          "heading": "换成人话",
+          "text": "简单说，就是圣诞期间亚太地区很多机构被黑客用AI帮忙攻击了。在中国，超过50家支付公司中招，有的损失几十万美元，黑客可能是通过企业用的财务软件和银行直连通道把钱转走的。日本、韩国、新加坡、澳大利亚也接连曝出数据泄露，涉及政府服务、银行、医院、大学等，加起来几百万人信息可能外泄。这就像小偷用上了智能工具，专挑企业系统和银行之间的连接漏洞下手。对普通人来说，意味着你的支付账户、身份信息、医疗记录可能面临更高风险，平时要多留意账户异常，机构也得赶紧升级防护。不过目前还不确定AI到底起了多大作用，软件本身有没有漏洞也还在查。"
+        }
+      ],
+      "editor": "DeepSeek Flash · 基于公开可读正文综合整理",
+      "originalTitle": "Asia-Pacific ends 2026 on high cyber alert",
+      "image": "./illustrations/industry.svg",
+      "imageKind": "编辑示意图",
+      "imageAlt": "亚太年末网络安全警报：AI攻击波及多国相关图片",
+      "selectedOn": "2027-01-02"
     },
     {
       "id": "99bfe6a1aca0fd",
@@ -28275,13 +28439,13 @@
       "accessNote": "原始报告页面目前访问受限；此条作为历史档案保留，暂无可靠的替代公开入口。"
     }
   ],
-  "editionDate": "2027-01-01",
+  "editionDate": "2027-01-02",
   "dailyIds": [
     "0663f045dc6f90",
-    "f1ae40b8f95370",
-    "50dd9c0c821096",
-    "99eba0d34fa351",
-    "610b8587618090"
+    "739a2bee420242",
+    "e4def34558283c",
+    "c63b89b5cd01be",
+    "6d27551caca933"
   ],
-  "editionUpdatedAt": "2026-12-31T16:58:38.769171+00:00"
+  "editionUpdatedAt": "2027-01-01T17:06:47.973886+00:00"
 }
