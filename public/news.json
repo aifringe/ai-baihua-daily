@@ -1,6 +1,6 @@
 {
   "updatedAt": "2027-01-01T17:06:47.973886+00:00",
-  "lastCheckedAt": "2027-01-01T17:06:47.973886+00:00",
+  "lastCheckedAt": "2027-01-02T03:05:06.196668+00:00",
   "feedStatus": [
     {
       "source": "OpenAI",
@@ -74,7 +74,7 @@
     {
       "source": "The Verge AI",
       "ok": true,
-      "candidates": 5
+      "candidates": 6
     },
     {
       "source": "量子位",
@@ -83,7 +83,7 @@
     {
       "source": "Simon Willison",
       "ok": true,
-      "candidates": 7
+      "candidates": 8
     },
     {
       "source": "Latent Space",
@@ -115,8 +115,8 @@
       "source": "人民网",
       "ok": true,
       "stage": "search-responded, public-index-readable",
-      "count": 2,
-      "readable": 1
+      "count": 1,
+      "readable": 0
     },
     {
       "source": "新华网",
